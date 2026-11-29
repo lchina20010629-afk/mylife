@@ -94,7 +94,7 @@
 - 英语一旦写了 `phrases`、`example`、`drill`、`practice`、`aside` 里的任何一个，`phrases` 和 `example` 就都必填。`phrases` 是 1 到 8 条。每条以及 `example`、`drill` 都要有 `text`、`ipa`、`meaning`。`note` 可省略。
 - 泰语一旦写了 `items`、`practice`、`aside` 里的任何一个，`items` 就必填，1 到 16 条。每条要有泰文 `script`、`meaning`，以及至少 1 个、最多 8 个 `syllables`。`speaker` 只能是 `male`（男生说）或 `female`（女生说），可省略。`note` 可省略。
 - 要朗读的 `text` 和 `script` 里不能写 `]`。
-- 旧文件如果只有 `kind`、`title`、`minutes`、`body`，解析不会失败。正文里的旧朗读链接也还能点：`[I'm tied up right now.](#say-en)`、`[สวัสดีครับ](#say-th)`。新的一天不要靠这种链接代替音标。
+- 旧文件如果只有 `kind`、`title`、`minutes`、`body`，解析不会失败。正文里的旧朗读链接也还能点：`[I'm tied up right now.](#say-en)`、`[สวัสดีครับ](#say-th)`。`#say-en` 请求英语（英国）语音，和剑桥英国音一致。手机上没有 English (UK) 时，会先用别的英语读出来，并提示去系统设置下载。新的一天不要靠这种链接代替音标。
 
 英语音标用剑桥词典的英国音，整条放在一对 `/` 里。词和词之间用空格。重音 `ˈ` 放在重读音节前面，次重音用 `ˌ`。一条短语里只要有空格，就必须有 `ˈ`。清辅音用 `ɡ`，不要用字母 g。弱读按词典：`a` 是 `/ə/`，`an` 是 `/ən/`，不重读的 `can` 是 `/kən/`。不要自己造符号。
 

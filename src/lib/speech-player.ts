@@ -1,6 +1,7 @@
 import {
   missingVoiceHint,
-  pickVoice,
+  planVoice,
+  SAY_LANG,
   SPEECH_RATE,
   VOICE_GESTURE_HINT,
   VOICE_PREPARING_HINT,
@@ -119,7 +120,14 @@ function finish(id: number) {
     startedTimer = undefined;
   }
   held = [];
-  emit({ status: "idle", owner: null, activeText: "", activeLang: null, hint: snapshot.hint });
+  const hint = snapshot.hint;
+  emit({ status: "idle", owner: null, activeText: "", activeLang: null, hint });
+  if (hint) {
+    if (hintTimer !== undefined) window.clearTimeout(hintTimer);
+    hintTimer = window.setTimeout(() => {
+      if (snapshot.hint === hint) emit({ ...snapshot, hint: "" });
+    }, 8000);
+  }
 }
 
 function armKeepAlive(id: number) {
@@ -173,14 +181,21 @@ export function speakPhrases(phrases: SpeakablePhrase[], owner: string) {
   const needed = [...new Set(items.map((item) => item.lang))];
   const chosen = new Map<SayLang, SpeechSynthesisVoice | null>();
   const missing: SayLang[] = [];
+  let accentHint = "";
+  const listReady = voiceListReliable(list);
   for (const lang of needed) {
-    const voice = pickVoice(list, lang);
-    chosen.set(lang, voice);
-    if (!voice) missing.push(lang);
+    const plan = planVoice(list, lang);
+    if (plan.voice && (!plan.hint || listReady)) {
+      chosen.set(lang, plan.voice);
+      if (plan.hint) accentHint = plan.hint;
+      continue;
+    }
+    chosen.set(lang, null);
+    missing.push(lang);
   }
   if (missing.length) {
     stopSpeaking();
-    showHint(voiceListReliable(list) ? missingVoiceHint(missing) : VOICE_PREPARING_HINT);
+    showHint(listReady ? missingVoiceHint(missing) : VOICE_PREPARING_HINT);
     return;
   }
 
@@ -197,7 +212,7 @@ export function speakPhrases(phrases: SpeakablePhrase[], owner: string) {
     utterance.onstart = () => {
       if (id !== runId) return;
       heardStart = true;
-      emit({ status: "speaking", owner, activeText: item.text, activeLang: item.lang, hint: "" });
+      emit({ status: "speaking", owner, activeText: item.text, activeLang: item.lang, hint: accentHint });
     };
     utterance.onend = () => {
       if (id !== runId) return;
@@ -238,7 +253,7 @@ export function speakPhrases(phrases: SpeakablePhrase[], owner: string) {
     owner,
     activeText: items[0]?.text ?? "",
     activeLang: items[0]?.lang ?? null,
-    hint: "",
+    hint: accentHint,
   });
   armKeepAlive(id);
   startedTimer = window.setTimeout(() => {
@@ -253,7 +268,7 @@ export function phrasesFromButtons(root: ParentNode | null): SpeakablePhrase[] {
   if (!root) return [];
   const phrases: SpeakablePhrase[] = [];
   for (const button of root.querySelectorAll<HTMLButtonElement>("button.say[data-lang]")) {
-    const lang = button.dataset.lang === "th-TH" || button.dataset.lang === "en-US" ? button.dataset.lang : null;
+    const lang = button.dataset.lang === SAY_LANG.th || button.dataset.lang === SAY_LANG.en ? button.dataset.lang : null;
     const text = button.querySelector("[data-say-text]")?.textContent?.replace(/\s+/g, " ").trim() ?? "";
     if (!lang || !text) continue;
     phrases.push({ lang, text });

@@ -7,6 +7,7 @@ import { PageBody } from "@/components/page-body";
 import { PlaySectionButton, SayButton } from "@/components/speak";
 import { EmptyState } from "@/components/empty-state";
 import { dayFromJournal } from "@/lib/journal";
+import { SAY_LANG } from "@/lib/say";
 import {
   TONE_LABEL,
   THAI_TONES,
@@ -94,10 +95,10 @@ function EnglishCard({ line, index, kicker }: { line: EnglishLine; index?: numbe
     <section className="lesson-card">
       {index ? <p className="phrase-index">{index}</p> : null}
       {kicker ? <p className="phrase-index">{kicker}</p> : null}
-      <SayButton lang="en-US" variant="lesson" textClassName="latin-phrase">
+      <SayButton lang={SAY_LANG.en} variant="lesson" textClassName="latin-phrase">
         {line.text}
       </SayButton>
-      <p className="ipa" lang="en-US">
+      <p className="ipa" lang={SAY_LANG.en}>
         {line.ipa}
       </p>
       <p className="phrase-meaning">{line.meaning}</p>
