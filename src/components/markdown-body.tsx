@@ -1,23 +1,32 @@
 "use client";
 
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+import { SayButton } from "@/components/speak";
+import { sayLangFromHref } from "@/lib/say";
 
 export function MarkdownBody({
   children,
   variant = "body",
 }: {
   children: string;
-  variant?: "body" | "thai";
+  variant?: "body" | "thai" | "english";
 }) {
+  const className = variant === "thai" ? "md thai" : variant === "english" ? "md english" : "md";
   return (
-    <div className={variant === "thai" ? "md thai" : "md"}>
+    <div className={className}>
       <ReactMarkdown
+        remarkPlugins={[remarkGfm]}
         components={{
-          a: ({ href, children: label }) => (
-            <a href={href} rel="noreferrer" target={href?.startsWith("http") ? "_blank" : undefined}>
-              {label}
-            </a>
-          ),
+          a: ({ href, children: label }) => {
+            const lang = sayLangFromHref(href);
+            if (lang) return <SayButton lang={lang}>{label}</SayButton>;
+            return (
+              <a href={href} rel="noreferrer" target={href?.startsWith("http") ? "_blank" : undefined}>
+                {label}
+              </a>
+            );
+          },
         }}
       >
         {children}

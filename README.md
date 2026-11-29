@@ -1,70 +1,112 @@
 # 生活
 
-手机上的阅读页。机器人负责聊天、定时和润色，再把内容推到这里。页面按北京时间的一天来存档和展示。
+手机上的阅读页。机器人把一天的内容写成文件，提交进这个仓库。页面按北京时间展示。
+
+新闻、学习和首页是公开的。只有日记需要口令。
+
+## 内容怎么进来
+
+不要在 Vercel 上配置 GitHub 令牌。网站不调用 GitHub API，也不写文件。
+
+机器人直接提交这些路径：
+
+- `content/study/YYYY-MM-DD.json`
+- `content/diary/YYYY-MM-DD.md`
+- `content/news/YYYY-MM-DD.md`
+- `content/messages/YYYY-MM-DD.json`
+
+每次提交都会触发一次正常的 Vercel 部署。部署里的文件就是页面读到的那一版。提交说明不要加 `[skip ci]`。
+
+字段、修订号和朗读链接的精确格式写在 [content/README.md](content/README.md)。下面是同一份约定的摘要。
+
+### 学习
+
+一天一份 JSON。`date` 与文件名相同。四段 `business`、`english`、`thai`、`cultivation` 各一次，分钟数是正整数，合计不超过 30。
+
+英语和泰语要点读的句子写成普通 Markdown 链接，短语里不要写 `]`：
+
+- 泰语（`th-TH`）：`[สวัสดีครับ](#say-th)`
+- 英语（`en-US`）：`[I'm tied up right now.](#say-en)`
+
+页面在这句话旁边放喇叭。英语段和泰语段另外有「朗读整段」。不要用 `speak:` 协议。
+
+### 日记
+
+一天一份。标题和正文用登录口令做 AES-256-GCM，不在仓库里留明文。front matter 只有 `version`、`status`、`revision`、`updatedAt`、`kdf`、`iterations`、`salt`、`iv`，后面一行是密文。格式和这条命令写在 [content/README.md](content/README.md)：
+
+```bash
+MYLIFE_DIARY_PASSWORD='口令' node scripts/encrypt-diary.mjs \
+  --date 2026-11-29 --title "标题" --status final --revision 1 --body "正文"
+```
+
+`status` 是 `draft` 或 `final`。`revision` 从 1 起，新版必须更大，然后覆盖这一份文件。旧修订留在 Git 历史里。浏览器在登录之后才解开；退出时丢掉口令。
+
+### 简报
+
+一天一份 Markdown。不分栏时，front matter 后面整篇就是简报。分栏时在同一文件里写三段，不要另存 JSON：
+
+```markdown
+<!-- section:world -->
+
+## 国际新闻
+
+正文。[原文](https://example.com)
+
+<!-- section:web3 -->
+
+## Web3 / 区块链
+
+正文。
+
+<!-- section:malaysia -->
+
+## 马来西亚本地新闻
+
+正文。
+```
+
+三段都要有。链接用 `https`，页面会在新标签页打开。
+
+### 消息
+
+一天一份 JSON：`{ "date", "messages": [{ "externalId", "sentAt", "text" }] }`。`date` 与文件名相同。
+
+### 推送接口
+
+`POST /api/ingest/messages`、`/api/ingest/diaries`、`/api/ingest/studies`、`/api/ingest/news` 都返回 `410`。它们不再保存任何内容。
+
+`GET /api/days/YYYY-MM-DD` 仍从这些文件读。未登录时 `diary` 为 `null`。登录后这一天的日记只有密文，标题和正文要在浏览器里解开。`GET /api/feed` 只有消息、学习和简报。
+
+## 谁要登录
+
+- 公开：首页、新闻、学习、原始消息。首页不显示日记。
+- 要口令：日记列表、日记正文、导出，以及接口里的日记字段。
+- `GET /api/journal`、`GET /api/private/diaries`、`GET /api/private/export` 要登录。
+
+手机里还会留一份备份，和这次部署里的内容合并。仓库是准的那一份。退出日记时，手机会清掉本地的日记备份。
+
+## 日记和公开仓库
+
+日记文件在这个公开仓库里，但标题和正文是 AES-256-GCM 密文。口令只在浏览器这个标签页里，用来登录和解开日记；服务器只保存原来的口令哈希，用来核对登录。
+
+建议把 `lchina20010629-afk/mylife` 设成 Private。Vercel 可以部署私有仓库。
 
 ## 环境变量
 
-复制 `.env.example` 为 `.env.local`：
+运行网站不需要新的环境变量。`AUTH_SECRET` 可选：填写后用它签发日记登录 cookie；不填则用项目里自带的密钥。
 
-- `AUTH_SECRET`：可以不填。填写后用它签发登录 cookie，不填则用项目里自带的密钥。
+## 外观
 
-日记不进数据库。机器人推过来的内容写在项目里的 `data/journal.json`。手机每次打开，还会把这份内容和手机上已经留下的内容合并，存在浏览器本地。服务器上的文件如果没了，手机里已经收下的日记还在。页眉的「导出」会把手机里的全文下载成 JSON，可以另外备份。
+页眉的圆点可以换，选择记在这台手机上：
 
-## 机器人接口
+- 跟随系统：系统是浅色时用浅色经典，系统是深色时用夜色
+- 浅色经典
+- 夜色
+- 暖纸
+- 潮青
 
-日期使用 `YYYY-MM-DD`，按北京时间归天。接口不校验令牌。
+默认是跟随系统。
 
-### 推送原始消息
+## 安装到手机
 
-`POST /api/ingest/messages`
-
-可以推一条，也可以一次推一个数组（最多 100 条）。相同 `externalId` 再推一次不会存第二份。
-
-```bash
-curl -X POST "$ORIGIN/api/ingest/messages" \
-  -H "Content-Type: application/json" \
-  -d '{"externalId":"msg-1","sentAt":"2026-11-24T13:05:00+08:00","text":"下午把泰语的声调又听了一遍。"}'
-```
-
-### 推送日记
-
-`POST /api/ingest/diaries`
-
-`status` 为 `draft` 时，页面标成「待确认」；确认发出后推 `final`，标成「已入册」。同一天的新版本必须使用更大的 `revision`。相同修订号、相同内容再推一次会当作已经收下。
-
-```bash
-curl -X POST "$ORIGIN/api/ingest/diaries" \
-  -H "Content-Type: application/json" \
-  -d '{"date":"2026-11-24","title":"声调","body":"下午又把五个声调听了一遍。","status":"draft","revision":1}'
-```
-
-### 推送学习资料
-
-`POST /api/ingest/studies`
-
-四段都要有，且各出现一次：`business`、`english`、`thai`、`cultivation`。分钟数合计不能超过 30，否则整包会被拒绝。同一天再推一次会覆盖这一课。
-
-```bash
-curl -X POST "$ORIGIN/api/ingest/studies" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "date":"2026-11-24",
-    "sections":[
-      {"kind":"business","title":"一个概念","minutes":8,"body":"今天只看一个定价问题。"},
-      {"kind":"english","title":"一段话","minutes":8,"body":"Read one short paragraph and notice the verbs."},
-      {"kind":"thai","title":"五个声调","minutes":8,"body":"สวัสดี 读作 sa-wat-dee，先只记你好。"},
-      {"kind":"cultivation","title":"一句","minutes":6,"body":"把一件小事做完，再打开下一件。"}
-    ]
-  }'
-```
-
-### 回读某一天
-
-`GET /api/days/2026-11-24`
-
-返回这一天的消息、最新一篇日记，以及学习资料。
-
-## 长久保存
-
-Vercel 的临时磁盘不会替你保管日记。要存很久，在自己的电脑上运行 `npm start`，让机器人把内容推到这台电脑。`data/journal.json` 就是档案，请把它复制备份。手机打开这个地址后，会再留一份在手机里。
-
+可以「添加到主屏幕」。新版本发布后，服务工作线程会立刻接管，清掉过期缓存，页面和公开接口都先走网络。已经打开的页面会自己刷新到新版本，不用你点更新。日记页面和日记接口不进缓存。

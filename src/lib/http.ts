@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { isDayKey } from "@/lib/dates";
+import { NEWS_KINDS, newsLabel, type NewsKind, type NewsSection } from "@/lib/news";
 import { STUDY_KINDS, type StudyKind, type StudySection } from "@/lib/study";
 
 export function apiFailure(error: unknown) {
@@ -107,4 +108,56 @@ export function parseStudy(value: unknown) {
   }
   const ordered = STUDY_KINDS.map((meta) => sections.find((section) => section.kind === meta.kind)!);
   return { ok: true as const, study: { date: parsed.data.date, sections: ordered } };
+}
+
+const newsKinds = NEWS_KINDS.map((item) => item.kind) as [NewsKind, ...NewsKind[]];
+
+const newsSectionSchema = z.object({
+  kind: z.enum(newsKinds, "kind 只能是 world、web3、malaysia"),
+  title: z.string().trim().max(200, "栏目标题过长").optional(),
+  body: z.string().trim().min(1, "新闻栏目正文是空的").max(50000, "新闻栏目过长"),
+});
+
+export function parseNews(value: unknown) {
+  const parsed = z
+    .object({
+      date: z.string(),
+      title: z.string().trim().min(1, "简报需要标题").max(200, "标题过长"),
+      body: z.string().max(100000, "简报过长"),
+      sections: z.array(newsSectionSchema).optional(),
+    })
+    .safeParse(value);
+  if (!parsed.success) return { ok: false as const, response: invalid(parsed.error) };
+  if (!isDayKey(parsed.data.date)) {
+    return { ok: false as const, response: NextResponse.json({ error: "date 需要是 YYYY-MM-DD" }, { status: 400 }) };
+  }
+  const body = parsed.data.body.trim();
+  const rawSections = parsed.data.sections;
+  if (!body && !rawSections?.length) {
+    return { ok: false as const, response: NextResponse.json({ error: "简报正文是空的" }, { status: 400 }) };
+  }
+  let sections: NewsSection[] = [];
+  if (rawSections) {
+    if (rawSections.length !== 3) {
+      return {
+        ok: false as const,
+        response: NextResponse.json({ error: "sections 需要正好三段：国际、Web3、马来西亚" }, { status: 400 }),
+      };
+    }
+    const seen = new Set(rawSections.map((section) => section.kind));
+    if (seen.size !== 3) {
+      return {
+        ok: false as const,
+        response: NextResponse.json({ error: "三段需要各出现一次：world、web3、malaysia" }, { status: 400 }),
+      };
+    }
+    sections = NEWS_KINDS.map((meta) => {
+      const section = rawSections.find((item) => item.kind === meta.kind)!;
+      return { kind: meta.kind, title: section.title?.trim() || newsLabel(meta.kind), body: section.body.trim() };
+    });
+  }
+  return {
+    ok: true as const,
+    news: { date: parsed.data.date, title: parsed.data.title.trim(), body, sections },
+  };
 }

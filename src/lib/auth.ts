@@ -14,7 +14,7 @@ export async function hasValidSession() {
 export async function requireUser() {
   if (!(await hasValidSession())) {
     const { redirect } = await import("next/navigation");
-    redirect("/login");
+    redirect("/login?next=/diary");
   }
 }
 

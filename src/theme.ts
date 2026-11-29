@@ -4,16 +4,16 @@ const fontFamily = `"PingFang SC", "HarmonyOS Sans", "Noto Sans SC", "Microsoft 
 
 const theme = createTheme({
   cssVariables: true,
-  shape: { borderRadius: 20 },
+  shape: { borderRadius: 18 },
   typography: {
     fontFamily,
     button: { textTransform: "none", fontWeight: 600 },
   },
   palette: {
-    primary: { main: "#9C3B2E", contrastText: "#FFFBF5" },
-    secondary: { main: "#1C1915", contrastText: "#FFFBF5" },
-    background: { default: "#F6F1E7", paper: "#FFFBF5" },
-    text: { primary: "#1C1915", secondary: "#6B645C" },
+    primary: { main: "#8C342C", contrastText: "#FBF7F0" },
+    secondary: { main: "#1C1915", contrastText: "#FBF7F0" },
+    background: { default: "#F3EEE4", paper: "#FBF7F0" },
+    text: { primary: "#1C1915", secondary: "#6F675E" },
     divider: "rgba(28, 25, 21, 0.08)",
   },
   components: {
@@ -21,7 +21,8 @@ const theme = createTheme({
       styleOverrides: {
         body: {
           fontFamily,
-          backgroundColor: "#F6F1E7",
+          backgroundColor: "var(--bg)",
+          color: "var(--ink)",
         },
       },
     },
@@ -34,27 +35,26 @@ const theme = createTheme({
       defaultProps: { disableElevation: true },
       styleOverrides: {
         root: { borderRadius: 999, minHeight: 48, paddingInline: 22 },
-      },
-    },
-    MuiBottomNavigation: {
-      styleOverrides: {
-        root: {
-          height: 64,
-          backgroundColor: "transparent",
+        contained: {
+          backgroundColor: "var(--accent)",
+          color: "var(--inverse)",
         },
       },
     },
-    MuiBottomNavigationAction: {
+    MuiOutlinedInput: {
       styleOverrides: {
         root: {
-          minWidth: 0,
-          color: "#6B645C",
-          "&.Mui-selected": { color: "#9C3B2E" },
+          backgroundColor: "var(--paper)",
+          borderRadius: 16,
         },
-        label: {
-          fontSize: "0.75rem",
-          "&.Mui-selected": { fontSize: "0.75rem" },
+        notchedOutline: {
+          borderColor: "var(--line-strong)",
         },
+      },
+    },
+    MuiInputLabel: {
+      styleOverrides: {
+        root: { color: "var(--muted)" },
       },
     },
   },

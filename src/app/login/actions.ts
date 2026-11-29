@@ -4,6 +4,7 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { createSessionToken, SESSION_COOKIE, SESSION_MAX_AGE } from "@/lib/crypto";
 import { checkPassword } from "@/lib/auth";
+import { safeNext } from "@/lib/safe-next";
 import { readSecret } from "@/lib/secrets";
 
 export type LoginState = { error: string | null };
@@ -22,5 +23,5 @@ export async function login(_state: LoginState, formData: FormData): Promise<Log
     path: "/",
     maxAge: SESSION_MAX_AGE,
   });
-  redirect("/");
+  redirect(safeNext(String(formData.get("next") ?? "")));
 }
