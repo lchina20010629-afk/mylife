@@ -2,8 +2,7 @@ import "server-only";
 
 import { cookies } from "next/headers";
 import { connection } from "next/server";
-import { NextResponse } from "next/server";
-import { passwordMatches, safeEqual, SESSION_COOKIE, verifySessionToken } from "@/lib/crypto";
+import { passwordMatches, SESSION_COOKIE, verifySessionToken } from "@/lib/crypto";
 import { readSecret } from "@/lib/secrets";
 
 export async function hasValidSession() {
@@ -22,14 +21,4 @@ export async function requireUser() {
 export async function checkPassword(password: string) {
   if (await passwordMatches(password)) return "ok" as const;
   return "invalid" as const;
-}
-
-export async function requireBot(request: Request) {
-  const expected = await readSecret("BOT_TOKEN");
-  const header = request.headers.get("authorization") ?? "";
-  const provided = header.startsWith("Bearer ") ? header.slice("Bearer ".length) : "";
-  if (!expected || !(await safeEqual(provided, expected))) {
-    return NextResponse.json({ error: "未授权" }, { status: 401 });
-  }
-  return null;
 }

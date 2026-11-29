@@ -6,14 +6,13 @@
 
 复制 `.env.example` 为 `.env.local`：
 
-- `BOT_TOKEN`：机器人调用接口时放在 `Authorization: Bearer` 后面。
 - `AUTH_SECRET`：可以不填。填写后用它签发登录 cookie，不填则用项目里自带的密钥。
 
 日记不进数据库。机器人推过来的内容写在项目里的 `data/journal.json`。手机每次打开，还会把这份内容和手机上已经留下的内容合并，存在浏览器本地。服务器上的文件如果没了，手机里已经收下的日记还在。页眉的「导出」会把手机里的全文下载成 JSON，可以另外备份。
 
 ## 机器人接口
 
-所有请求都要带 `Authorization: Bearer <BOT_TOKEN>`。日期使用 `YYYY-MM-DD`，按北京时间归天。
+日期使用 `YYYY-MM-DD`，按北京时间归天。接口不校验令牌。
 
 ### 推送原始消息
 
@@ -23,7 +22,6 @@
 
 ```bash
 curl -X POST "$ORIGIN/api/ingest/messages" \
-  -H "Authorization: Bearer $BOT_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"externalId":"msg-1","sentAt":"2026-11-24T13:05:00+08:00","text":"下午把泰语的声调又听了一遍。"}'
 ```
@@ -36,7 +34,6 @@ curl -X POST "$ORIGIN/api/ingest/messages" \
 
 ```bash
 curl -X POST "$ORIGIN/api/ingest/diaries" \
-  -H "Authorization: Bearer $BOT_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"date":"2026-11-24","title":"声调","body":"下午又把五个声调听了一遍。","status":"draft","revision":1}'
 ```
@@ -49,7 +46,6 @@ curl -X POST "$ORIGIN/api/ingest/diaries" \
 
 ```bash
 curl -X POST "$ORIGIN/api/ingest/studies" \
-  -H "Authorization: Bearer $BOT_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
     "date":"2026-11-24",
