@@ -12,14 +12,22 @@ export type StoredMessage = {
   createdAt: string;
 };
 
+export type DiaryCipher = {
+  version: 1;
+  kdf: "pbkdf2-sha256";
+  iterations: number;
+  salt: string;
+  iv: string;
+  ciphertext: string;
+};
+
 export type StoredDiary = {
   id: string;
   date: string;
-  title: string;
-  body: string;
   status: DiaryStatus;
   revision: number;
   createdAt: string;
+  cipher: DiaryCipher;
 };
 
 export type StoredStudy = {
@@ -48,11 +56,10 @@ export type DayBundle = {
   date: string;
   messages: { externalId: string; sentAt: string; text: string; day: string }[];
   diary: {
-    title: string;
-    body: string;
     status: DiaryStatus;
     revision: number;
     createdAt: string;
+    cipher: DiaryCipher;
   } | null;
   study: {
     totalMinutes: number;
@@ -152,11 +159,10 @@ export function dayFromJournal(journal: JournalFile, date: string): DayBundle {
     messages,
     diary: diary
       ? {
-          title: diary.title,
-          body: diary.body,
           status: diary.status === "final" ? "final" : "draft",
           revision: diary.revision,
           createdAt: diary.createdAt,
+          cipher: diary.cipher,
         }
       : null,
     study: study
@@ -177,9 +183,9 @@ export function dayFromJournal(journal: JournalFile, date: string): DayBundle {
   };
 }
 
-export function latestDiaries(journal: Pick<JournalFile, "diaries">) {
+export function latestDiaries<T extends { date: string; revision: number }>(journal: { diaries: T[] }) {
   const seen = new Set<string>();
-  const latest = [];
+  const latest: T[] = [];
   for (const diary of [...journal.diaries].sort((a, b) => b.date.localeCompare(a.date) || b.revision - a.revision)) {
     if (seen.has(diary.date)) continue;
     seen.add(diary.date);

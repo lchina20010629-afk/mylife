@@ -116,35 +116,38 @@ function parseStudySection(value: unknown): StudySection {
   };
 }
 
-export function serializeDiary(diary: Pick<StoredDiary, "title" | "status" | "revision" | "body" | "createdAt">) {
-  return newline(
-    [
-      "---",
-      `title: ${quoted(diary.title)}`,
-      `status: ${diary.status}`,
-      `revision: ${diary.revision}`,
-      `updatedAt: ${quoted(diary.createdAt)}`,
-      "---",
-      "",
-      diary.body,
-    ].join("\n"),
-  );
-}
+const DIARY_MIN_ITERATIONS = 210_000;
 
 export function parseDiaryFile(text: string, date: string): StoredDiary {
   const { meta, body } = splitFrontmatter(text);
+  if ("title" in meta || "body" in meta) throw new Error("日记档案不能包含明文标题或正文");
   const status = meta.status === "final" ? "final" : meta.status === "draft" ? "draft" : null;
   const revision = Number(meta.revision);
+  const iterations = Number(meta.iterations);
+  const version = Number(meta.version);
   if (!status || !Number.isInteger(revision) || revision <= 0) throw new Error("日记档案缺少 status 或 revision");
-  const updatedAt = meta.updatedAt || new Date(0).toISOString();
+  if (version !== 1 || meta.kdf !== "pbkdf2-sha256") throw new Error("日记档案的加密方式无法识别");
+  if (!Number.isInteger(iterations) || iterations < DIARY_MIN_ITERATIONS || iterations > 5_000_000) {
+    throw new Error("日记档案的迭代次数不符合要求");
+  }
+  const ciphertext = body.replace(/\s+/g, "");
+  if (!meta.salt || !meta.iv || !/^[A-Za-z0-9+/]+={0,2}$/.test(ciphertext)) {
+    throw new Error("日记档案不是加密格式");
+  }
   return {
     id: `${date}:${revision}`,
     date,
-    title: meta.title ?? "",
-    body: body.replace(/\s+$/, ""),
     status,
     revision,
-    createdAt: updatedAt,
+    createdAt: meta.updatedAt || new Date(0).toISOString(),
+    cipher: {
+      version: 1,
+      kdf: "pbkdf2-sha256",
+      iterations,
+      salt: meta.salt,
+      iv: meta.iv,
+      ciphertext,
+    },
   };
 }
 

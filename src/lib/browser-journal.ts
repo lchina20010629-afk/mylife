@@ -41,10 +41,32 @@ async function deleteKey(key: string) {
 
 function asDiaries(value: unknown): StoredDiary[] {
   if (!Array.isArray(value)) return [];
-  return value.filter((item): item is StoredDiary => {
-    if (!item || typeof item !== "object") return false;
-    const diary = item as StoredDiary;
-    return typeof diary.date === "string" && typeof diary.body === "string" && typeof diary.revision === "number";
+  return value.flatMap((item) => {
+    if (!item || typeof item !== "object") return [];
+    const diary = item as Partial<StoredDiary> & { title?: unknown; body?: unknown };
+    if (typeof diary.title === "string" || typeof diary.body === "string") return [];
+    if (typeof diary.date !== "string" || typeof diary.revision !== "number") return [];
+    const cipher = diary.cipher;
+    if (!cipher || cipher.version !== 1 || cipher.kdf !== "pbkdf2-sha256") return [];
+    if (typeof cipher.ciphertext !== "string" || typeof cipher.salt !== "string" || typeof cipher.iv !== "string") return [];
+    if (!Number.isInteger(cipher.iterations) || cipher.iterations < 210_000) return [];
+    return [
+      {
+        id: typeof diary.id === "string" ? diary.id : `${diary.date}:${diary.revision}`,
+        date: diary.date,
+        status: diary.status === "final" ? "final" : "draft",
+        revision: diary.revision,
+        createdAt: typeof diary.createdAt === "string" ? diary.createdAt : "",
+        cipher: {
+          version: 1,
+          kdf: "pbkdf2-sha256",
+          iterations: cipher.iterations,
+          salt: cipher.salt,
+          iv: cipher.iv,
+          ciphertext: cipher.ciphertext,
+        },
+      },
+    ];
   });
 }
 
@@ -53,7 +75,7 @@ export async function loadPublicJournal() {
   if (saved) return publicJournal(saved);
   const legacy = normalizeJournal(await readKey(legacyKey).catch(() => null));
   if (!legacy) return emptyJournal();
-  if (legacy.diaries.length) await writeKey(diaryKey, legacy.diaries).catch(() => undefined);
+  await deleteKey(legacyKey).catch(() => undefined);
   const stripped = publicJournal(legacy);
   await writeKey(publicKey, stripped).catch(() => undefined);
   await deleteKey(legacyKey).catch(() => undefined);
@@ -69,7 +91,7 @@ export async function loadDiaryBackup() {
 }
 
 export async function saveDiaryBackup(diaries: StoredDiary[]) {
-  await writeKey(diaryKey, diaries);
+  await writeKey(diaryKey, asDiaries(diaries));
 }
 
 export async function clearDiaryBackup() {
@@ -78,7 +100,7 @@ export async function clearDiaryBackup() {
   if (legacy?.diaries.length) await deleteKey(legacyKey).catch(() => undefined);
 }
 
-export function downloadJournal(journal: JournalFile) {
+export function downloadJournal(journal: unknown) {
   const blob = new Blob([JSON.stringify(journal, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");

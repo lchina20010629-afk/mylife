@@ -1,6 +1,6 @@
 "use client";
 
-import { useDiaries } from "@/components/diary-provider";
+import { DiaryUnlock, useDiaries } from "@/components/diary-provider";
 import { PageBody } from "@/components/page-body";
 import { CardLink, PageTitle } from "@/components/ui";
 import { EmptyState } from "@/components/empty-state";
@@ -21,6 +21,7 @@ export default function DiaryIndexPage() {
   return (
     <PageBody>
       <PageTitle title="日记" />
+      <DiaryUnlock />
       {rows.length === 0 ? (
         <EmptyState title="日记还是空白的" body="成篇推送过来之后，会按天留在这里。" />
       ) : (
@@ -41,7 +42,7 @@ export default function DiaryIndexPage() {
                         </h3>
                         <StatusPill status={status} />
                       </div>
-                      <p className="excerpt">{item.title || excerpt(item.body) || "这一天"}</p>
+                      <p className="excerpt">{item.error ?? (item.title || excerpt(item.body) || "这一天")}</p>
                     </CardLink>
                   );
                 })}

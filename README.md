@@ -32,20 +32,14 @@
 
 ### 日记
 
-一天一份 Markdown，只保留最新修订。front matter：
+一天一份。标题和正文用登录口令做 AES-256-GCM，不在仓库里留明文。front matter 只有 `version`、`status`、`revision`、`updatedAt`、`kdf`、`iterations`、`salt`、`iv`，后面一行是密文。格式和这条命令写在 [content/README.md](content/README.md)：
 
-```markdown
----
-title: "声调"
-status: final
-revision: 2
-updatedAt: "2026-11-29T02:00:00.000Z"
----
-
-正文。
+```bash
+MYLIFE_DIARY_PASSWORD='口令' node scripts/encrypt-diary.mjs \
+  --date 2026-11-29 --title "标题" --status final --revision 1 --body "正文"
 ```
 
-`status` 是 `draft` 或 `final`。`revision` 从 1 起，新版必须更大，然后覆盖这一份文件。旧修订留在 Git 历史里。
+`status` 是 `draft` 或 `final`。`revision` 从 1 起，新版必须更大，然后覆盖这一份文件。旧修订留在 Git 历史里。浏览器在登录之后才解开；退出时丢掉口令。
 
 ### 简报
 
@@ -81,7 +75,7 @@ updatedAt: "2026-11-29T02:00:00.000Z"
 
 `POST /api/ingest/messages`、`/api/ingest/diaries`、`/api/ingest/studies`、`/api/ingest/news` 都返回 `410`。它们不再保存任何内容。
 
-`GET /api/days/YYYY-MM-DD` 仍从这些文件读。未登录时 `diary` 为 `null`。登录后才带上这一天的日记。`GET /api/feed` 只有消息、学习和简报。
+`GET /api/days/YYYY-MM-DD` 仍从这些文件读。未登录时 `diary` 为 `null`。登录后这一天的日记只有密文，标题和正文要在浏览器里解开。`GET /api/feed` 只有消息、学习和简报。
 
 ## 谁要登录
 
@@ -93,7 +87,7 @@ updatedAt: "2026-11-29T02:00:00.000Z"
 
 ## 日记和公开仓库
 
-日记文件就在这个 Git 仓库里。**这个仓库目前是 Public。任何人都能在 GitHub 上直接读到 `content/diary/`，跟网页有没有口令无关。** 网页口令只挡住网站上的日记页面和接口。
+日记文件在这个公开仓库里，但标题和正文是 AES-256-GCM 密文。口令只在浏览器这个标签页里，用来登录和解开日记；服务器只保存原来的口令哈希，用来核对登录。
 
 建议把 `lchina20010629-afk/mylife` 设成 Private。Vercel 可以部署私有仓库。
 
