@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   turbopack: {},
   allowedDevOrigins: ["127.0.0.1"],
+  outputFileTracingIncludes: {
+    "/*": ["./content/**/*"],
+    "/**/*": ["./content/**/*"],
+  },
 };
 
 export default withSerwist(nextConfig);

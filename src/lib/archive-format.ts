@@ -81,6 +81,7 @@ export function parseStudyFile(text: string, date: string): StoredStudy {
   if (!value || typeof value !== "object") throw new Error("学习档案不是 JSON 对象");
   const record = value as Partial<StoredStudy>;
   if (!Array.isArray(record.sections)) throw new Error("学习档案缺少 sections");
+  if (typeof record.date === "string" && record.date !== date) throw new Error("学习档案日期和文件名不一致");
   const sections = record.sections.map((section) => parseStudySection(section));
   const seen = new Set(sections.map((section) => section.kind));
   if (seen.size !== STUDY_KINDS.length || sections.length !== STUDY_KINDS.length) {
@@ -88,6 +89,7 @@ export function parseStudyFile(text: string, date: string): StoredStudy {
   }
   const ordered = STUDY_KINDS.map((meta) => sections.find((section) => section.kind === meta.kind)!);
   const total = ordered.reduce((sum, section) => sum + section.minutes, 0);
+  if (total > 30) throw new Error(`学习档案合计 ${total} 分钟，需要在 30 分钟以内`);
   return {
     date,
     totalMinutes: total,
@@ -162,10 +164,12 @@ export function parseNewsFile(text: string, date: string): StoredNews {
   const marker = /<!--\s*section:(world|web3|malaysia)\s*-->/g;
   const matches = [...body.matchAll(marker)];
   if (!matches.length) {
+    const whole = body.trim();
+    if (!whole) throw new Error("简报档案正文是空的");
     return {
       date,
       title,
-      body: body.trim(),
+      body: whole,
       sections: [],
       updatedAt: meta.updatedAt || new Date(0).toISOString(),
     };
@@ -185,8 +189,10 @@ export function parseNewsFile(text: string, date: string): StoredNews {
     };
   });
   const seen = new Set(sections.map((section) => section.kind));
-  if (seen.size !== sections.length || sections.some((section) => !isNewsKind(section.kind))) {
-    throw new Error("简报栏目重复或无法识别");
+  const required: NewsKind[] = ["world", "web3", "malaysia"];
+  const complete = seen.size === 3 && required.every((kind) => seen.has(kind));
+  if (!complete || sections.some((section) => !isNewsKind(section.kind) || !section.body)) {
+    throw new Error("简报栏目需要 world、web3、malaysia 各一段，且正文不能空");
   }
   return {
     date,
@@ -218,6 +224,10 @@ export function serializeMessages(date: string, messages: StoredMessage[]) {
 
 export function parseMessagesFile(text: string, date: string): StoredMessage[] {
   const value: unknown = JSON.parse(text);
+  if (value && typeof value === "object" && !Array.isArray(value)) {
+    const record = value as { date?: unknown };
+    if (typeof record.date === "string" && record.date !== date) throw new Error("消息档案日期和文件名不一致");
+  }
   const list = Array.isArray(value)
     ? value
     : value && typeof value === "object" && Array.isArray((value as { messages?: unknown }).messages)

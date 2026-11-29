@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "totalMinutes": 30,
+  "updatedAt": "2026-11-29T02:00:00.000Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "锚定效应：第一个价格说了算",
+      "minutes": 8,
+      "body": "锚定效应是指人会不自觉地抓住最先听到的数字，后面的判断都绕着它转。\n\n标价、报价、谈判都一样。对方先说出的价格，会变成你心里的参照；你先说出的价格，也会变成对方的参照。\n\n今天只记这一句：第一个价格说了算。听到一个数字时，先问自己这是事实，还是对方放下的锚。"
+    },
+    {
+      "kind": "english",
+      "title": "Three ways to say \"I'm busy\"",
+      "minutes": 8,
+      "body": "三种说法，从眼前走不开，到事情太多，再到改约以后。\n\n眼前走不开：[I'm tied up right now.](#say-en)\n\n事情太多：[I have a lot on my plate.](#say-en)\n\n稍后再说：[Can I get back to you later?](#say-en)"
+    },
+    {
+      "kind": "thai",
+      "title": "第一课：你好和谢谢",
+      "minutes": 8,
+      "body": "见面先问好，受助或道别时道谢。句尾的 ครับ 用在对男士或正式场合，ค่ะ 用在对女士。\n\n你好，对男士：[สวัสดีครับ](#say-th) 读作 sa-wat-dee khrap。\n\n你好，对女士：[สวัสดีค่ะ](#say-th) 读作 sa-wat-dee kha。\n\n谢谢，对男士：[ขอบคุณครับ](#say-th) 读作 khop-khun khrap。\n\n谢谢，对女士：[ขอบคุณค่ะ](#say-th) 读作 khop-khun kha。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "一次只做一件事",
+      "minutes": 6,
+      "body": "一次只做一件事。做完，再打开下一件。\n\n两件事一起抓的时候，注意力会不停地换手，两件常常都停在半路。今天如果只记住一句，就是这一句。"
+    }
+  ]
+}

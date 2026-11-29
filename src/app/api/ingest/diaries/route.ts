@@ -1,28 +1,5 @@
-import { NextResponse } from "next/server";
-import { apiFailure, parseDiary, readJson } from "@/lib/http";
-import { saveDiary } from "@/lib/queries";
+import { ingestRetired } from "@/lib/ingest-retired";
 
-export async function POST(request: Request) {
-  const body = await readJson(request);
-  if (!body.ok) return body.response;
-  const parsed = parseDiary(body.value);
-  if (!parsed.ok) return parsed.response;
-  try {
-    const saved = await saveDiary(parsed.diary);
-    if (!saved.ok) {
-      return NextResponse.json(
-        { error: saved.error, currentRevision: saved.currentRevision },
-        { status: saved.status },
-      );
-    }
-    return NextResponse.json({
-      ok: true,
-      date: parsed.diary.date,
-      revision: saved.revision,
-      status: saved.status,
-      duplicate: saved.duplicate,
-    });
-  } catch (error) {
-    return apiFailure(error);
-  }
+export function POST() {
+  return ingestRetired();
 }
