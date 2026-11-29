@@ -21,14 +21,9 @@
 
 ### 学习
 
-一天一份 JSON。`date` 与文件名相同。四段 `business`、`english`、`thai`、`cultivation` 各一次，分钟数是正整数，合计不超过 30。
+一天一份 JSON。`date` 与文件名相同。四段 `business`、`english`、`thai`、`cultivation` 各一次，分钟数是正整数，合计不超过 30。每一段单独打开：`/study/YYYY-MM-DD/business` 这样的地址。当天的目录页会进入排在最前面的那一课。
 
-英语和泰语要点读的句子写成普通 Markdown 链接，短语里不要写 `]`：
-
-- 泰语（`th-TH`）：`[สวัสดีครับ](#say-th)`
-- 英语（`en-US`）：`[I'm tied up right now.](#say-en)`
-
-页面在这句话旁边放喇叭。英语段和泰语段另外有「朗读整段」。不要用 `speak:` 协议。
+英语要有剑桥英国音音标，泰语要有逐音节、带声调符号的读音。字段、旧文件怎么兼容，写在 [content/README.md](content/README.md)。短语里不要写 `]`。英语段和泰语段可以点整段朗读，每一句也有自己的喇叭。不要用 `speak:` 协议。
 
 ### 日记
 

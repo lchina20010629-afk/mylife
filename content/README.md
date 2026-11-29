@@ -8,7 +8,9 @@
 
 ## 学习 `content/study/YYYY-MM-DD.json`
 
-一天一份。同一天要改，就覆盖这个文件再提交。
+一天一份。同一天要改，就覆盖这个文件再提交。页面按四个模块分开：`/study/YYYY-MM-DD/business`、`english`、`thai`、`cultivation`。`/study/YYYY-MM-DD` 会打开这一天排在最前面、而且档案里有的那一课。
+
+商业和修身只写 Markdown 正文。英语和泰语必须带下面的读音字段，页面才把音标和声调画出来。只有正文、没有这些字段的旧文件仍能打开，英语和泰语会退回 Markdown，不要再按旧写法交新的一天。
 
 ```json
 {
@@ -16,21 +18,97 @@
   "totalMinutes": 30,
   "updatedAt": "2026-11-29T02:00:00.000Z",
   "sections": [
-    { "kind": "business", "title": "标题", "minutes": 8, "body": "正文" },
-    { "kind": "english", "title": "标题", "minutes": 8, "body": "先听：[I'm tied up right now.](#say-en)" },
-    { "kind": "thai", "title": "标题", "minutes": 8, "body": "先听：[สวัสดีครับ](#say-th)" },
-    { "kind": "cultivation", "title": "标题", "minutes": 6, "body": "正文" }
+    {
+      "kind": "business",
+      "title": "标题",
+      "minutes": 8,
+      "body": "Markdown 正文"
+    },
+    {
+      "kind": "english",
+      "title": "标题",
+      "minutes": 8,
+      "body": "小练习的纯文本备份",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面。",
+      "phrases": [
+        {
+          "text": "I'm tied up right now.",
+          "ipa": "/aɪm ˈtaɪd ʌp ˌraɪt ˈnaʊ/",
+          "meaning": "我现在走不开。",
+          "note": "重音在 tied。"
+        }
+      ],
+      "example": {
+        "text": "Sorry, I'm tied up in a meeting.",
+        "ipa": "/ˈsɒr.i aɪm ˈtaɪd ʌp ɪn ə ˈmiː.tɪŋ/",
+        "meaning": "不好意思，我正在开会，走不开。"
+      },
+      "practice": "用下面这句说一件最近的事，大声读三遍。",
+      "drill": {
+        "text": "a lot on my plate",
+        "ipa": "/ə ˈlɒt ɒn maɪ ˈpleɪt/",
+        "meaning": "手上事情很多。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "标题",
+      "minutes": 8,
+      "body": "小练习的纯文本备份",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ。",
+      "items": [
+        {
+          "script": "สวัสดี",
+          "meaning": "你好，也可以用来再见。",
+          "syllables": [
+            { "roman": "sà", "tone": "low" },
+            { "roman": "wàt", "tone": "low" },
+            { "roman": "dii", "tone": "mid" }
+          ]
+        },
+        {
+          "script": "ครับ",
+          "meaning": "礼貌词，加在句末。",
+          "speaker": "male",
+          "syllables": [{ "roman": "khráp", "tone": "high" }]
+        }
+      ],
+      "practice": "对着镜子说五遍，记得加上自己的礼貌词。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "标题",
+      "minutes": 6,
+      "body": "Markdown 正文"
+    }
   ]
 }
 ```
 
 - `date` 必须和文件名相同。
 - `sections` 正好四段，`business`、`english`、`thai`、`cultivation` 各一次。顺序不限，页面会按这个顺序排。
-- `minutes` 是正整数。四段相加不能超过 30，`totalMinutes` 写成这个和。
+- `minutes` 是 1 到 30 的整数。四段相加不能超过 30。写了 `totalMinutes` 就必须等于这个和；不写就由页面按四段相加。
 - `title` 和 `body` 不能空。`updatedAt` 用 ISO-8601。
-- 英语和泰语里要点读的句子写成普通链接，短语里不要写 `]`：
-  - 英语 `en-US`：`[I'm tied up right now.](#say-en)`
-  - 泰语 `th-TH`：`[สวัสดีครับ](#say-th)`
+- 段落里不能多写上面没列出的字段。
+- `body` 仍然必填。英语和泰语有读音字段时，页面不把 `body` 当课文渲染，只把它留作纯文本备份，写成和 `practice` 一样的一句话即可。
+- 英语一旦写了 `phrases`、`example`、`drill`、`practice`、`aside` 里的任何一个，`phrases` 和 `example` 就都必填。`phrases` 是 1 到 8 条。每条以及 `example`、`drill` 都要有 `text`、`ipa`、`meaning`。`note` 可省略。
+- 泰语一旦写了 `items`、`practice`、`aside` 里的任何一个，`items` 就必填，1 到 16 条。每条要有泰文 `script`、`meaning`，以及至少 1 个、最多 8 个 `syllables`。`speaker` 只能是 `male`（男生说）或 `female`（女生说），可省略。`note` 可省略。
+- 要朗读的 `text` 和 `script` 里不能写 `]`。
+- 旧文件如果只有 `kind`、`title`、`minutes`、`body`，解析不会失败。正文里的旧朗读链接也还能点：`[I'm tied up right now.](#say-en)`、`[สวัสดีครับ](#say-th)`。`#say-en` 请求英语（英国）语音，和剑桥英国音一致。手机上没有 English (UK) 时，会先用别的英语读出来，并提示去系统设置下载。新的一天不要靠这种链接代替音标。
+
+英语音标用剑桥词典的英国音，整条放在一对 `/` 里。词和词之间用空格。重音 `ˈ` 放在重读音节前面，次重音用 `ˌ`。一条短语里只要有空格，就必须有 `ˈ`。清辅音用 `ɡ`，不要用字母 g。弱读按词典：`a` 是 `/ə/`，`an` 是 `/ən/`，不重读的 `can` 是 `/kən/`。不要自己造符号。
+
+泰语罗马音全站只用这一套，和声调名对得上。一个 `syllables` 元素是一个音节，不要在 `roman` 里写空格或连字符。长元音写两遍（`ii`、`ɔɔ`），短元音写一遍。送气用 `kh`、`ph`、`th`，不送气用 `k`、`p`、`t`。元音用 `a i u e o ɔ ə ɛ ʉ æ ɨ`。声调符号写在该音节第一个元音上：
+
+| `tone` | 符号 | 例子 |
+| --- | --- | --- |
+| `mid` | 不加 | `dii`、`khun` |
+| `low` | `̀`，如 à | `sà`、`wàt`、`khɔ̀ɔp` |
+| `falling` | `̂`，如 â | `khâ` |
+| `high` | `́`，如 á | `khráp` |
+| `rising` | `̌`，如 ǎ | `mǎa` |
+
+中声不要加符号。另外四种必须正好有一个对应的符号，而且 `tone` 要和符号一致。声调对照词典或教材里的实际读音，不要按英文拼写猜。`สวัสดี` 是低、低、中：`sà-wàt-dii`。`ขอบคุณ` 是低、中：`khɔ̀ɔp-khun`。`ครับ` 是高声 `khráp`，只有男生说。`ค่ะ` 是降声 `khâ`，只有女生说。这是说话人自己的性别，不是在对男的或对女的说。疑问用的 `คะ`（高声 `khá`）是另一个词。
 
 ## 日记 `content/diary/YYYY-MM-DD.md`
 

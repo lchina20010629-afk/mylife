@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { isDayKey } from "@/lib/dates";
 import { NEWS_KINDS, newsLabel, type NewsKind, type NewsSection } from "@/lib/news";
-import { STUDY_KINDS, type StudyKind, type StudySection } from "@/lib/study";
+import { STUDY_KINDS, type StudySection } from "@/lib/study";
+import { readStudySection } from "@/lib/study-lesson";
 
 export function apiFailure(error: unknown) {
   console.error(error);
@@ -71,27 +72,27 @@ export function parseDiary(value: unknown) {
   };
 }
 
-const kinds = STUDY_KINDS.map((item) => item.kind) as [StudyKind, ...StudyKind[]];
-
-const sectionSchema = z.object({
-  kind: z.enum(kinds, "kind 只能是 business、english、thai、cultivation"),
-  title: z.string().trim().min(1, "学习段落需要标题").max(200, "标题过长"),
-  minutes: z.number().int("minutes 需要是正整数").positive("minutes 需要是正整数").max(30, "单段不能超过 30 分钟"),
-  body: z.string().trim().min(1, "学习段落正文是空的").max(50000, "学习段落过长"),
-});
-
 export function parseStudy(value: unknown) {
-  const parsed = z
-    .object({
-      date: z.string(),
-      sections: z.array(sectionSchema).length(4, "需要正好四段：商业、英语、泰语、修身养性"),
-    })
-    .safeParse(value);
-  if (!parsed.success) return { ok: false as const, response: invalid(parsed.error) };
-  if (!isDayKey(parsed.data.date)) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    return { ok: false as const, response: NextResponse.json({ error: "请求格式不正确" }, { status: 400 }) };
+  }
+  const record = value as { date?: unknown; sections?: unknown };
+  if (typeof record.date !== "string" || !isDayKey(record.date)) {
     return { ok: false as const, response: NextResponse.json({ error: "date 需要是 YYYY-MM-DD" }, { status: 400 }) };
   }
-  const sections = parsed.data.sections as StudySection[];
+  if (!Array.isArray(record.sections) || record.sections.length !== 4) {
+    return {
+      ok: false as const,
+      response: NextResponse.json({ error: "需要正好四段：商业、英语、泰语、修身养性" }, { status: 400 }),
+    };
+  }
+  let sections: StudySection[];
+  try {
+    sections = record.sections.map((section) => readStudySection(section));
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "学习段落格式不对";
+    return { ok: false as const, response: NextResponse.json({ error: message }, { status: 400 }) };
+  }
   const seen = new Set(sections.map((section) => section.kind));
   if (seen.size !== 4) {
     return {
@@ -107,7 +108,7 @@ export function parseStudy(value: unknown) {
     };
   }
   const ordered = STUDY_KINDS.map((meta) => sections.find((section) => section.kind === meta.kind)!);
-  return { ok: true as const, study: { date: parsed.data.date, sections: ordered } };
+  return { ok: true as const, study: { date: record.date, sections: ordered } };
 }
 
 const newsKinds = NEWS_KINDS.map((item) => item.kind) as [NewsKind, ...NewsKind[]];

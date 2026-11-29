@@ -6,6 +6,7 @@ import { CardLink, PageTitle } from "@/components/ui";
 import { EmptyState } from "@/components/empty-state";
 import { TimeBar } from "@/components/time-bar";
 import { dayParts } from "@/lib/dates";
+import { firstStudyKind, studyHref } from "@/lib/study";
 
 export default function StudyIndexPage() {
   const rows = [...useJournal().studies].sort((a, b) => b.date.localeCompare(a.date));
@@ -19,7 +20,7 @@ export default function StudyIndexPage() {
           {rows.map((row) => {
             const label = dayParts(row.date);
             return (
-              <CardLink key={row.date} href={`/study/${row.date}`}>
+              <CardLink key={row.date} href={studyHref(row.date, firstStudyKind(row.sections))}>
                 <div className="card-top">
                   <h3 className="card-title">
                     {label.title}
