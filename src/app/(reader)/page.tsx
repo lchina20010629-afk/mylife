@@ -7,6 +7,7 @@ import { EmptyState } from "@/components/empty-state";
 import { TimeBar } from "@/components/time-bar";
 import { dayParts, formatClock, todayInBeijing } from "@/lib/dates";
 import { dayFromJournal } from "@/lib/journal";
+import { firstStudyKind, studyHref } from "@/lib/study";
 import { excerpt } from "@/lib/text";
 
 export default function TodayPage() {
@@ -33,7 +34,7 @@ export default function TodayPage() {
 
       <SectionLabel>学习</SectionLabel>
       {day.study ? (
-        <CardLink href={`/study/${today}`}>
+        <CardLink href={studyHref(today, firstStudyKind(day.study.sections))}>
           <div className="card-top">
             <h3 className="card-title">今日功课</h3>
             <p className="card-meta">{day.study.totalMinutes} 分钟</p>

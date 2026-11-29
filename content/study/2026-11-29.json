@@ -11,13 +11,196 @@
       "kind": "english",
       "title": "Three ways to say \"I'm busy\"",
       "minutes": 8,
-      "body": "**今日表达**\n1. [I'm tied up right now.](#say-en) 我现在走不开。\n2. [I've got a lot on my plate.](#say-en) 我手上事情很多。\n3. [I'm swamped this week.](#say-en) 我这周忙得不可开交。\n\n**例句**：[Sorry, I'm tied up in a meeting. Can I call you back in an hour?](#say-en)\n\n**小练习**：用 [a lot on my plate](#say-en) 说一句你最近的真实情况，大声读三遍。"
+      "body": "用 a lot on my plate 说一件你最近的真实情况，大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面。",
+      "phrases": [
+        {
+          "text": "I'm tied up right now.",
+          "ipa": "/aɪm ˈtaɪd ʌp ˌraɪt ˈnaʊ/",
+          "meaning": "我现在走不开。",
+          "note": "重音在 tied /taɪd/，元音和 my 一样，不是 tea 的 /iː/。up 读 /ʌp/，和 cup 一样，这里不重读。"
+        },
+        {
+          "text": "I've got a lot on my plate.",
+          "ipa": "/aɪv ɡɒt ə ˈlɒt ɒn maɪ ˈpleɪt/",
+          "meaning": "我手上事情很多。",
+          "note": "a 读弱式 /ə/，不要读成字母名 /eɪ/。lot 和 on 都是英国音 /ɒ/，和 sock 一样。这句的重音在 plate。"
+        },
+        {
+          "text": "I'm swamped this week.",
+          "ipa": "/aɪm ˈswɒmpt ðɪs ˈwiːk/",
+          "meaning": "我这周忙得不可开交。",
+          "note": "swamped 只有一个音节。剑桥词典里 swamp 是 /swɒmp/，-ed 跟在清辅音 /p/ 后面读 /t/，所以是 /swɒmpt/。不要在结尾再加一个元音。week 是长音 /wiːk/。"
+        }
+      ],
+      "example": {
+        "text": "Sorry, I'm tied up in a meeting. Can I call you back in an hour?",
+        "ipa": "/ˈsɒr.i aɪm ˈtaɪd ʌp ɪn ə ˈmiː.tɪŋ kən aɪ ˈkɔːl juː ˈbæk ɪn ən ˈaʊə/",
+        "meaning": "不好意思，我正在开会，走不开。一小时后回你电话，可以吗？",
+        "note": "Sorry 重音在第一音节 /ˈsɒr.i/。Can I 里的 can 用弱式 /kən/，不是强调时的 /kæn/。hour 在句末，英国音不把后面的 r 读出来，是 /ˈaʊə/。"
+      },
+      "practice": "用下面这句说一件你最近的真实情况，大声读三遍。",
+      "drill": {
+        "text": "a lot on my plate",
+        "ipa": "/ə ˈlɒt ɒn maɪ ˈpleɪt/",
+        "meaning": "手上事情很多。"
+      }
     },
     {
       "kind": "thai",
       "title": "第一课：你好和谢谢",
       "minutes": 8,
-      "body": "**今天只学两句**\n\n| 泰语 | 读音 | 意思 |\n|---|---|---|\n| [สวัสดี](#say-th) | sà-wàt-dii | 你好 / 再见 |\n| [ขอบคุณ](#say-th) | khàwp-khun | 谢谢 |\n\n**礼貌尾音**：泰语句末要加礼貌词。男生说 [ครับ](#say-th)（khráp），女生说 [ค่ะ](#say-th)（khâ）。\n- 女生：[สวัสดีค่ะ](#say-th)（sà-wàt-dii khâ）\n- 男生：[ขอบคุณครับ](#say-th)（khàwp-khun khráp）\n\n**小练习**：对着镜子说五遍「你好」和「谢谢」，记得加上尾音。"
+      "body": "对着镜子说五遍「你好」和「谢谢」，每次都加上你自己的礼貌词。",
+      "aside": "礼貌词加在句末，只表示说话的人是男生还是女生，不是看对方。男生用 ครับ，女生用 ค่ะ。",
+      "items": [
+        {
+          "script": "สวัสดี",
+          "meaning": "你好，也可以用来再见。",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "wàt",
+              "tone": "low"
+            },
+            {
+              "roman": "dii",
+              "tone": "mid"
+            }
+          ],
+          "note": "sà 和 wàt 都是低声，而且短，不要拉长，也不要在结尾往上扬。dii 是中声，平着说完。第二个音节不是「寺庙」วัด 的高声。"
+        },
+        {
+          "script": "ขอบคุณ",
+          "meaning": "谢谢。",
+          "syllables": [
+            {
+              "roman": "khɔ̀ɔp",
+              "tone": "low"
+            },
+            {
+              "roman": "khun",
+              "tone": "mid"
+            }
+          ],
+          "note": "khɔ̀ɔp 是低声、长的开口 o，结尾的 p 把气停住。khun 是中声、短 u。"
+        },
+        {
+          "script": "ครับ",
+          "meaning": "礼貌词，加在句末。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "高声，很短。说话的人是男生才用，不管对方是谁。"
+        },
+        {
+          "script": "ค่ะ",
+          "meaning": "礼貌词，加在句末。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "降声，短 a。说话的人是女生才用。疑问句末的 คะ 是另一个词，高声 khá，这里不要读成那个。"
+        },
+        {
+          "script": "สวัสดีครับ",
+          "meaning": "你好。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "wàt",
+              "tone": "low"
+            },
+            {
+              "roman": "dii",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "四个音节的声调是低、低、中、高。"
+        },
+        {
+          "script": "สวัสดีค่ะ",
+          "meaning": "你好。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "wàt",
+              "tone": "low"
+            },
+            {
+              "roman": "dii",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "四个音节的声调是低、低、中、降。"
+        },
+        {
+          "script": "ขอบคุณครับ",
+          "meaning": "谢谢。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "khɔ̀ɔp",
+              "tone": "low"
+            },
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "三个音节的声调是低、中、高。"
+        },
+        {
+          "script": "ขอบคุณค่ะ",
+          "meaning": "谢谢。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "khɔ̀ɔp",
+              "tone": "low"
+            },
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "三个音节的声调是低、中、降。"
+        }
+      ],
+      "practice": "对着镜子说五遍「你好」和「谢谢」，每次都加上你自己的礼貌词。"
     },
     {
       "kind": "cultivation",
@@ -27,5 +210,5 @@
     }
   ],
   "totalMinutes": 30,
-  "updatedAt": "2026-11-29T03:00:00.000Z"
+  "updatedAt": "2026-11-29T12:00:00.000Z"
 }

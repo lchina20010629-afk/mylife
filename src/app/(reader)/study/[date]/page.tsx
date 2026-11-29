@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { dayParts, isDayKey } from "@/lib/dates";
-import { StudyArticle } from "./article";
+import { getDay } from "@/lib/queries";
+import { firstStudyKind, studyHref } from "@/lib/study";
 
 export async function generateMetadata({
   params,
@@ -12,8 +13,9 @@ export async function generateMetadata({
   return { title: isDayKey(date) ? `${dayParts(date).full} · 学习` : "学习" };
 }
 
-export default async function StudyPage({ params }: { params: Promise<{ date: string }> }) {
+export default async function StudyDatePage({ params }: { params: Promise<{ date: string }> }) {
   const { date } = await params;
   if (!isDayKey(date)) notFound();
-  return <StudyArticle date={date} />;
+  const day = await getDay(date);
+  redirect(studyHref(date, firstStudyKind(day.study?.sections ?? [])));
 }

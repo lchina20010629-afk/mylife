@@ -1,3 +1,13 @@
+@font-face {
+  font-family: "Lesson Sans";
+  src: url("../fonts/lesson-sans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0100-024F, U+0250-02AF, U+02B0-02FF, U+0300-036F, U+1D00-1DBF;
+}
+
 :root,
 html[data-theme="classic"] {
   --bg: #f3eee4;
@@ -16,10 +26,21 @@ html[data-theme="classic"] {
   --font-serif: "Noto Serif SC", "Songti SC", "Source Han Serif SC", serif;
   --font-latin: "Newsreader", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
   --font-thai: "Noto Sans Thai", "Thonburi", "Leelawadee UI", sans-serif;
+  --font-ipa: "Lesson Sans", var(--font-sans);
+  --tone-mid: #1a1a2e;
+  --tone-low: #2e6bc4;
+  --tone-falling: #c4272f;
+  --tone-high: #2e7d32;
+  --tone-rising: #7b2d8e;
   color-scheme: light;
 }
 
 html[data-theme="luxe"] {
+  --tone-mid: #c8cad4;
+  --tone-low: #5b8fd9;
+  --tone-falling: #e05560;
+  --tone-high: #4caf50;
+  --tone-rising: #b060cc;
   --bg: #110f0c;
   --paper: #1c1814;
   --ink: #f4eee6;
@@ -839,6 +860,7 @@ button.play-all[data-playing="true"] {
 
 button.say:focus-visible,
 button.play-all:focus-visible,
+.module-tab:focus-visible,
 .icon-button:focus-visible,
 .text-button:focus-visible,
 .theme-option:focus-visible,
@@ -990,6 +1012,333 @@ button.play-all:focus-visible,
   ::view-transition-old(*),
   ::view-transition-new(*) {
     animation: none !important;
+  }
+}
+
+.study-chrome {
+  margin-bottom: 6px;
+}
+
+.study-day {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.module-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.module-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 3px;
+  min-width: 0;
+  min-height: 72px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.module-tab-name {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.module-tab-meta {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.module-tab.on {
+  border-color: transparent;
+  background: var(--accent);
+  color: var(--inverse);
+  box-shadow: var(--shadow);
+}
+
+.module-tab.on .module-tab-meta {
+  color: color-mix(in srgb, var(--inverse) 78%, transparent);
+}
+
+.module-tab:active {
+  transform: scale(0.98);
+}
+
+.lesson-title {
+  margin-bottom: 18px;
+}
+
+.lesson-stack,
+.lesson-prose {
+  display: grid;
+  gap: 12px;
+}
+
+.lesson-label {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.lesson-aside,
+.lesson-practice {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 18px;
+  line-height: 1.65;
+}
+
+.lesson-aside {
+  background: var(--accent-soft);
+}
+
+.lesson-practice {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  background: transparent;
+}
+
+.lesson-practice > p:last-child,
+.lesson-practice > .lesson-label + p {
+  margin: 0;
+  color: var(--ink);
+}
+
+.lesson-card {
+  padding: 16px 16px 14px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.phrase-index {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.ipa {
+  margin: 10px 0 0;
+  color: var(--ink);
+  font-family: var(--font-ipa);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.phrase-meaning {
+  margin: 8px 0 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.phrase-note,
+.lesson-aside {
+  font-family: var(--font-ipa);
+}
+
+.phrase-note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.latin-phrase {
+  font-family: var(--font-latin);
+  font-size: clamp(1.55rem, 5.4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.thai-script {
+  font-family: var(--font-thai);
+  font-size: clamp(2.05rem, 8vw, 2.8rem);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.speaker-badge {
+  width: fit-content;
+  margin: 0 0 8px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.thai-reading {
+  margin: 12px 0 0;
+  font-family: var(--font-ipa);
+  font-size: clamp(1.25rem, 4.6vw, 1.55rem);
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.thai-hyphen {
+  margin: 0 0.28em;
+  color: var(--faint);
+  font-weight: 500;
+}
+
+.tone-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tone-legend li {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 4px 9px;
+  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 8%, var(--paper));
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+
+.tone-legend small {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+}
+
+.syllables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.syl {
+  flex: 1 1 76px;
+  min-width: 76px;
+  max-width: 148px;
+  padding: 12px 8px 10px;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-top: 4px solid currentColor;
+  background: color-mix(in srgb, currentColor 9%, var(--paper));
+  text-align: center;
+}
+
+.syl-roman {
+  display: block;
+  font-family: var(--font-ipa);
+  font-size: clamp(1.25rem, 4.8vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.syl-tone {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+}
+
+.syl-tone small {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
+}
+
+.tone-mid { color: var(--tone-mid); }
+.tone-low { color: var(--tone-low); }
+.tone-falling { color: var(--tone-falling); }
+.tone-high { color: var(--tone-high); }
+.tone-rising { color: var(--tone-rising); }
+
+button.say.say-lesson {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: start;
+}
+
+button.say.say-lesson .say-lesson-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.say-orb {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+button.say.say-lesson .say-icon {
+  margin: 0;
+  color: currentColor;
+  font-size: 22px !important;
+  width: 22px;
+  height: 22px;
+}
+
+button.say.say-lesson[data-speaking="true"] {
+  background: transparent;
+}
+
+button.say.say-lesson[data-speaking="true"] .say-orb {
+  background: var(--accent);
+  color: var(--inverse);
+}
+
+@media (min-width: 640px) {
+  .module-switch {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

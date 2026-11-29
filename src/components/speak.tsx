@@ -26,17 +26,28 @@ function nodeText(node: ReactNode): string {
   return "";
 }
 
-export function SayButton({ lang, children }: { lang: SayLang; children: ReactNode }) {
+export function SayButton({
+  lang,
+  children,
+  variant = "inline",
+  textClassName,
+}: {
+  lang: SayLang;
+  children: ReactNode;
+  variant?: "inline" | "lesson";
+  textClassName?: string;
+}) {
   const id = useId();
   const text = nodeText(children).replace(/\s+/g, " ").trim();
   const snapshot = useSyncExternalStore(subscribeSpeech, getSpeechSnapshot, getSpeechServerSnapshot);
   const speaking = snapshot.status === "speaking" && snapshot.activeLang === lang && snapshot.activeText === text;
   const mine = snapshot.status === "speaking" && snapshot.owner === id;
+  const lesson = variant === "lesson";
 
   return (
     <button
       type="button"
-      className="say"
+      className={lesson ? "say say-lesson" : "say"}
       lang={lang}
       data-lang={lang}
       data-speaking={speaking ? "true" : "false"}
@@ -50,9 +61,23 @@ export function SayButton({ lang, children }: { lang: SayLang; children: ReactNo
         speakPhrases([{ text, lang }], id);
       }}
     >
-      <VolumeUpOutlinedIcon className="say-icon" aria-hidden="true" />
-      <span className="sr-only">朗读 </span>
-      <span data-say-text>{children}</span>
+      {lesson ? (
+        <>
+          <span className="sr-only">{speaking ? "停止朗读" : "朗读"} </span>
+          <span className={textClassName ? `say-lesson-text ${textClassName}` : "say-lesson-text"} data-say-text>
+            {children}
+          </span>
+          <span className="say-orb" aria-hidden="true">
+            <VolumeUpOutlinedIcon className="say-icon" />
+          </span>
+        </>
+      ) : (
+        <>
+          <VolumeUpOutlinedIcon className="say-icon" aria-hidden="true" />
+          <span className="sr-only">朗读 </span>
+          <span data-say-text>{children}</span>
+        </>
+      )}
     </button>
   );
 }
@@ -61,16 +86,18 @@ export function PlaySectionButton({
   kind,
   body,
   scopeRef,
+  enabled = false,
 }: {
   kind: "english" | "thai";
   body: string;
   scopeRef: RefObject<HTMLDivElement | null>;
+  enabled?: boolean;
 }) {
   const phrases = speakablePhrases(body);
   const owner = `section:${kind}`;
   const snapshot = useSyncExternalStore(subscribeSpeech, getSpeechSnapshot, getSpeechServerSnapshot);
   const playing = snapshot.status === "speaking" && snapshot.owner === owner;
-  if (!phrases.length) return null;
+  if (!phrases.length && !enabled) return null;
 
   return (
     <button

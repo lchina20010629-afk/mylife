@@ -1,6 +1,7 @@
 import { isNewsKind, newsLabel, type NewsKind, type NewsSection } from "@/lib/news";
 import type { StoredDiary, StoredMessage, StoredNews, StoredStudy } from "@/lib/journal";
-import { STUDY_KINDS, type StudyKind, type StudySection } from "@/lib/study";
+import { STUDY_KINDS } from "@/lib/study";
+import { readStudySection } from "@/lib/study-lesson";
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -82,7 +83,7 @@ export function parseStudyFile(text: string, date: string): StoredStudy {
   const record = value as Partial<StoredStudy>;
   if (!Array.isArray(record.sections)) throw new Error("学习档案缺少 sections");
   if (typeof record.date === "string" && record.date !== date) throw new Error("学习档案日期和文件名不一致");
-  const sections = record.sections.map((section) => parseStudySection(section));
+  const sections = record.sections.map((section) => readStudySection(section));
   const seen = new Set(sections.map((section) => section.kind));
   if (seen.size !== STUDY_KINDS.length || sections.length !== STUDY_KINDS.length) {
     throw new Error("学习档案需要四段各一次");
@@ -90,29 +91,14 @@ export function parseStudyFile(text: string, date: string): StoredStudy {
   const ordered = STUDY_KINDS.map((meta) => sections.find((section) => section.kind === meta.kind)!);
   const total = ordered.reduce((sum, section) => sum + section.minutes, 0);
   if (total > 30) throw new Error(`学习档案合计 ${total} 分钟，需要在 30 分钟以内`);
+  if ("totalMinutes" in record && record.totalMinutes !== total) {
+    throw new Error(`totalMinutes 写成 ${String(record.totalMinutes)}，四段合计是 ${total}`);
+  }
   return {
     date,
     totalMinutes: total,
     sections: ordered,
     updatedAt: typeof record.updatedAt === "string" ? record.updatedAt : new Date(0).toISOString(),
-  };
-}
-
-function parseStudySection(value: unknown): StudySection {
-  if (!value || typeof value !== "object") throw new Error("学习段落格式不对");
-  const section = value as Partial<StudySection>;
-  const kind = typeof section.kind === "string" ? section.kind : "";
-  if (!STUDY_KINDS.some((item) => item.kind === kind)) throw new Error(`未知学习段落 ${kind}`);
-  if (typeof section.title !== "string" || !section.title.trim()) throw new Error("学习段落缺少标题");
-  if (typeof section.body !== "string" || !section.body.trim()) throw new Error("学习段落缺少正文");
-  if (typeof section.minutes !== "number" || !Number.isInteger(section.minutes) || section.minutes <= 0) {
-    throw new Error("学习段落分钟数不对");
-  }
-  return {
-    kind: kind as StudyKind,
-    title: section.title.trim(),
-    minutes: section.minutes,
-    body: section.body.trim(),
   };
 }
 
