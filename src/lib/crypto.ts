@@ -15,9 +15,7 @@ export async function safeEqual(left: string, right: string) {
   return diff === 0;
 }
 
-async function hmac(payload: string) {
-  const secret = process.env.AUTH_SECRET;
-  if (!secret) return null;
+async function hmac(payload: string, secret: string) {
   const key = await crypto.subtle.importKey(
     "raw",
     encoder.encode(secret),
@@ -31,27 +29,27 @@ async function hmac(payload: string) {
 
 const MONTH = 60 * 60 * 24 * 30;
 
-export async function createSessionToken() {
+export async function createSessionToken(secret: string) {
+  if (!secret) return null;
   const expiresAt = Date.now() + MONTH * 1000;
   const payload = String(expiresAt);
-  const signature = await hmac(payload);
+  const signature = await hmac(payload, secret);
   if (!signature) return null;
   return `${payload}.${signature}`;
 }
 
-export async function verifySessionToken(token: string | undefined | null) {
-  if (!token) return false;
+export async function verifySessionToken(token: string | undefined | null, secret: string) {
+  if (!token || !secret) return false;
   const [payload, signature] = token.split(".");
   if (!payload || !signature) return false;
   const expiresAt = Number(payload);
   if (!Number.isFinite(expiresAt) || expiresAt < Date.now()) return false;
-  const expected = await hmac(payload);
+  const expected = await hmac(payload, secret);
   if (!expected) return false;
   return safeEqual(signature, expected);
 }
 
-export async function passwordMatches(password: string) {
-  const expected = process.env.APP_PASSWORD;
+export async function passwordMatches(password: string, expected: string) {
   if (!expected) return false;
   return safeEqual(password, expected);
 }
