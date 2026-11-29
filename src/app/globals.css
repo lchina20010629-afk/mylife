@@ -666,6 +666,28 @@ textarea {
   overflow-wrap: anywhere;
 }
 
+.md table {
+  width: 100%;
+  margin: 0 0 1em;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+
+.md th,
+.md td {
+  padding: 8px 10px 8px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.md th {
+  color: var(--muted);
+  font-size: 0.8em;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
+
 .md.english {
   font-family: var(--font-latin);
   font-size: 1.2rem;

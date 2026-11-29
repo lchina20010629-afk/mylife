@@ -22,30 +22,8 @@ const precacheEntries = (scope.__SW_MANIFEST ?? []).filter((entry) => {
 const fresh = (cacheName: string, maxEntries: number) =>
   new NetworkFirst({
     cacheName,
-    networkTimeoutSeconds: 4,
     plugins: [new ExpirationPlugin({ maxEntries, maxAgeSeconds: 24 * 60 * 60, maxAgeFrom: "last-used" })],
   });
-
-const retiredCaches = [
-  "pages",
-  "pages-rsc",
-  "pages-rsc-prefetch",
-  "apis",
-  "others",
-  "next-data",
-  "cross-origin",
-  "static-data-assets",
-  "static-js-assets",
-  "static-style-assets",
-  "static-image-assets",
-  "static-font-assets",
-  "google-fonts-webfonts",
-  "google-fonts-stylesheets",
-  "next-image",
-  "static-audio-assets",
-  "static-video-assets",
-  "next-static-js-assets",
-];
 
 const runtimeCaching: RuntimeCaching[] = [
   {
@@ -99,9 +77,8 @@ serwist.addEventListeners();
 
 self.addEventListener("activate", (event: Event) => {
   const extendable = event as Event & { waitUntil(promise: Promise<unknown>): void };
+  const precacheName = serwist.precacheStrategy.cacheName;
   extendable.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => retiredCaches.includes(key)).map((key) => caches.delete(key))),
-    ),
+    caches.keys().then((keys) => Promise.all(keys.filter((key) => key !== precacheName).map((key) => caches.delete(key)))),
   );
 });

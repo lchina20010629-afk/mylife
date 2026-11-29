@@ -24,11 +24,15 @@ export function ServiceWorkerUpdate() {
       if (document.visibilityState === "visible") update();
     };
     document.addEventListener("visibilitychange", onVisible);
-    const timer = window.setInterval(update, 60 * 60 * 1000);
+    window.addEventListener("focus", update);
+    const timer = window.setInterval(() => {
+      if (document.visibilityState === "visible") update();
+    }, 3 * 60 * 1000);
     update();
     return () => {
       navigator.serviceWorker.removeEventListener("controllerchange", onChange);
       document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("focus", update);
       window.clearInterval(timer);
     };
   }, []);

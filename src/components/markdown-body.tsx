@@ -1,6 +1,7 @@
 "use client";
 
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import { SayButton } from "@/components/speak";
 import { sayLangFromHref } from "@/lib/say";
 
@@ -15,6 +16,7 @@ export function MarkdownBody({
   return (
     <div className={className}>
       <ReactMarkdown
+        remarkPlugins={[remarkGfm]}
         components={{
           a: ({ href, children: label }) => {
             const lang = sayLangFromHref(href);
