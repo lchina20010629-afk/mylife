@@ -5,11 +5,12 @@ import TextField from "@mui/material/TextField";
 import { useActionState } from "react";
 import { login, type LoginState } from "./actions";
 
-export function LoginForm() {
+export function LoginForm({ next }: { next: string }) {
   const [state, action, pending] = useActionState<LoginState, FormData>(login, { error: null });
 
   return (
     <form action={action}>
+      <input type="hidden" name="next" value={next} />
       <TextField
         name="password"
         type="password"

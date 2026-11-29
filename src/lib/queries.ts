@@ -1,13 +1,18 @@
 import "server-only";
 
-import { beijingDayFromInstant } from "@/lib/dates";
-import { readJournal, updateJournal } from "@/lib/journal-file";
 import {
-  dayFromJournal,
-  latestDiaries,
-  type DiaryStatus,
-  type JournalFile,
-} from "@/lib/journal";
+  diaryPath,
+  messagesPath,
+  newsPath,
+  persistFiles,
+  readJournal,
+  studyPath,
+  withArchiveRetry,
+} from "@/lib/archive";
+import { serializeDiary, serializeMessages, serializeNews, serializeStudy } from "@/lib/archive-format";
+import { beijingDayFromInstant } from "@/lib/dates";
+import { dayFromJournal, latestDiaries, type DiaryStatus, type JournalFile, type StoredNews } from "@/lib/journal";
+import type { NewsSection } from "@/lib/news";
 import type { StudySection } from "@/lib/study";
 
 export type { DayBundle, DiaryStatus } from "@/lib/journal";
@@ -19,13 +24,11 @@ export type IncomingMessage = {
   text: string;
 };
 
-export function readSections(value: unknown): StudySection[] {
-  return Array.isArray(value) ? (value as StudySection[]) : [];
-}
-
 export async function saveMessages(items: IncomingMessage[]) {
-  return updateJournal((journal) => {
-    const results = [];
+  return withArchiveRetry(async () => {
+    const journal = await readJournal();
+    const results: { externalId: string; day: string; duplicate: boolean }[] = [];
+    const touched = new Map<string, JournalFile["messages"]>();
     for (const item of items) {
       const sentAt = new Date(item.sentAt);
       const day = beijingDayFromInstant(sentAt);
@@ -35,23 +38,31 @@ export async function saveMessages(items: IncomingMessage[]) {
         results.push({ externalId: item.externalId, day: existing.day, duplicate: true });
         continue;
       }
-      journal.messages.push({
+      const created = {
         id: crypto.randomUUID(),
         externalId: item.externalId,
         sentAt: sentAt.toISOString(),
         text: item.text,
         day,
         createdAt: new Date().toISOString(),
-      });
+      };
+      journal.messages.push(created);
+      const dayMessages = journal.messages.filter((message) => message.day === day);
+      touched.set(day, dayMessages);
       results.push({ externalId: item.externalId, day, duplicate: false });
     }
-    return { journal, result: results };
+    if (touched.size) {
+      await persistFiles(
+        [...touched.entries()].map(([day, messages]) => ({
+          path: messagesPath(day),
+          content: serializeMessages(day, messages),
+        })),
+        `消息 ${[...touched.keys()].sort().join("、")}`,
+      );
+    }
+    return results;
   });
 }
-
-type DiarySave =
-  | { ok: true; duplicate: boolean; revision: number; status: DiaryStatus }
-  | { ok: false; status: 409; error: string; currentRevision: number };
 
 export async function saveDiary(input: {
   date: string;
@@ -60,72 +71,86 @@ export async function saveDiary(input: {
   status: DiaryStatus;
   revision: number;
 }) {
-  return updateJournal<DiarySave>((journal) => {
-    const rows = journal.diaries
+  return withArchiveRetry(async () => {
+    const journal = await readJournal();
+    const current = journal.diaries
       .filter((diary) => diary.date === input.date)
-      .sort((a, b) => b.revision - a.revision);
-    const same = rows.find((diary) => diary.revision === input.revision);
-    if (same) {
-      const unchanged = same.body === input.body && same.status === input.status && same.title === input.title;
+      .sort((a, b) => b.revision - a.revision)[0];
+    if (current && current.revision === input.revision) {
+      const unchanged = current.body === input.body && current.status === input.status && current.title === input.title;
       if (unchanged) {
-        return {
-          journal,
-          result: { ok: true as const, duplicate: true, revision: same.revision, status: same.status },
-        };
+        return { ok: true as const, duplicate: true, revision: current.revision, status: current.status };
       }
       return {
-        journal,
-        result: {
-          ok: false as const,
-          status: 409,
-          error: "同一修订号的内容不一致",
-          currentRevision: rows[0]?.revision ?? input.revision,
-        },
+        ok: false as const,
+        status: 409 as const,
+        error: "同一修订号的内容不一致",
+        currentRevision: current.revision,
       };
     }
-    const latest = rows[0]?.revision ?? 0;
+    const latest = current?.revision ?? 0;
     if (input.revision <= latest) {
       return {
-        journal,
-        result: {
-          ok: false as const,
-          status: 409,
-          error: "修订号必须大于当前版本",
-          currentRevision: latest,
-        },
+        ok: false as const,
+        status: 409 as const,
+        error: "修订号必须大于当前版本",
+        currentRevision: latest,
       };
     }
-    journal.diaries.push({
-      id: crypto.randomUUID(),
-      date: input.date,
-      title: input.title,
-      body: input.body,
-      status: input.status,
-      revision: input.revision,
-      createdAt: new Date().toISOString(),
-    });
-    return {
-      journal,
-      result: { ok: true as const, duplicate: false, revision: input.revision, status: input.status },
-    };
+    const createdAt = new Date().toISOString();
+    await persistFiles(
+      [
+        {
+          path: diaryPath(input.date),
+          content: serializeDiary({
+            title: input.title,
+            status: input.status,
+            revision: input.revision,
+            body: input.body,
+            createdAt,
+          }),
+        },
+      ],
+      `日记 ${input.date}`,
+    );
+    return { ok: true as const, duplicate: false, revision: input.revision, status: input.status };
   });
 }
 
 export async function saveStudy(input: { date: string; sections: StudySection[] }) {
   const totalMinutes = input.sections.reduce((sum, section) => sum + section.minutes, 0);
-  await updateJournal((journal) => {
-    const next = {
-      date: input.date,
-      totalMinutes,
-      sections: input.sections,
-      updatedAt: new Date().toISOString(),
-    };
-    const index = journal.studies.findIndex((study) => study.date === input.date);
-    if (index >= 0) journal.studies[index] = next;
-    else journal.studies.push(next);
-    return { journal, result: undefined };
-  });
+  const updatedAt = new Date().toISOString();
+  await withArchiveRetry(() =>
+    persistFiles(
+      [
+        {
+          path: studyPath(input.date),
+          content: serializeStudy({
+            date: input.date,
+            totalMinutes,
+            sections: input.sections,
+            updatedAt,
+          }),
+        },
+      ],
+      `学习 ${input.date}`,
+    ),
+  );
   return { totalMinutes };
+}
+
+export async function saveNews(input: { date: string; title: string; body: string; sections: NewsSection[] }) {
+  const news: StoredNews = {
+    date: input.date,
+    title: input.title,
+    body: input.body,
+    sections: input.sections,
+    updatedAt: new Date().toISOString(),
+  };
+  await withArchiveRetry(() =>
+    persistFiles([{ path: newsPath(input.date), content: serializeNews(news) }], `简报 ${input.date}`),
+  );
+  return { date: input.date };
 }
 
 export async function getDay(date: string) {
@@ -134,11 +159,6 @@ export async function getDay(date: string) {
 
 export async function listDiaries() {
   return latestDiaries(await readJournal());
-}
-
-export async function listStudies() {
-  const journal = await readJournal();
-  return [...journal.studies].sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export async function readJournalFile(): Promise<JournalFile> {

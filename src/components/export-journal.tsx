@@ -1,22 +1,21 @@
 "use client";
 
 import { downloadJournal } from "@/lib/browser-journal";
-import { useJournal } from "@/components/journal-provider";
+import { normalizeJournal } from "@/lib/journal";
 
 export function ExportJournalButton() {
-  const journal = useJournal();
   return (
     <button
       type="button"
-      onClick={() => downloadJournal(journal)}
-      style={{
-        border: 0,
-        background: "transparent",
-        color: "#6B645C",
-        font: "inherit",
-        fontSize: 13,
-        padding: "8px 0",
-        cursor: "pointer",
+      className="text-button"
+      onClick={() => {
+        void (async () => {
+          const response = await fetch("/api/private/export", { cache: "no-store" });
+          if (!response.ok) return;
+          const parsed = normalizeJournal(await response.json());
+          if (!parsed) return;
+          downloadJournal(parsed);
+        })();
       }}
     >
       导出
