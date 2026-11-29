@@ -20,9 +20,7 @@ export async function requireUser() {
 }
 
 export async function checkPassword(password: string) {
-  const expected = await readSecret("APP_PASSWORD");
-  if (!expected) return "missing" as const;
-  if (await passwordMatches(password, expected)) return "ok" as const;
+  if (await passwordMatches(password)) return "ok" as const;
   return "invalid" as const;
 }
 

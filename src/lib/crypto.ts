@@ -49,9 +49,35 @@ export async function verifySessionToken(token: string | undefined | null, secre
   return safeEqual(signature, expected);
 }
 
-export async function passwordMatches(password: string, expected: string) {
-  if (!expected) return false;
-  return safeEqual(password, expected);
+const PASSWORD_SALT = "2eaba89bdabc11c1f8dc1d609e934dbd";
+const PASSWORD_HASH = "d50a369357defebe520f679880d3584ecc558bc403a9e741d1b337711440fe12";
+const PASSWORD_ITERATIONS = 120_000;
+
+function hexToBytes(hex: string) {
+  const bytes = new Uint8Array(hex.length / 2);
+  for (let index = 0; index < bytes.length; index += 1) {
+    bytes[index] = Number.parseInt(hex.slice(index * 2, index * 2 + 2), 16);
+  }
+  return bytes;
+}
+
+function bytesToHex(bytes: Uint8Array) {
+  return [...bytes].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
+export async function passwordMatches(password: string) {
+  const key = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits(
+    {
+      name: "PBKDF2",
+      salt: hexToBytes(PASSWORD_SALT),
+      iterations: PASSWORD_ITERATIONS,
+      hash: "SHA-256",
+    },
+    key,
+    256,
+  );
+  return safeEqual(bytesToHex(new Uint8Array(bits)), PASSWORD_HASH);
 }
 
 export const SESSION_COOKIE = "mylife_session";

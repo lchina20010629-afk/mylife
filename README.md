@@ -7,8 +7,7 @@
 复制 `.env.example` 为 `.env.local`：
 
 - `BOT_TOKEN`：机器人调用接口时放在 `Authorization: Bearer` 后面。
-- `APP_PASSWORD`：打开阅读页的口令。
-- `AUTH_SECRET`：签发登录 cookie 的密钥，用一段足够长的随机字符串。
+- `AUTH_SECRET`：可以不填。填写后用它签发登录 cookie，不填则用项目里自带的密钥。
 
 日记不进数据库。机器人推过来的内容写在项目里的 `data/journal.json`。手机每次打开，还会把这份内容和手机上已经留下的内容合并，存在浏览器本地。服务器上的文件如果没了，手机里已经收下的日记还在。页眉的「导出」会把手机里的全文下载成 JSON，可以另外备份。
 

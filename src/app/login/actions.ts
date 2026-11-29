@@ -11,7 +11,6 @@ export type LoginState = { error: string | null };
 export async function login(_state: LoginState, formData: FormData): Promise<LoginState> {
   const password = String(formData.get("password") ?? "");
   const result = await checkPassword(password);
-  if (result === "missing") return { error: "还没有设置 APP_PASSWORD" };
   if (result !== "ok") return { error: "口令不对" };
   const token = await createSessionToken(await readSecret("AUTH_SECRET"));
   if (!token) return { error: "还没有设置 AUTH_SECRET" };
