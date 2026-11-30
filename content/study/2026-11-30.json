@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-30",
+  "totalMinutes": 30,
+  "updatedAt": "2026-11-30T03:06:05.882Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "机会成本：选了一样，就放弃了另一样",
+      "minutes": 8,
+      "body": "**概念**：做任何选择，真正的代价不只是花掉的钱，还包括你因此放弃的、下一个最好的选择。这叫机会成本（Opportunity Cost）。\n\n**例子**：在吉隆坡，从 KLCC 去 Bangsar 开会。打 Grab 约 RM15、20 分钟；坐 LRT 约 RM3、40 分钟。只看钱，LRT 省 RM12。但如果你一小时的工作价值 RM60，多花的 20 分钟就值 RM20，那打车反而更「便宜」。\n\n**商业用法**：\n- 公司把钱投进一个项目，就不能再投别的项目。评估时要和「最好的替代方案」比，而不是和「什么都不做」比。\n- 个人时间也一样：把时间花在低价值的琐事上，代价是少做了高价值的事。\n\n**今天的小练习**：想一件你今天准备花 1 小时做的事，写下：「如果不做它，我会拿这 1 小时做什么？哪个更值？」"
+    },
+    {
+      "kind": "english",
+      "title": "礼貌地跟进：Just following up",
+      "minutes": 8,
+      "body": "给同事或客户写一句跟进的话，用上 just following up 和 any update，大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Just following up on my email.",
+          "ipa": "/dʒʌst ˌfɒl.əʊ.ɪŋ ˈʌp ɒn maɪ ˈiː.meɪl/",
+          "meaning": "我来跟进一下我之前发的邮件。",
+          "note": "follow up 这个短语重音落在 up。following 是三个音节 /ˈfɒl.əʊ.ɪŋ/，英国音的 o 是 /ɒ/，和 sock 一样。email 重音在第一音节 /ˈiː.meɪl/。"
+        },
+        {
+          "text": "Any update on this?",
+          "ipa": "/ˈen.i ˈʌp.deɪt ɒn ˈðɪs/",
+          "meaning": "这件事有进展了吗？",
+          "note": "update 做名词时重音在前面 /ˈʌp.deɪt/。any 读 /ˈen.i/，不要读成 /ˈæn.i/。th 是 /ð/，舌尖轻放在上下牙之间。"
+        },
+        {
+          "text": "Let me get back to you.",
+          "ipa": "/let mi ˌɡet ˈbæk tə juː/",
+          "meaning": "我晚点再回复你。",
+          "note": "me 和 to 都用弱式：/mi/、/tə/。重音在 back /bæk/，嘴巴张大一点，和 bed 的 /e/ 不一样。"
+        }
+      ],
+      "example": {
+        "text": "Hi, just following up on my email from Monday. Any update on this?",
+        "ipa": "/ˈhaɪ dʒʌst ˌfɒl.əʊ.ɪŋ ˈʌp ɒn maɪ ˈiː.meɪl frəm ˈmʌn.deɪ ˈen.i ˈʌp.deɪt ɒn ˈðɪs/",
+        "meaning": "你好，跟进一下我周一发的邮件。这件事有进展了吗？",
+        "note": "from 在句中用弱式 /frəm/。Monday 重音在第一音节 /ˈmʌn.deɪ/，第一个元音是 cup 里的 /ʌ/。"
+      },
+      "practice": "给同事或客户写一句跟进的话，用上 just following up 和 any update，大声读三遍。",
+      "drill": {
+        "text": "get back to you",
+        "ipa": "/ˌɡet ˈbæk tə juː/",
+        "meaning": "回复你。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二课：对不起和没关系",
+      "minutes": 8,
+      "body": "和昨天的「你好」「谢谢」连起来，各说五遍「对不起」和「没关系」，每次都加上你自己的礼貌词。",
+      "aside": "礼貌词加在句末，只表示说话的人是男生还是女生，不是看对方。男生用 ครับ，女生用 ค่ะ。",
+      "items": [
+        {
+          "script": "ขอโทษ",
+          "meaning": "对不起；也用来「不好意思，请问一下」。",
+          "syllables": [
+            {
+              "roman": "khɔ̌ɔ",
+              "tone": "rising"
+            },
+            {
+              "roman": "thôot",
+              "tone": "falling"
+            }
+          ],
+          "note": "khɔ̌ɔ 是升声，先往下压一点再往上扬，长的开口 o。thôot 是降声，从高往下落，结尾的 t 把气停住，不要读出来。"
+        },
+        {
+          "script": "ไม่เป็นไร",
+          "meaning": "没关系；不客气。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "pen",
+              "tone": "mid"
+            },
+            {
+              "roman": "rai",
+              "tone": "mid"
+            }
+          ],
+          "note": "mâi 是降声，就是「不」的意思。pen 和 rai 都是中声，平着说。泰国人别人道歉或道谢时都常这样回答。"
+        },
+        {
+          "script": "ขอโทษครับ",
+          "meaning": "对不起。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "khɔ̌ɔ",
+              "tone": "rising"
+            },
+            {
+              "roman": "thôot",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "三个音节的声调是升、降、高。"
+        },
+        {
+          "script": "ขอโทษค่ะ",
+          "meaning": "对不起。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "khɔ̌ɔ",
+              "tone": "rising"
+            },
+            {
+              "roman": "thôot",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "三个音节的声调是升、降、降。"
+        },
+        {
+          "script": "ไม่เป็นไรครับ",
+          "meaning": "没关系。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "pen",
+              "tone": "mid"
+            },
+            {
+              "roman": "rai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "四个音节的声调是降、中、中、高。"
+        },
+        {
+          "script": "ไม่เป็นไรค่ะ",
+          "meaning": "没关系。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "pen",
+              "tone": "mid"
+            },
+            {
+              "roman": "rai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "四个音节的声调是降、中、中、降。"
+        }
+      ],
+      "practice": "和昨天的「你好」「谢谢」连起来，各说五遍「对不起」和「没关系」，每次都加上你自己的礼貌词。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "两分钟法则：小事马上做",
+      "minutes": 6,
+      "body": "> 「勿以善小而不为。」\n\n一件事如果两分钟内能做完，就现在做，不要先记下来、拖到以后。回一条消息、把杯子洗了、把桌上的东西归位，都属于这一类。\n\n**今天的小行动**：午休时找出三件两分钟就能做完的小事，一口气做掉。做完留意一下，心里是不是轻了一点？"
+    }
+  ]
+}
