@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-01",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-01T03:04:08.171Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "沉没成本：已经花掉的，别让它绑住你",
+      "minutes": 8,
+      "body": "**概念**：已经付出、怎么都拿不回来的钱、时间或精力，叫沉没成本（Sunk Cost）。理性的决定只看「接下来做什么更值」，不看「之前花了多少」。可人很容易因为「都花了这么多了」而继续投入，这叫沉没成本谬误。\n\n**例子**：你在 KLCC 附近办了一张一年 RM1,200 的健身卡，后来发现楼下的健身房和泳池其实更方便，自己根本不想去那家。RM1,200 已经花了，退不回来。去不去，应该只看「哪一个让我更愿意坚持练」，而不是「不去就亏了」。为了「回本」硬去一家不喜欢的健身房，只会多搭进时间。\n\n**商业用法**：\n- 公司做一个项目已经投了 RM50 万，发现市场不对。该看的是「再投 RM20 万能换回多少」，而不是「前面 50 万不能白花」。\n- 昨天学的机会成本看的是放弃的选择，沉没成本看的是收不回的过去。两个一起用：过去的不算，只比较未来的选项。\n\n**今天的小练习**：找一件你正在「硬撑」的事（一本读不下去的书、一个没进展的计划）。问自己：「如果我今天才第一次遇到它，还会选择投入吗？」"
+    },
+    {
+      "kind": "english",
+      "title": "约时间和改时间：Does Thursday work for you?",
+      "minutes": 8,
+      "body": "用 Does … work for you? 和 push it back 给同事写一句约会议、改时间的话，大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Does Thursday work for you?",
+          "ipa": "/dʌz ˈθɜːz.deɪ ˈwɜːk fə juː/",
+          "meaning": "周四你方便吗？",
+          "note": "Thursday 重音在第一音节 /ˈθɜːz.deɪ/，th 是 /θ/，舌尖轻放在上下牙之间送气，不要读成 /s/。work 是长音 /wɜːk/，英国音不卷舌。for 用弱式 /fə/。"
+        },
+        {
+          "text": "Can we push it back?",
+          "ipa": "/kən wi ˌpʊʃ ɪt ˈbæk/",
+          "meaning": "我们能往后推一下吗？",
+          "note": "push back 是「推迟」，重音落在 back。push 是短音 /pʊʃ/，和 book 的元音一样。can 和 we 都用弱式 /kən/、/wi/。"
+        },
+        {
+          "text": "Let's pencil it in.",
+          "ipa": "/lets ˈpen.səl ɪt ˈɪn/",
+          "meaning": "先暂定下来。",
+          "note": "pencil in 指先用铅笔写上、之后还能改，也就是暂定。pencil 读 /ˈpen.səl/，第二个音节很轻。it in 连起来读，像 /ɪ.tɪn/。"
+        },
+        {
+          "text": "I'll send over an invite.",
+          "ipa": "/aɪl ˌsend ˈəʊ.vər ən ˈɪn.vaɪt/",
+          "meaning": "我把会议邀请发过去。",
+          "note": "invite 做名词时重音在前 /ˈɪn.vaɪt/，做动词才是 /ɪnˈvaɪt/。over 后面接 an，英国音把 r 连过去读：/ˈəʊ.vər ən/。an 用弱式 /ən/。"
+        }
+      ],
+      "example": {
+        "text": "Does Thursday work for you? If not, we can push it back to next week.",
+        "ipa": "/dʌz ˈθɜːz.deɪ ˈwɜːk fə juː ɪf ˈnɒt wi kən ˌpʊʃ ɪt ˈbæk tə ˌnekst ˈwiːk/",
+        "meaning": "周四你方便吗？不行的话，我们可以推到下周。",
+        "note": "not 是英国音 /ɒ/，和 sock 一样。to 用弱式 /tə/。next week 两个词都清楚，重音在 week。"
+      },
+      "practice": "用 Does … work for you? 和 push it back 给同事写一句约会议、改时间的话，大声读三遍。",
+      "drill": {
+        "text": "pencil it in",
+        "ipa": "/ˈpen.səl ɪt ˈɪn/",
+        "meaning": "暂定下来。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第三课：是和不是",
+      "minutes": 8,
+      "body": "用「是吗？」「是的」「不是」和自己的礼貌词，自问自答各说五遍。",
+      "aside": "礼貌词加在句末，只表示说话的人是男生还是女生，不是看对方。男生用 ครับ，女生用 ค่ะ。",
+      "items": [
+        {
+          "script": "ใช่",
+          "meaning": "是；对。",
+          "syllables": [
+            {
+              "roman": "châi",
+              "tone": "falling"
+            }
+          ],
+          "note": "降声，从高往下落。ช 是送气的 ch，像中文「柴」的声母，但声调往下掉。"
+        },
+        {
+          "script": "ไม่ใช่",
+          "meaning": "不是；不对。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "châi",
+              "tone": "falling"
+            }
+          ],
+          "note": "ไม่ 就是昨天在 ไม่เป็นไร 里学的「不」mâi。两个音节都是降声：降、降。"
+        },
+        {
+          "script": "ใช่ไหม",
+          "meaning": "是吗？对吧？（加在句末提问）",
+          "syllables": [
+            {
+              "roman": "châi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            }
+          ],
+          "note": "ไหม 是升声 mǎi，先往下压再往上扬，是把一句话变成疑问句的词。口语里常读得更短、更高，写成 มั้ย。"
+        },
+        {
+          "script": "ใช่ครับ",
+          "meaning": "是的。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "châi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "两个音节的声调是降、高。"
+        },
+        {
+          "script": "ใช่ค่ะ",
+          "meaning": "是的。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "châi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "两个音节的声调是降、降。"
+        },
+        {
+          "script": "ไม่ใช่ครับ",
+          "meaning": "不是。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "châi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "三个音节的声调是降、降、高。"
+        },
+        {
+          "script": "ไม่ใช่ค่ะ",
+          "meaning": "不是。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "châi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "三个音节的声调是降、降、降。"
+        }
+      ],
+      "practice": "用「是吗？」「是的」「不是」和自己的礼貌词，自问自答各说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "睡前记三件好事",
+      "minutes": 6,
+      "body": "> 「不以物喜，不以己悲。」心情不靠运气，可以靠练习。\n\n人的注意力天生更容易抓住坏事。每天睡前写下三件今天发生的好事，哪怕很小：午饭的冬阴功很地道、下午游泳游得很顺、一个难题终于想通了。再写一句「为什么会这样」。\n\n**今天的小行动**：今晚睡前花三分钟，在手机备忘录里写下今天的三件好事，每件后面补一句原因。连续做一周，再回头看看。"
+    }
+  ]
+}
