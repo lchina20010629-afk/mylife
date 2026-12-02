@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-02",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-02T03:01:01.217Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "诱饵效应：中杯是为了让你买大杯",
+      "minutes": 8,
+      "body": "**概念**：诱饵效应（Decoy Effect）指的是，商家在两个选项旁边再放一个「明显不划算」的第三个选项。这个选项本身不指望有人买，它的作用是让旁边的某个选项看起来特别值，把人推向商家最想卖的那个。\n\n**例子**：假设 KLCC 附近一家奶茶店这样定价：\n\n- 小杯 RM7\n- 中杯 RM11\n- 大杯 RM12\n\n只看小杯和大杯，很多人会选便宜的小杯。可一旦中杯摆在那里，大杯「只比中杯多 RM1」，就显得很划算，于是大多数人买了大杯。中杯就是诱饵，它卖得少，但它让大杯卖得多。健身房的「月卡 / 季卡 / 年卡」、外卖平台的套餐，常常也是这么排的。\n\n**和前几天连起来**：锚定效应是「第一个数字定了基准」，诱饵效应是「旁边那个数字改了比较」。沉没成本、机会成本讲的是自己怎么做决定，这两个讲的是别人怎么影响你的决定。\n\n**今天的小练习**：下次点外卖或买东西时，看看价目表里有没有一个「很少人会选、但让别的选项显得划算」的选项。找到一个，记下来，再问自己：如果把它拿掉，我还会选同一个吗？"
+    },
+    {
+      "kind": "english",
+      "title": "没听懂时礼貌地追问：Could you walk me through it?",
+      "minutes": 8,
+      "body": "想一次开会或打电话时没听清的情况，用 Sorry, I didn't catch that. 加 Could you walk me through it? 说一遍，大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Sorry, I didn't catch that.",
+          "ipa": "/ˈsɒr.i aɪ ˈdɪd.ənt ˈkætʃ ðæt/",
+          "meaning": "不好意思，我没听清。",
+          "note": "catch 在这里是「听清、听懂」。sorry 是英国音 /ɒ/，不卷舌。didn't 的第二个音节很轻，t 几乎不出声。"
+        },
+        {
+          "text": "Could you walk me through it?",
+          "ipa": "/kəd ju ˌwɔːk mi ˈθruː ɪt/",
+          "meaning": "你能一步一步给我讲一遍吗？",
+          "note": "walk someone through something 是「带着某人一步步过一遍」。walk 的 l 不发音，读 /wɔːk/。through 的 th 是 /θ/，舌尖放在上下牙之间。could 用弱式 /kəd/。"
+        },
+        {
+          "text": "Just to clarify, do you mean next Monday?",
+          "ipa": "/dʒʌst tə ˈklær.ɪ.faɪ də ju ˌmiːn ˌnekst ˈmʌn.deɪ/",
+          "meaning": "我确认一下，你是说下周一吗？",
+          "note": "clarify 重音在第一音节 /ˈklær.ɪ.faɪ/。to 和 do 都用弱式 /tə/、/də/。这句是先复述自己的理解，再请对方确认。"
+        },
+        {
+          "text": "What do you mean by that?",
+          "ipa": "/ˌwɒt də ju ˈmiːn baɪ ðæt/",
+          "meaning": "你这么说是什么意思？",
+          "note": "重音放在 mean，语气平和，是真心想弄明白。如果重读 that 并且语调往上扬，会听起来像在质问。what 是英国音 /wɒt/。"
+        }
+      ],
+      "example": {
+        "text": "Sorry, I didn't catch that. Could you walk me through it again?",
+        "ipa": "/ˈsɒr.i aɪ ˈdɪd.ənt ˈkætʃ ðæt kəd ju ˌwɔːk mi ˈθruː ɪt əˈɡen/",
+        "meaning": "不好意思，我没听清。你能再一步步给我讲一遍吗？",
+        "note": "again 剑桥英国音是 /əˈɡen/，重音在第二个音节。"
+      },
+      "practice": "想一次开会或打电话时没听清的情况，用 Sorry, I didn't catch that. 加 Could you walk me through it? 说一遍，大声读三遍。",
+      "drill": {
+        "text": "walk me through it",
+        "ipa": "/ˌwɔːk mi ˈθruː ɪt/",
+        "meaning": "给我一步步讲一遍。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第四课：我叫……",
+      "minutes": 8,
+      "body": "用自己的礼貌词问一遍「您叫什么名字？」，再用「我叫……」说出自己的名字，各说五遍。",
+      "aside": "礼貌词加在句末，只表示说话的人是男生还是女生。男生用 ครับ，女生陈述用 ค่ะ、提问用 คะ。「我」也分男女：男生说 ผม，女生常说 ฉัน。",
+      "items": [
+        {
+          "script": "ผม",
+          "meaning": "我（男生说）。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            }
+          ],
+          "note": "升声，先往下压再往上扬。ผ 是送气的 ph，像中文「破」的声母。"
+        },
+        {
+          "script": "ฉัน",
+          "meaning": "我（女生常用）。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            }
+          ],
+          "note": "也是升声。正式场合女生还会说 ดิฉัน，以后再学。"
+        },
+        {
+          "script": "คุณ",
+          "meaning": "你；您。",
+          "syllables": [
+            {
+              "roman": "khun",
+              "tone": "mid"
+            }
+          ],
+          "note": "第一课 ขอบคุณ（谢谢）里的 คุณ 就是它，中声，平平地读。"
+        },
+        {
+          "script": "ชื่อ",
+          "meaning": "名字；叫（什么名字）。",
+          "syllables": [
+            {
+              "roman": "chʉ̂ʉ",
+              "tone": "falling"
+            }
+          ],
+          "note": "降声。元音 ʉʉ 是长音，嘴角放平、不要圆唇，像把「衣」往喉咙里收着读。"
+        },
+        {
+          "script": "อะไร",
+          "meaning": "什么。",
+          "syllables": [
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rai",
+              "tone": "mid"
+            }
+          ],
+          "note": "低、中。อะ 很短很低。"
+        },
+        {
+          "script": "คุณชื่ออะไรครับ",
+          "meaning": "您叫什么名字？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "chʉ̂ʉ",
+              "tone": "falling"
+            },
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "中、降、低、中、高。泰语问名字不用倒装，「你 名字 什么」照顺序说。"
+        },
+        {
+          "script": "คุณชื่ออะไรคะ",
+          "meaning": "您叫什么名字？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "chʉ̂ʉ",
+              "tone": "falling"
+            },
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "note": "女生提问句末用高声的 คะ khá，不是陈述用的降声 ค่ะ khâ。"
+        },
+        {
+          "script": "ผมชื่อต้นครับ",
+          "meaning": "我叫 Ton。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "chʉ̂ʉ",
+              "tone": "falling"
+            },
+            {
+              "roman": "tôn",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "ต้น 是常见的泰国小名，降声。换成你自己的名字来说。"
+        },
+        {
+          "script": "ฉันชื่อฝนค่ะ",
+          "meaning": "我叫 Fon。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "chʉ̂ʉ",
+              "tone": "falling"
+            },
+            {
+              "roman": "fǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "ฝน 是常见的泰国小名，意思是「雨」，升声。"
+        }
+      ],
+      "practice": "用自己的礼貌词问一遍「您叫什么名字？」，再用「我叫……」说出自己的名字，各说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "给情绪起个名字",
+      "minutes": 6,
+      "body": "> 「知人者智，自知者明。」——《道德经》\n\n心里发闷、烦躁的时候，人往往只觉得「不爽」，却说不清是什么。研究情绪的人有个说法：把情绪说出来，它就会降一点温（name it to tame it）。说得越具体越有用：不是「心情不好」，而是「我有点焦虑，因为下午的会还没准备好」，或者「我有点失落，因为本来想练的没练成」。\n\n**今天的小行动**：今天第一次感到烦或累的时候，停 30 秒，在心里或手机上写一句：「我现在感到____，因为____。」只是写下来，不用马上解决。晚上看看，说出来之后有没有轻一点。"
+    }
+  ]
+}
