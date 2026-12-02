@@ -18,6 +18,9 @@ export function MarkdownBody({
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
+          img: ({ src, alt }) => (
+            <img src={src} alt={alt ?? ""} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+          ),
           a: ({ href, children: label }) => {
             const lang = sayLangFromHref(href);
             if (lang) return <SayButton lang={lang}>{label}</SayButton>;
