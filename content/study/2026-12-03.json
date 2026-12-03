@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-03",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-03T03:08:05.785Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "损失厌恶：失去的痛，比得到的乐更重",
+      "minutes": 8,
+      "body": "**概念**：同样是 RM100，丢掉它的难受，大约是捡到它的开心的两倍。这叫损失厌恶（Loss Aversion），是行为经济学里最常被用到的规律之一。人会为了「不失去」付出比「多得到」更大的努力。\n\n**例子**：\n- Shopee、Lazada 的「免运券今晚 12 点到期」。券本来就是白给的，可一说要过期，你就觉得不用掉是一种损失，于是凑单买了本来不急的东西。\n- 楼下健身房的「免费试用 7 天」。用了一周、习惯了之后，不续费就像「失去」了它，续费率比直接推销高得多。\n- Touch 'n Go 钱包里的小额返现标着有效期，也是同一个道理。\n\n**商业用法**：\n- 把「能得到什么」改说成「会错过什么」：「现在不升级，每月多花 RM30」往往比「升级每月省 RM30」更打动人。\n- 先让顾客拥有，再让他决定要不要放手：试用、退款保证、先用后付。\n\n**提醒自己**：下次看到「最后一天」「名额将满」，先问一句：如果这张券根本不存在，我还会买吗？\n\n**小练习**：翻一下手机里最近一周收到的推销消息或 App 通知，找出两条在用「损失」打动你的，各用一句话写下它让你害怕失去的是什么。"
+    },
+    {
+      "kind": "english",
+      "title": "开会表态：That makes sense, but I'm not convinced",
+      "minutes": 8,
+      "body": "用下面的表达，对最近一次会议里的某个提议先表示理解，再礼貌地说出你的保留意见，大声说三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "I see what you mean.",
+          "ipa": "/aɪ ˈsiː wɒt juː ˈmiːn/",
+          "meaning": "我明白你的意思。",
+          "note": "先表示理解，再说自己的看法，语气更柔和。"
+        },
+        {
+          "text": "That makes sense.",
+          "ipa": "/ðæt ˌmeɪks ˈsens/",
+          "meaning": "有道理；说得通。",
+          "note": "重音落在 sense。"
+        },
+        {
+          "text": "Sounds good to me.",
+          "ipa": "/ˌsaʊndz ˈɡʊd tə miː/",
+          "meaning": "我觉得可以；我没意见。",
+          "note": "to 弱读成 /tə/。"
+        },
+        {
+          "text": "I'm not convinced.",
+          "ipa": "/aɪm ˌnɒt kənˈvɪnst/",
+          "meaning": "我还没被说服；我有保留。",
+          "note": "比 I disagree 委婉得多。"
+        },
+        {
+          "text": "Good point.",
+          "ipa": "/ˌɡʊd ˈpɔɪnt/",
+          "meaning": "说得好；这点提得对。"
+        }
+      ],
+      "example": {
+        "text": "I see what you mean, but I'm not convinced.",
+        "ipa": "/aɪ ˈsiː wɒt juː ˈmiːn bət aɪm ˌnɒt kənˈvɪnst/",
+        "meaning": "我明白你的意思，但我还是有保留。"
+      },
+      "practice": "用下面的表达，对最近一次会议里的某个提议先表示理解，再礼貌地说出你的保留意见，大声说三遍。",
+      "drill": {
+        "text": "Let's go with that.",
+        "ipa": "/lets ˈɡəʊ wɪð ðæt/",
+        "meaning": "那就这么定吧。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第五课：这个多少钱？",
+      "minutes": 8,
+      "body": "指着身边一样东西，用自己的礼貌词问「这个多少钱？」，再说一句「太贵了」，各说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ；女生陈述用 ค่ะ，提问用 คะ（高声 khá）。",
+      "items": [
+        {
+          "script": "นี่",
+          "meaning": "这个；这。",
+          "syllables": [
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "เท่าไหร่",
+          "meaning": "多少（钱）？",
+          "syllables": [
+            {
+              "roman": "thâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "rài",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "บาท",
+          "meaning": "泰铢（钱的单位）。",
+          "syllables": [
+            {
+              "roman": "bàat",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "แพง",
+          "meaning": "贵。",
+          "syllables": [
+            {
+              "roman": "phɛɛng",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ถูก",
+          "meaning": "便宜。",
+          "syllables": [
+            {
+              "roman": "thùuk",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "นี่เท่าไหร่ครับ",
+          "meaning": "这个多少钱？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "thâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "rài",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "นี่เท่าไหร่คะ",
+          "meaning": "这个多少钱？女生问的完整一句。",
+          "speaker": "female",
+          "note": "提问时女生用高声的 คะ（khá），不是 ค่ะ。",
+          "syllables": [
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "thâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "rài",
+              "tone": "low"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "แพงไปครับ",
+          "meaning": "太贵了。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phɛɛng",
+              "tone": "mid"
+            },
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "แพงไปค่ะ",
+          "meaning": "太贵了。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "phɛɛng",
+              "tone": "mid"
+            },
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "指着身边一样东西，用自己的礼貌词问「这个多少钱？」，再说一句「太贵了」，各说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "方块呼吸：四拍让心静下来",
+      "minutes": 6,
+      "body": "> 「静以修身，俭以养德。」——诸葛亮《诫子书》\n\n心急、烦躁的时候，最快能管住的不是念头，而是呼吸。方块呼吸（Box Breathing）很简单：\n\n1. 用鼻子吸气，数 4 拍；\n2. 屏住，数 4 拍；\n3. 慢慢呼气，数 4 拍；\n4. 再屏住，数 4 拍。\n\n这样算一圈，像沿着一个正方形的四条边走一遍。呼气放慢，身体会自己松下来。\n\n**今天的小行动**：12 点午休一开始，先坐着做 4 圈方块呼吸（大约 1 分钟），再去吃饭。做完留意一下：肩膀是不是松了一点，脑子是不是安静一点？"
+    }
+  ]
+}
