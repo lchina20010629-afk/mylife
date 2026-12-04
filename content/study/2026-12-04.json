@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-04",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-04T03:04:01.781Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "社会认同：大家都在买，我也跟着买",
+      "minutes": 8,
+      "body": "**概念**：拿不准的时候，人会看别人怎么做，并默认「这么多人选的，应该不会错」。这叫社会认同（Social Proof），是心理学家西奥迪尼总结的影响力原则之一。\n\n**例子**：\n- Jalan Alor 两家相邻的大排档，一家排长队、一家空着，大多数人会去排队那家，哪怕根本不知道哪家更好吃。\n- Shopee 商品页上的「已售 1 万+」、4.9 星和买家晒图，往往比商家自己写的介绍更能让你下单。\n- Grab Food 里的「附近热门」「回头客多」标签，也在告诉你：别人都选了它。\n\n**商业用法**：\n- 把真实的数字和评价摆出来：卖出多少、多少回头客、客户怎么说。\n- 越像顾客本人的人，说服力越强。同在吉隆坡上班的人写的好评，比明星代言更可信。\n- 不要造假。刷单、假评论一旦被发现，失去的信任比得到的销量多得多。\n\n**提醒自己**：排队长、销量高，只说明「很多人选了」，不说明「适合我」。\n\n**小练习**：回想你最近一次因为「评价好」或「很多人买」而下单的东西，用一句话写下：如果没有那些评价，你还会买吗？"
+    },
+    {
+      "kind": "english",
+      "title": "汇报进度：I'll keep you posted",
+      "minutes": 8,
+      "body": "用下面的表达，向同事说一句你手上一件工作的进度，再告诉他你会随时更新，大声说三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "I'm on it.",
+          "ipa": "/aɪm ˈɒn ɪt/",
+          "meaning": "我正在处理；交给我吧。",
+          "note": "重音在 on，语气干脆。"
+        },
+        {
+          "text": "We're on track.",
+          "ipa": "/wɪər ɒn ˈtræk/",
+          "meaning": "进度正常，按计划走。",
+          "note": "重音在 track。"
+        },
+        {
+          "text": "I'm running a bit behind.",
+          "ipa": "/aɪm ˈrʌn.ɪŋ ə ˈbɪt bɪˈhaɪnd/",
+          "meaning": "我进度稍微落后了一点。",
+          "note": "a 弱读成 /ə/。"
+        },
+        {
+          "text": "It's taking longer than expected.",
+          "ipa": "/ɪts ˈteɪ.kɪŋ ˈlɒŋ.ɡər ðən ɪkˈspek.tɪd/",
+          "meaning": "比预想的要花更多时间。",
+          "note": "than 弱读成 /ðən/。"
+        },
+        {
+          "text": "I'll keep you posted.",
+          "ipa": "/aɪl ˌkiːp juː ˈpəʊ.stɪd/",
+          "meaning": "有进展我会随时告诉你。",
+          "note": "重音落在 posted。"
+        }
+      ],
+      "example": {
+        "text": "I'm running a bit behind, but I'll keep you posted.",
+        "ipa": "/aɪm ˈrʌn.ɪŋ ə ˈbɪt bɪˈhaɪnd bət aɪl ˌkiːp juː ˈpəʊ.stɪd/",
+        "meaning": "我进度有点落后，不过有进展会随时告诉你。"
+      },
+      "practice": "用下面的表达，向同事说一句你手上一件工作的进度，再告诉他你会随时更新，大声说三遍。",
+      "drill": {
+        "text": "It should be done by Friday.",
+        "ipa": "/ɪt ʃəd biː ˈdʌn baɪ ˈfraɪ.deɪ/",
+        "meaning": "周五之前应该能完成。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第六课：数字一到五，还有十",
+      "minutes": 8,
+      "body": "看到身边任意一个价签，用泰语把数字念出来，再用自己的礼貌词说「三十泰铢」，说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生陈述用 ค่ะ。今天的数字可以直接接上一课的 บาท（泰铢）。",
+      "items": [
+        {
+          "script": "หนึ่ง",
+          "meaning": "一。",
+          "syllables": [
+            {
+              "roman": "nʉ̀ng",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "สอง",
+          "meaning": "二。",
+          "syllables": [
+            {
+              "roman": "sɔ̌ɔng",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "สาม",
+          "meaning": "三。",
+          "syllables": [
+            {
+              "roman": "sǎam",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "สี่",
+          "meaning": "四。",
+          "syllables": [
+            {
+              "roman": "sìi",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ห้า",
+          "meaning": "五。",
+          "syllables": [
+            {
+              "roman": "hâa",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "สิบ",
+          "meaning": "十。",
+          "note": "几十就是「数字 + สิบ」，比如 สามสิบ 是三十。",
+          "syllables": [
+            {
+              "roman": "sìp",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "สามสิบบาทครับ",
+          "meaning": "三十泰铢。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "sǎam",
+              "tone": "rising"
+            },
+            {
+              "roman": "sìp",
+              "tone": "low"
+            },
+            {
+              "roman": "bàat",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "สามสิบบาทค่ะ",
+          "meaning": "三十泰铢。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "sǎam",
+              "tone": "rising"
+            },
+            {
+              "roman": "sìp",
+              "tone": "low"
+            },
+            {
+              "roman": "bàat",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "看到身边任意一个价签，用泰语把数字念出来，再用自己的礼貌词说「三十泰铢」，说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "七分饱：慢慢吃完一顿饭",
+      "minutes": 6,
+      "body": "> 「饮食有节，起居有常。」——《黄帝内经》\n\n吃饱的信号从胃传到大脑，大约要 20 分钟。吃得太快，等身体喊「够了」的时候，往往已经吃撑了。慢下来吃，自然就停在七分饱，肚子也更容易保持平坦。\n\n**怎么做**：\n1. 每吃一口，放下筷子或勺子，嚼完再拿起来；\n2. 吃到一半停 30 秒，问自己：还饿吗，还是只是嘴馋？\n3. 觉得「还能再吃几口」的时候就停，这就是七分饱。\n\n**今天的小行动**：今天 12 点的午饭，给自己留满 20 分钟，吃的时候不看手机。中途至少放下三次筷子，吃完记一下：这次比平时少吃了多少？"
+    }
+  ]
+}
