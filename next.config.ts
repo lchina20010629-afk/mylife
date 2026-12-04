@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/*": ["./content/**/*"],
     "/**/*": ["./content/**/*"],
+    "/api/diary-assets/[date]/[name]": ["./content/diary/assets/**/*"],
   },
 };
 

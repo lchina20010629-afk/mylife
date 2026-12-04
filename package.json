@@ -7,7 +7,7 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --experimental-strip-types --import ./test/register.mjs --test src/lib/study-lesson.test.ts src/lib/say.test.ts"
+    "test": "node --experimental-strip-types --import ./test/register.mjs --test src/lib/study-lesson.test.ts src/lib/say.test.ts src/lib/diary-asset.test.ts"
   },
   "dependencies": {
     "@emotion/cache": "^11.14.0",

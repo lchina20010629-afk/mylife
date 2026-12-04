@@ -159,6 +159,43 @@ MYLIFE_DIARY_PASSWORD='口令' node scripts/encrypt-diary.mjs --decrypt content/
 
 标准输入传口令时，把上面的环境变量去掉，改成 `printf '%s\n' '口令' | node scripts/encrypt-diary.mjs ...`。网站只在浏览器里解密。服务器只核对登录用的口令哈希，不保存口令，也不解开日记。
 
+## 日记照片 `content/diary/assets/YYYY-MM-DD/<name>.json`
+
+照片也只提交密文，不要把 jpg、png、webp 明文放进仓库。`<name>` 匹配 `^[a-z0-9][a-z0-9-]{0,63}$`。明文是图片原始字节。密钥和日记一样：口令的 PBKDF2-SHA256，至少 210000 次，再 AES-256-GCM。每一张用新的 16 字节盐和 12 字节 IV。
+
+```json
+{
+  "version": 1,
+  "kdf": "pbkdf2-sha256",
+  "iterations": 210000,
+  "salt": "<16 字节盐的标准 Base64>",
+  "iv": "<12 字节 IV 的标准 Base64>",
+  "mime": "image/jpeg",
+  "ciphertext": "<密文加标签的标准 Base64>"
+}
+```
+
+`mime` 只能是 `image/jpeg`、`image/png` 或 `image/webp`。日记正文解开之后用这一种引用：
+
+```markdown
+![厨房](diary-asset:2026-12-03/kitchen)
+```
+
+日期和名字要和文件路径一致。浏览器有口令时才向 `GET /api/diary-assets/YYYY-MM-DD/<name>` 取这份 JSON，再在本地解密。接口只返回密文。
+
+```bash
+MYLIFE_DIARY_PASSWORD='口令' node scripts/encrypt-diary.mjs \
+  --asset ./photo.jpg \
+  --mime image/jpeg \
+  --out content/diary/assets/2026-12-03/kitchen.json
+
+MYLIFE_DIARY_PASSWORD='口令' node scripts/encrypt-diary.mjs \
+  --decrypt-asset content/diary/assets/2026-12-03/kitchen.json \
+  --out /tmp/kitchen.jpg
+```
+
+`--out` 必填。加密时脚本会先读回核对。核对用的明文写到仓库外面。
+
 ## 简报 `content/news/YYYY-MM-DD.md`
 
 一天一份。栏目写在同一份 Markdown 里，不要另存 JSON。

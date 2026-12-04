@@ -64,6 +64,68 @@ async function deriveKey(password, salt, rounds, usages) {
   );
 }
 
+function bytesEqual(left, right) {
+  if (left.byteLength !== right.byteLength) return false;
+  for (let index = 0; index < left.byteLength; index += 1) {
+    if (left[index] !== right[index]) return false;
+  }
+  return true;
+}
+
+const imageMimes = new Set(["image/jpeg", "image/png", "image/webp"]);
+
+async function decryptRaw(password, salt, iv, data, rounds) {
+  if (!Number.isInteger(rounds) || rounds < iterations) throw new Error("加密强度不够");
+  const key = await deriveKey(password, salt, rounds, ["decrypt"]);
+  return new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv }, key, data));
+}
+
+async function readAsset(filePath, password) {
+  const record = JSON.parse(await readFile(filePath, "utf8"));
+  if (!record || typeof record !== "object") throw new Error("图片档案不是 JSON 对象");
+  if (record.version !== 1 || record.kdf !== "pbkdf2-sha256") throw new Error("不认识的加密方式");
+  if (!imageMimes.has(record.mime)) throw new Error("不认识的图片类型");
+  const rounds = Number(record.iterations);
+  const salt = base64ToBytes(record.salt);
+  const iv = base64ToBytes(record.iv);
+  const data = base64ToBytes(String(record.ciphertext ?? "").replace(/\s+/g, ""));
+  if (salt.byteLength < 16 || iv.byteLength !== 12 || data.byteLength < 16) throw new Error("加密字段不完整");
+  return { mime: record.mime, bytes: await decryptRaw(password, salt, iv, data, rounds) };
+}
+
+async function encryptAsset(filePath, mime, outPath, password) {
+  if (!imageMimes.has(mime)) fail("mime 只能是 image/jpeg、image/png 或 image/webp");
+  if (!outPath) fail("请用 --out 写出图片密文，不要把明文图片放进仓库");
+  const plain = new Uint8Array(await readFile(filePath));
+  if (plain.byteLength === 0) fail("图片是空的");
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const key = await deriveKey(password, salt, iterations, ["encrypt"]);
+  const encrypted = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, plain));
+  const opened = await decryptRaw(password, salt, iv, encrypted, iterations);
+  if (!bytesEqual(opened, plain)) fail("加密后无法用同一口令读回，已停止写入");
+  const record = {
+    version: 1,
+    kdf: "pbkdf2-sha256",
+    iterations,
+    salt: bytesToBase64(salt),
+    iv: bytesToBase64(iv),
+    mime,
+    ciphertext: bytesToBase64(encrypted),
+  };
+  const file = `${JSON.stringify(record, null, 2)}\n`;
+  if (Buffer.from(file).includes(Buffer.from(plain))) fail("写成的文件里出现了明文，已停止写入");
+  await mkdir(path.dirname(outPath), { recursive: true });
+  await writeFile(outPath, file);
+  const check = await readAsset(outPath, password);
+  if (check.mime !== mime || !bytesEqual(check.bytes, plain)) {
+    const { unlink } = await import("node:fs/promises");
+    await unlink(outPath).catch(() => {});
+    fail("写入后的文件无法读回");
+  }
+  console.log(outPath);
+}
+
 async function decryptBytes(password, salt, iv, data, rounds) {
   const key = await deriveKey(password, salt, rounds, ["decrypt"]);
   const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, key, data);
@@ -107,6 +169,20 @@ async function decryptFile(filePath, password) {
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const password = await readPassword();
+  if (args.asset || args["decrypt-asset"]) {
+    if (args.asset && args["decrypt-asset"]) fail("不能同时加密和解密图片");
+    if (args.decrypt) fail("图片和日记不能在同一次命令里处理");
+    if (args.asset) {
+      await encryptAsset(args.asset, args.mime, args.out, password);
+      return;
+    }
+    if (!args.out) fail("请用 --out 写出解密后的图片");
+    const opened = await readAsset(args["decrypt-asset"], password);
+    await mkdir(path.dirname(args.out), { recursive: true });
+    await writeFile(args.out, opened.bytes);
+    console.log(args.out);
+    return;
+  }
   if (args.decrypt) {
     const opened = await decryptFile(args.decrypt, password);
     process.stdout.write(`${opened.title}\n${opened.body}\n`);

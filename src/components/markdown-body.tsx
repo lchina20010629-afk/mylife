@@ -1,9 +1,15 @@
 "use client";
 
-import ReactMarkdown from "react-markdown";
+import ReactMarkdown, { defaultUrlTransform } from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { DiaryAssetImage } from "@/components/diary-asset-image";
 import { SayButton } from "@/components/speak";
 import { sayLangFromHref } from "@/lib/say";
+
+function urlTransform(url: string) {
+  if (url.startsWith("diary-asset:")) return url;
+  return defaultUrlTransform(url);
+}
 
 export function MarkdownBody({
   children,
@@ -17,10 +23,15 @@ export function MarkdownBody({
     <div className={className}>
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
+        urlTransform={urlTransform}
         components={{
-          img: ({ src, alt }) => (
-            <img src={src} alt={alt ?? ""} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
-          ),
+          img: ({ src, alt }) => {
+            const label = alt ?? "";
+            if (typeof src === "string" && src.startsWith("diary-asset:")) {
+              return <DiaryAssetImage src={src} alt={label} />;
+            }
+            return <img src={src} alt={label} loading="lazy" decoding="async" referrerPolicy="no-referrer" />;
+          },
           a: ({ href, children: label }) => {
             const lang = sayLangFromHref(href);
             if (lang) return <SayButton lang={lang}>{label}</SayButton>;
