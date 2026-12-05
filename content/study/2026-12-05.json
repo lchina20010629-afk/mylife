@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-05",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-05T02:59:32.243Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "复利：让时间替你赚钱",
+      "minutes": 8,
+      "body": "**概念**：复利（Compound Interest）指的是，赚到的收益不取出来，而是接着放进去继续生钱，也就是「利滚利」。时间越长，滚出来的部分越多。常有人说爱因斯坦称它为「世界第八大奇迹」，这句话出处存疑，但道理是真的。\n\n**例子**：假设你每个月固定存 RM500，投进一个年化 5% 的产品（下面只是按假设利率算的示例，不代表任何真实产品的回报）：\n\n- 存 10 年：本金 RM60,000，到期约 RM77,600，多出约 RM17,600；\n- 存 20 年：本金 RM120,000，到期约 RM205,500，多出约 RM85,500。\n\n本金只翻了一倍，多出来的钱却是原来的近 5 倍。差别不在于多存了多少，而在于让钱多滚了 10 年。马来西亚的 EPF 每年派息、利息自动并进本金，也是同一个道理。\n\n**商业里也一样**：会员续费、老客户回购、口碑带来的新客，都在「复利」。一家 KLCC 附近的咖啡店，每个月只多留住 5% 的熟客，一年后差距会比想象中大得多。\n\n**小练习**：想一样你现在每天都在做、能长期积累的事（存钱、健身、学泰语都算）。写一句：「如果我坚持 5 年，它会变成什么样？」"
+    },
+    {
+      "kind": "english",
+      "title": "请人帮忙：Could you do me a favour?",
+      "minutes": 8,
+      "body": "想一件要请同事帮的小事，用 Would you mind…? 问一句，再用 I owe you one. 道谢，大声说三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Could you do me a favour?",
+          "ipa": "/kʊd juː ˌduː miː ə ˈfeɪ.vər/",
+          "meaning": "你能帮我个忙吗？",
+          "note": "英国拼写是 favour，重音在 fa。a 弱读成 /ə/。"
+        },
+        {
+          "text": "Would you mind taking a look?",
+          "ipa": "/wʊd juː ˈmaɪnd ˈteɪ.kɪŋ ə ˈlʊk/",
+          "meaning": "你介意帮我看一下吗？",
+          "note": "mind 后面接动词 -ing。"
+        },
+        {
+          "text": "No worries.",
+          "ipa": "/nəʊ ˈwʌr.iz/",
+          "meaning": "没事，不客气。",
+          "note": "别人道谢或道歉时都能用。"
+        },
+        {
+          "text": "Happy to help.",
+          "ipa": "/ˈhæp.i tə ˈhelp/",
+          "meaning": "很乐意帮忙。",
+          "note": "to 弱读成 /tə/。"
+        },
+        {
+          "text": "I owe you one.",
+          "ipa": "/aɪ ˈəʊ juː wʌn/",
+          "meaning": "我欠你一个人情。",
+          "note": "重音在 owe。"
+        }
+      ],
+      "example": {
+        "text": "Would you mind taking a look? I owe you one.",
+        "ipa": "/wʊd juː ˈmaɪnd ˈteɪ.kɪŋ ə ˈlʊk aɪ ˈəʊ juː wʌn/",
+        "meaning": "你介意帮我看一下吗？欠你一个人情。"
+      },
+      "practice": "想一件要请同事帮的小事，用 Would you mind…? 问一句，再用 I owe you one. 道谢，大声说三遍。",
+      "drill": {
+        "text": "Thanks a lot.",
+        "ipa": "/ˈθæŋks ə ˈlɒt/",
+        "meaning": "非常感谢。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第七课：数字六到九，还有二十和一百",
+      "minutes": 8,
+      "body": "把上一课的数字连起来，从一数到十，再用自己的礼貌词说「一百泰铢」，说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生陈述用 ค่ะ。今天接着上一课的数字往下学。",
+      "items": [
+        {
+          "script": "หก",
+          "meaning": "六。",
+          "syllables": [
+            {
+              "roman": "hòk",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "เจ็ด",
+          "meaning": "七。",
+          "syllables": [
+            {
+              "roman": "jèt",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "แปด",
+          "meaning": "八。",
+          "syllables": [
+            {
+              "roman": "pɛ̀ɛt",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "เก้า",
+          "meaning": "九。",
+          "syllables": [
+            {
+              "roman": "kâo",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ยี่สิบ",
+          "meaning": "二十。",
+          "note": "二十不说 สองสิบ，而是特殊的 ยี่สิบ。",
+          "syllables": [
+            {
+              "roman": "yîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sìp",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ร้อย",
+          "meaning": "百。",
+          "note": "一百就是 หนึ่งร้อย。",
+          "syllables": [
+            {
+              "roman": "rɔ́ɔi",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "หนึ่งร้อยบาทครับ",
+          "meaning": "一百泰铢。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "nʉ̀ng",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ́ɔi",
+              "tone": "high"
+            },
+            {
+              "roman": "bàat",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "หนึ่งร้อยบาทค่ะ",
+          "meaning": "一百泰铢。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "nʉ̀ng",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ́ɔi",
+              "tone": "high"
+            },
+            {
+              "roman": "bàat",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "把上一课的数字连起来，从一数到十，再用自己的礼貌词说「一百泰铢」，说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "睡前 30 分钟，把手机放远一点",
+      "minutes": 6,
+      "body": "> 「日出而作，日入而息。」\n\n手机屏幕的光和刷不完的信息，会让大脑一直处在「开机」状态，躺下了也很难静下来。睡得浅，第二天精神差，训练恢复也慢，增肌和保持小肚子平坦都会打折扣。\n\n**今天的小行动**：今晚睡前 30 分钟，把手机放到够不着的地方（客厅或书桌上充电），闹钟提前设好。这 30 分钟可以拉伸、洗个热水澡，或者把今天学的泰语数字从一数到一百。\n\n明早醒来留意一下：入睡是不是快了一点？"
+    }
+  ]
+}
