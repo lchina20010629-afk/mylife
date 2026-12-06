@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-06",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-06T03:00:20.565Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "现金流：赚钱了，为什么还会没钱？",
+      "minutes": 8,
+      "body": "## 概念\n\n**利润**是一段时间里「收入减成本」，看的是账面上赚没赚钱。**现金流**是钱实际什么时候进来、什么时候出去。很多生意不是因为亏本倒闭，而是因为**手里的现金接不上**：账上赚钱，银行里却没钱付房租和工资。\n\n一句话：**利润决定能不能活得好，现金流决定能不能活下去。**\n\n## 马来西亚的例子\n\n吉隆坡一家做企业午餐配送的小公司，接了一家公司一个月的午餐单，合同金额 RM30,000，成本 RM22,000，账面利润 RM8,000。\n\n- 食材、包装、骑手费要**每周付现金**。\n- 客户按惯例**月结 60 天**才付款。\n\n于是老板要先垫出 RM22,000。如果同时再接两单，就要垫 RM66,000。生意越多，手里越缺钱，这就是「增长把公司拖垮」。\n\n常见的解决办法：\n\n1. 收**订金**或要求缩短账期（比如 30 天）。\n2. 跟供应商谈**晚一点付款**。\n3. 留出至少 **2–3 个月固定开销**的现金储备。\n\n个人也一样：信用卡分期买了新手机，月底工资还没到，房租却要先付，就是个人现金流出了问题。\n\n## 小练习\n\n写下你下个月的**每一笔固定支出**（房租、保险、订阅、健身房等）和**发工资的日期**。看看有没有哪几天是「钱先出去、工资后进来」。如果有，想一个办法把这段空档补上，比如调整扣款日期。"
+    },
+    {
+      "kind": "english",
+      "title": "线上开会：You're on mute",
+      "minutes": 8,
+      "body": "下次线上开会时，用 Can you hear me okay? 开场；有人没开麦，就说 I think you're on mute. 现在先大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Can you hear me okay?",
+          "ipa": "/kən juː ˈhɪə miː ˌəʊˈkeɪ/",
+          "meaning": "你能听清我说话吗？",
+          "note": "can 不重读，弱读成 /kən/。"
+        },
+        {
+          "text": "You're on mute.",
+          "ipa": "/jɔːr ɒn ˈmjuːt/",
+          "meaning": "你没开麦（你静音了）。",
+          "note": "you're 的 r 连到 on 上。"
+        },
+        {
+          "text": "You're breaking up.",
+          "ipa": "/jɔː ˌbreɪ.kɪŋ ˈʌp/",
+          "meaning": "你的声音断断续续的。",
+          "note": "break up 在这里指信号不好，重音落在 up。"
+        },
+        {
+          "text": "Can you see my screen?",
+          "ipa": "/kən juː ˈsiː maɪ ˈskriːn/",
+          "meaning": "你能看到我的屏幕吗？"
+        },
+        {
+          "text": "Let me share my screen.",
+          "ipa": "/let miː ˈʃeə maɪ ˈskriːn/",
+          "meaning": "我来共享一下屏幕。"
+        },
+        {
+          "text": "Sorry, you go ahead.",
+          "ipa": "/ˈsɒr.i juː ˌɡəʊ əˈhed/",
+          "meaning": "不好意思，你先说。",
+          "note": "两个人同时开口时用。"
+        }
+      ],
+      "example": {
+        "text": "Sorry, you're breaking up. Can you hear me okay?",
+        "ipa": "/ˈsɒr.i jɔː ˌbreɪ.kɪŋ ˈʌp kən juː ˈhɪə miː ˌəʊˈkeɪ/",
+        "meaning": "不好意思，你那边断断续续的。你能听清我说话吗？"
+      },
+      "practice": "下次线上开会时，用 Can you hear me okay? 开场；有人没开麦，就说 I think you're on mute. 现在先大声读三遍。",
+      "drill": {
+        "text": "I think you're on mute.",
+        "ipa": "/aɪ ˈθɪŋk jɔːr ɒn ˈmjuːt/",
+        "meaning": "你好像没开麦。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第八课：我要这个 / 不要",
+      "minutes": 8,
+      "body": "想象在曼谷夜市，先问「这个多少钱？」，再指着东西说「要这个」，用自己的礼貌词说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生陈述用 ค่ะ。今天接着第五课的买东西往下学。",
+      "items": [
+        {
+          "script": "เอา",
+          "meaning": "要（想要、拿）。",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เอา",
+          "meaning": "不要。",
+          "note": "ไม่ 是上一课学过的「不」。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "ao",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "อันนี้",
+          "meaning": "这个（指东西）。",
+          "syllables": [
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "อันนั้น",
+          "meaning": "那个（指东西）。",
+          "syllables": [
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "nán",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เอาอันนี้ครับ",
+          "meaning": "我要这个。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เอาอันนี้ค่ะ",
+          "meaning": "我要这个。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เอาครับ",
+          "meaning": "不要了，谢谢。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เอาค่ะ",
+          "meaning": "不要了，谢谢。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "想象在曼谷夜市，先问「这个多少钱？」，再指着东西说「要这个」，用自己的礼貌词说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "一次只做一件事",
+      "minutes": 6,
+      "body": "## 今天这句话\n\n> 一心不能二用。\n\n边开会边回消息、边吃饭边刷手机，看起来效率高，其实大脑在不停切换，每次切回来都要重新进入状态，做得更慢，也更累。\n\n## 小习惯：单任务 25 分钟\n\n1. 选一件今天最重要的事，只写下这**一件**。\n2. 手机调成勿扰，扣过来放远一点，关掉无关的浏览器标签。\n3. 计时 **25 分钟**，只做这件事。中途想起别的事，写在纸上，等会儿再处理。\n4. 时间到，起身喝水、看看窗外 5 分钟。\n\n## 今天能做的小行动\n\n下午上班后，挑一件工作做一个 25 分钟的单任务时段。结束时问自己：这 25 分钟里，比平时多做完了多少？"
+    }
+  ]
+}
