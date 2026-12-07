@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-07",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-07T03:08:04.813Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "机会成本：选了这个，就放弃了那个",
+      "minutes": 8,
+      "body": "## 什么是机会成本\n\n做一个选择时，真正的代价不只是你付出的钱，还有**你因此放弃的、次好的那个选项**。这就是机会成本。\n\n前几天学的沉没成本是「已经花掉、收不回来的」，看的是过去；机会成本看的是**现在和将来**：这笔钱、这段时间，如果拿去做别的，能换来什么？\n\n## 吉隆坡的例子\n\n周六下午你有 3 小时：\n\n- **选项 A**：打 Grab 去 Mid Valley 逛街，车费加吃喝大约 RM 120。\n- **选项 B**：在楼下健身房练一小时，再游泳，然后在家做一顿饭，几乎不花钱。\n- **选项 C**：接一个 3 小时的远程小活，能赚 RM 300。\n\n如果你选了 A，它的成本不只是 RM 120，还包括你放弃的那份 RM 300 收入（或者一次训练）。**看清放弃了什么，才知道这个选择值不值。**\n\n这不是说永远选赚钱最多的。休息和快乐本身也有价值，关键是**有意识地选**，而不是随手就花掉。\n\n## 小练习\n\n想一件你这周打算花钱或花时间的事（比如订一个外卖、买一件东西、刷一晚上视频），写下：\n\n1. 它要花多少钱或多少时间？\n2. 同样的钱或时间，次好的用法是什么？\n3. 比较之后，你还选它吗？"
+    },
+    {
+      "kind": "english",
+      "title": "进度落后时：Can we push it back?",
+      "minutes": 8,
+      "body": "先说自己进度落后，再礼貌地请对方把截止日期往后推，用上今天的句子大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "I'm running behind.",
+          "ipa": "/aɪm ˈrʌn.ɪŋ bɪˈhaɪnd/",
+          "meaning": "我进度落后了。",
+          "note": "比 I'm late 更像在说工作进度。"
+        },
+        {
+          "text": "It's taking longer than expected.",
+          "ipa": "/ɪts ˈteɪ.kɪŋ ˈlɒŋ.ɡər ðən ɪkˈspek.tɪd/",
+          "meaning": "比预想的要花更久。",
+          "note": "than 弱读成 /ðən/。"
+        },
+        {
+          "text": "Can we push it back?",
+          "ipa": "/kən wiː ˈpʊʃ ɪt ˈbæk/",
+          "meaning": "能把时间往后推吗？",
+          "note": "push back 是推迟；can 不重读，读 /kən/。"
+        },
+        {
+          "text": "Is there any flexibility on the deadline?",
+          "ipa": "/ɪz ðeər ˈen.i ˌflek.səˈbɪl.ə.ti ɒn ðə ˈded.laɪn/",
+          "meaning": "截止日期能不能通融一下？",
+          "note": "很客气的问法，适合对客户或上司。"
+        },
+        {
+          "text": "by the end of the week",
+          "ipa": "/baɪ ði ˈend əv ðə ˈwiːk/",
+          "meaning": "在这周结束之前。"
+        },
+        {
+          "text": "I'd rather flag it now.",
+          "ipa": "/aɪd ˈrɑː.ðər ˈflæɡ ɪt ˈnaʊ/",
+          "meaning": "我想还是现在先提出来。",
+          "note": "flag 在这里是「提前提醒风险」。"
+        }
+      ],
+      "example": {
+        "text": "Sorry, I'm running behind. Can we push it back to Friday?",
+        "ipa": "/ˈsɒr.i aɪm ˈrʌn.ɪŋ bɪˈhaɪnd kən wiː ˈpʊʃ ɪt ˈbæk tə ˈfraɪ.deɪ/",
+        "meaning": "不好意思，我进度落后了。能推到周五吗？"
+      },
+      "practice": "先说自己进度落后，再礼貌地请对方把截止日期往后推，用上今天的句子大声读三遍。",
+      "drill": {
+        "text": "a realistic date",
+        "ipa": "/ə ˌrɪəˈlɪs.tɪk ˈdeɪt/",
+        "meaning": "一个现实可行的日期。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第九课：好吃吗？辣不辣？",
+      "minutes": 8,
+      "body": "想象在泰餐馆点冬阴功，先说「不要辣」，吃完再说「很好吃」，用自己的礼貌词说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ。今天接着第八课的「要 / 不要」，学点菜时最常用的两个词。",
+      "items": [
+        {
+          "script": "อร่อย",
+          "meaning": "好吃。",
+          "note": "อ 在前面带着 ร，所以两个音节都是低声。",
+          "syllables": [
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ̀i",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "อร่อยมาก",
+          "meaning": "很好吃。",
+          "note": "มาก 是「很」，放在后面。",
+          "syllables": [
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ̀i",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "เผ็ด",
+          "meaning": "辣。",
+          "syllables": [
+            {
+              "roman": "phèt",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เผ็ด",
+          "meaning": "不辣。",
+          "note": "ไม่ 是学过的「不」。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "เผ็ดนิดหน่อย",
+          "meaning": "微辣（辣一点点）。",
+          "syllables": [
+            {
+              "roman": "phèt",
+              "tone": "low"
+            },
+            {
+              "roman": "nít",
+              "tone": "high"
+            },
+            {
+              "roman": "nɔ̀i",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เผ็ดครับ",
+          "meaning": "不要辣。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เผ็ดค่ะ",
+          "meaning": "不要辣。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "อร่อยมากครับ",
+          "meaning": "很好吃。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ̀i",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        }
+      ],
+      "practice": "想象在泰餐馆点冬阴功，先说「不要辣」，吃完再说「很好吃」，用自己的礼貌词说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "两分钟法则：小事马上做完",
+      "minutes": 6,
+      "body": "## 今天的一句话\n\n> 如果一件事两分钟内就能做完，现在就做，别把它记下来。\n\n小事本身不累人，累人的是它们**一直挂在心里**：没回的消息、没洗的杯子、没放回去的哑铃。每一件都占一点注意力，堆多了，人就觉得乱、觉得烦。\n\n## 今天能做的小行动\n\n1. 午休（12:00–14:00）开始时，花 10 分钟，把手边所有「两分钟就能做完」的事一口气清掉：回一条消息、收拾桌面、把水杯洗了、把明天要带的东西放好。\n2. 每做完一件，在心里说一句「好了」。\n3. 晚上回想一下：清掉这些小事之后，下午做正事时是不是更专心了？\n\n超过两分钟的事不用勉强，记下来，留到专门的时间做。"
+    }
+  ]
+}
