@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-11",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-11T03:08:46.623Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "尾数定价：为什么是 RM9.90，不是 RM10",
+      "minutes": 8,
+      "body": "## 什么是尾数定价\n\n**尾数定价**（Charm Pricing）是把价格定在整数下面一点点，比如 RM9.90、RM49、RM199。只差几分钱或一块钱，人却会觉得「才 9 块多」「还不到 50」，明显便宜了一截。\n\n原因是我们读数字**从左往右**，最先看到的那一位印象最深：RM9.90 先看到的是「9」，RM10.00 先看到的是「10」。这和之前学的锚定效应是一家人：**最先进入眼睛的数字，决定了你的感觉。**\n\n反过来，高端品牌常用**整数价**，比如 RM300、RM1,000，传递的是「我们不跟你算零头」的品质感。\n\n## 马来西亚的例子\n\n- **12.12 大促**：明天就是 12.12，Shopee、Lazada 上满屏都是 RM12.12、RM99、RM199，几乎看不到整十整百的价格。\n- **便利店和快餐**：7-Eleven 的饭团、麦当劳的套餐，很多价格的尾数是 .90 或 .50，看起来总比整数便宜。\n- **吉隆坡的高级餐厅**：菜单上常写「48」「120」，连 RM 都不写，就是不想让你在价格上算来算去。\n\n## 怎么用、怎么防\n\n1. **买东西时**：自己在心里把价格**往上取整**，RM199 就当 RM200 看，RM9.90 就当 RM10 看，判断会清醒很多。\n2. **算总账**：尾数定价最容易让人「多买几件」，结账前看总数，不看单价。\n3. **自己定价时**：想显得实惠就用尾数价；想显得有品质、有信心，就用干净的整数价。\n\n## 小练习\n\n打开你购物车里准备在 12.12 买的东西（就是昨天让你冷静一天的那件）：\n\n1. 把它的价格往上取整，写下「真实感觉价」。\n2. 问自己：如果标价就是这个整数，我还会买吗？\n3. 再看一家你常去的餐厅或咖啡店，它用的是尾数价还是整数价？你觉得它想给人什么感觉？"
+    },
+    {
+      "kind": "english",
+      "title": "周五闲聊：Any plans for the weekend?",
+      "minutes": 8,
+      "body": "想象周五下班前和同事闲聊：先问他周末有什么安排，再说你周六要去游泳、其余时间好好放松，最后祝他周末愉快、说周一见，用今天的句子大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Any plans for the weekend?",
+          "ipa": "/ˈen.i ˈplænz fə ðə ˌwiːkˈend/",
+          "meaning": "周末有什么安排吗？",
+          "note": "周五最常听到的一句闲聊。for 弱读成 /fə/。"
+        },
+        {
+          "text": "Nothing much.",
+          "ipa": "/ˈnʌθ.ɪŋ ˈmʌtʃ/",
+          "meaning": "没什么特别的。",
+          "note": "没安排时最自然的回答，后面可以再补一句自己想做什么。"
+        },
+        {
+          "text": "I'm going swimming on Saturday.",
+          "ipa": "/aɪm ˈɡəʊ.ɪŋ ˈswɪm.ɪŋ ɒn ˈsæt.ə.deɪ/",
+          "meaning": "我周六要去游泳。",
+          "note": "go + 动词 -ing 表示去做某项活动：go swimming、go shopping。"
+        },
+        {
+          "text": "I'm just going to take it easy.",
+          "ipa": "/aɪm dʒʌst ˈɡəʊ.ɪŋ tə ˌteɪk ɪt ˈiː.zi/",
+          "meaning": "我就打算好好放松一下。",
+          "note": "take it easy 是「放轻松、不安排太多事」。"
+        },
+        {
+          "text": "Have a good weekend!",
+          "ipa": "/hæv ə ˌɡʊd ˌwiːkˈend/",
+          "meaning": "周末愉快！"
+        },
+        {
+          "text": "See you on Monday.",
+          "ipa": "/ˈsiː juː ɒn ˈmʌn.deɪ/",
+          "meaning": "周一见。",
+          "note": "上一课学过 I'll be back on Monday，这里换成道别。"
+        }
+      ],
+      "example": {
+        "text": "Nothing much. I'm going swimming on Saturday.",
+        "ipa": "/ˈnʌθ.ɪŋ ˈmʌtʃ aɪm ˈɡəʊ.ɪŋ ˈswɪm.ɪŋ ɒn ˈsæt.ə.deɪ/",
+        "meaning": "没什么特别的，周六去游个泳。"
+      },
+      "practice": "想象周五下班前和同事闲聊：先问他周末有什么安排，再说你周六要去游泳、其余时间好好放松，最后祝他周末愉快、说周一见，用今天的句子大声读三遍。",
+      "drill": {
+        "text": "take it easy",
+        "ipa": "/ˌteɪk ɪt ˈiː.zi/",
+        "meaning": "放轻松。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第十三课：今天、明天、昨天，明天见",
+      "minutes": 8,
+      "body": "想象下班时和泰国同事道别：先说「明天见」，再说「星期一见」，用自己的礼貌词各说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ。上一课学了给司机指路，今天学几个时间词和怎么说「回头见」。",
+      "practice": "想象下班时和泰国同事道别：先说「明天见」，再说「星期一见」，用自己的礼貌词各说五遍。",
+      "items": [
+        {
+          "script": "วันนี้",
+          "meaning": "今天。",
+          "note": "วัน 是「天」，นี้ 是「这」，合起来就是「这一天」。",
+          "syllables": [
+            {
+              "roman": "wan",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "พรุ่งนี้",
+          "meaning": "明天。",
+          "syllables": [
+            {
+              "roman": "phrûng",
+              "tone": "falling"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เมื่อวาน",
+          "meaning": "昨天。",
+          "syllables": [
+            {
+              "roman": "mʉ̂a",
+              "tone": "falling"
+            },
+            {
+              "roman": "waan",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "เจอกัน",
+          "meaning": "见面；回头见。",
+          "note": "เจอ 是「遇见」，กัน 是「彼此」。",
+          "syllables": [
+            {
+              "roman": "jəə",
+              "tone": "mid"
+            },
+            {
+              "roman": "kan",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "วันจันทร์",
+          "meaning": "星期一。",
+          "syllables": [
+            {
+              "roman": "wan",
+              "tone": "mid"
+            },
+            {
+              "roman": "jan",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "เจอกันพรุ่งนี้ครับ",
+          "meaning": "明天见。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "jəə",
+              "tone": "mid"
+            },
+            {
+              "roman": "kan",
+              "tone": "mid"
+            },
+            {
+              "roman": "phrûng",
+              "tone": "falling"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เจอกันพรุ่งนี้ค่ะ",
+          "meaning": "明天见。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "jəə",
+              "tone": "mid"
+            },
+            {
+              "roman": "kan",
+              "tone": "mid"
+            },
+            {
+              "roman": "phrûng",
+              "tone": "falling"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "เจอกันวันจันทร์ครับ",
+          "meaning": "星期一见。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "jəə",
+              "tone": "mid"
+            },
+            {
+              "roman": "kan",
+              "tone": "mid"
+            },
+            {
+              "roman": "wan",
+              "tone": "mid"
+            },
+            {
+              "roman": "jan",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เจอกันวันจันทร์ค่ะ",
+          "meaning": "星期一见。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "jəə",
+              "tone": "mid"
+            },
+            {
+              "roman": "kan",
+              "tone": "mid"
+            },
+            {
+              "roman": "wan",
+              "tone": "mid"
+            },
+            {
+              "roman": "jan",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cultivation",
+      "title": "周五十分钟：给这一周做个回顾",
+      "minutes": 6,
+      "body": "## 今天这句话\n\n> 日子不是过去了就算了，回头看一眼，才知道自己走到了哪里。\n\n每天收尾是关上今天的门，**每周回顾**是站远一点看这一整周：哪些事真正推进了，哪些事一直在拖，身体和情绪怎么样。只花十分钟，下周就不容易糊里糊涂地重复同样的忙乱。\n\n## 怎么做\n\n找一个安静的十分钟，回答四个问题，每题写一两行就够：\n\n1. **这周做成了什么？** 工作、训练、学习各写一件。\n2. **哪件事一直没动？** 写下它卡在哪里，下周第一步做什么。\n3. **身体怎么样？** 这周练了几次、游了几趟、睡得好不好。\n4. **下周最重要的一件事是什么？** 只写一件。\n\n## 今天的小行动\n\n今天 18:00 下班休息前，花十分钟回答上面四个问题，写在手机备忘录里。写完合上电脑，安心过周末。"
+    }
+  ]
+}
