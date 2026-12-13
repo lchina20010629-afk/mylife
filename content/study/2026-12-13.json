@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-13",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-13T03:02:44.117Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "边际效用递减：第三碗没有第一碗香",
+      "minutes": 8,
+      "body": "## 什么是边际效用递减\n\n**边际效用**（Marginal Utility）是指：多得到一份东西，给你**新增**的满足感。**边际效用递减**说的是：同一样东西拥有得越多，每多一份带来的快乐就越少。\n\n- 饿的时候，第一碗饭最香；第二碗还行；第三碗可能已经是负担。\n- 第一双跑鞋让你开始跑步；第五双跑鞋，几乎不会让你多跑一公里。\n- 加薪 RM500，第一次很开心；同样的 RM500，第五次就没那么激动了。\n\n所以，**「多」不等于「更好」**。判断要不要再多买一份，看的是「再多一份能给我多少」，而不是「总共有多少」。\n\n## 马来西亚的例子\n\n- **自助餐**：周末去酒店 buffet，RM150 一位。前两盘吃得很满足，第四盘开始是为了「吃回本」——这时多吃一口的快乐已经接近零，甚至变成撑得难受。\n- **奶茶第二杯半价**：第一杯解馋，第二杯常常喝一半就扔，半价也是多花的钱。\n- **商家怎么用它**：餐厅的饮料免费续杯、健身房「年卡比月卡划算」，都是算准了大多数人用不到那么多。\n\n## 怎么用\n\n1. **在「刚好」的地方停下**：吃到七分饱、买到够用，后面那一份的快乐最少。\n2. **把钱换个方向**：与其买第五双鞋，不如花在还没有的体验上，比如一节游泳课、一次短途旅行，新东西的第一份边际效用最高。\n3. **看到「多买多送」先问**：多出来的那份，我真的会用、会开心吗？\n\n## 小练习\n\n回想上周花的三笔钱，每一笔问自己：\n\n1. 这是我第几份同类的东西（第几杯咖啡、第几件 T 恤）？\n2. 它带来的快乐给 1 到 10 分打几分？\n3. 找出分数最低的那笔，下周在同类上少买一次，把省下的钱记下来。"
+    },
+    {
+      "kind": "english",
+      "title": "在餐厅点菜：What do you recommend?",
+      "minutes": 8,
+      "body": "想象今晚在 KLCC 附近的川菜馆点菜：先要菜单，问服务员推荐什么、辣不辣，说「别太辣」，吃完要买单。用今天的句子大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Can I have the menu, please?",
+          "ipa": "/kən aɪ ˌhæv ðə ˈmen.juː ˈpliːz/",
+          "meaning": "可以给我菜单吗？",
+          "note": "can 不重读，弱读成 /kən/。"
+        },
+        {
+          "text": "What do you recommend?",
+          "ipa": "/ˌwɒt də juː ˌrek.əˈmend/",
+          "meaning": "你推荐什么？",
+          "note": "recommend 的主重音在最后一个音节 mend。"
+        },
+        {
+          "text": "Is it very spicy?",
+          "ipa": "/ɪz ɪt ˌver.i ˈspaɪ.si/",
+          "meaning": "这个很辣吗？"
+        },
+        {
+          "text": "Not too spicy, please.",
+          "ipa": "/ˌnɒt tuː ˈspaɪ.si ˈpliːz/",
+          "meaning": "请不要太辣。",
+          "note": "点川菜、泰国菜都用得上。"
+        },
+        {
+          "text": "I'll have the same.",
+          "ipa": "/aɪl ˌhæv ðə ˈseɪm/",
+          "meaning": "我也要一样的。",
+          "note": "朋友点完后，你想跟着点同一道菜时说。"
+        },
+        {
+          "text": "Could we get the bill, please?",
+          "ipa": "/kəd wiː ˌɡet ðə ˈbɪl ˈpliːz/",
+          "meaning": "可以买单吗？",
+          "note": "英式英语说 bill，美式说 check。"
+        }
+      ],
+      "example": {
+        "text": "What do you recommend? Not too spicy, please.",
+        "ipa": "/ˌwɒt də juː ˌrek.əˈmend ˌnɒt tuː ˈspaɪ.si ˈpliːz/",
+        "meaning": "你推荐什么？请不要太辣。"
+      },
+      "practice": "想象今晚在 KLCC 附近的川菜馆点菜：先要菜单，问服务员推荐什么、辣不辣，说「别太辣」，吃完要买单。用今天的句子大声读三遍。",
+      "drill": {
+        "text": "takeaway",
+        "ipa": "/ˈteɪk.ə.weɪ/",
+        "meaning": "外带；外卖（英式说法）。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第十五课：今天很热，会下雨吗？",
+      "minutes": 8,
+      "body": "看看窗外的天气，用自己的礼貌词说一句「今天很热」，再问一句「会下雨吗？」，各说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ，女生提问用高声的 คะ。วันนี้（今天）是第十三课学的，มาก（很）是第七课学的，ไหม（……吗）是第十四课学的。",
+      "practice": "看看窗外的天气，用自己的礼貌词说一句「今天很热」，再问一句「会下雨吗？」，各说五遍。",
+      "items": [
+        {
+          "script": "ร้อน",
+          "meaning": "热。",
+          "note": "高声。ɔɔ 是长音。",
+          "syllables": [
+            {
+              "roman": "rɔ́ɔn",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "หนาว",
+          "meaning": "冷。",
+          "note": "升声。在吉隆坡几乎用不上，去泰北或者进冷气房时可以说。",
+          "syllables": [
+            {
+              "roman": "nǎao",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ฝน",
+          "meaning": "雨。",
+          "note": "升声。",
+          "syllables": [
+            {
+              "roman": "fǒn",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ฝนตก",
+          "meaning": "下雨。",
+          "note": "ตก 是「落下」，低声。",
+          "syllables": [
+            {
+              "roman": "fǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "tòk",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "วันนี้ร้อนมากครับ",
+          "meaning": "今天很热。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "wan",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "rɔ́ɔn",
+              "tone": "high"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "วันนี้ร้อนมากค่ะ",
+          "meaning": "今天很热。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "wan",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "rɔ́ɔn",
+              "tone": "high"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ฝนตกไหมครับ",
+          "meaning": "下雨吗？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "fǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "tòk",
+              "tone": "low"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฝนตกไหมคะ",
+          "meaning": "下雨吗？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "fǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "tòk",
+              "tone": "low"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cultivation",
+      "title": "给一位很久没联系的朋友发一句问候",
+      "minutes": 6,
+      "body": "## 今天这句话\n\n> 关系不是靠偶尔的大事维持的，而是靠一次次小小的「我想起你了」。\n\n工作一忙，很多朋友就慢慢只剩下朋友圈里的点赞。其实大多数人都很愿意被想起，只是谁都在等对方先开口。心理学研究也发现，我们常常**低估**一条简单问候能给对方带来的开心。\n\n## 怎么做\n\n1. **想一个人**：一位一年以上没好好聊过的老同学、前同事或者亲戚。\n2. **说具体的事**：不用「在吗」，直接说一件让你想起他的事，比如「今天吃川菜，想起我们大学常去的那家馆子」。\n3. **不求回复**：发出去就好，对方什么时候回、回多少，都没关系。\n\n## 今天的小行动\n\n现在就打开微信或 WhatsApp，给这个人发一句具体的问候。发完以后，留意一下自己心里是什么感觉。"
+    }
+  ]
+}
