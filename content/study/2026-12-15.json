@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-15",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-15T03:04:30.974Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "默认选项效应：不用选的那一项，最多人选",
+      "minutes": 8,
+      "body": "## 什么是默认选项效应\n\n很多时候我们并没有真的「做选择」，而是**接受了别人替我们预先勾好的那一项**。这就是**默认选项效应**（Default Effect）：只要一个选项是默认的，选它的人就会远远多于其他选项。\n\n原因有三个：\n\n1. **懒得改**：改设置要多想一步、多点几下，大脑本能地省力。\n2. **默认等于推荐**：我们会下意识觉得「默认的应该是比较好的那个」。\n3. **怕改错**：改了出问题要自己负责，不改就不算「我的错」。\n\n上周学的零价格效应是用「免费」让你忘了算账；默认选项则是让你**连「要不要」都不用想**。\n\n## 马来西亚的例子\n\n- **自动续费**：Spotify、iCloud、健身 App 注册时默认「自动续订」，很多人一年后才发现每个月都在扣钱。\n- **Touch 'n Go eWallet 的 GO+ / 自动充值**：开了自动充值，余额低于某个数就自动从银行卡扣，花钱的感觉变得更模糊。\n- **外卖 App 的小费和餐具**：结账页默认勾了「需要餐具」或预选了一个打赏金额，大多数人直接按下单。\n- **好的用法：EPF 公积金**：雇员的 EPF 是默认扣缴的，正因为「不用选」，大部分人才真的存下了退休金。\n\n所以默认选项本身不是坏事，关键是：**这个默认是在帮你，还是在帮商家？**\n\n## 怎么用\n\n1. **反过来用在自己身上**：发薪日自动转一笔钱到储蓄账户，让「存钱」变成默认。\n2. **注册时就关掉自动续费**：想继续用，到期再手动续。\n3. **结账前看一眼预先勾选的项目**：小费、保险、加购、订阅新闻信，逐个确认。\n\n## 小练习\n\n花 5 分钟打开手机：\n\n1. 在 App Store / Google Play 的「订阅」里，列出所有自动续费的项目和每月金额。\n2. 每一项问自己：如果今天要重新手动订一次，我还会订吗？\n3. 不会的那一项，现在就取消。把一个月能省下的钱记下来。"
+    },
+    {
+      "kind": "english",
+      "title": "礼貌地拒绝：I'm afraid I can't make it",
+      "minutes": 8,
+      "body": "想一个这周你没法参加的邀约（聚餐、会议或活动），用今天的句子先感谢、再婉拒、最后提一个「下次」，完整说三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "I'm afraid I can't make it.",
+          "ipa": "/aɪm əˈfreɪd aɪ ˈkɑːnt ˈmeɪk ɪt/",
+          "meaning": "恐怕我去不了。",
+          "note": "I'm afraid 放在前面，让拒绝听起来更客气。make it 指「赶得上、去得了」。can't 英式读 /kɑːnt/。"
+        },
+        {
+          "text": "Thanks for asking, though.",
+          "ipa": "/ˈθæŋks fər ˈɑːs.kɪŋ ðəʊ/",
+          "meaning": "不过还是谢谢你叫上我。",
+          "note": "though 放句末，意思是「不过」。"
+        },
+        {
+          "text": "I'd love to, but I can't this week.",
+          "ipa": "/aɪd ˈlʌv tuː bət aɪ ˈkɑːnt ðɪs ˈwiːk/",
+          "meaning": "我很想去，但这周不行。",
+          "note": "先说「很想」，再说「但是」，拒绝不伤人。"
+        },
+        {
+          "text": "I've got too much on right now.",
+          "ipa": "/aɪv ɡɒt ˈtuː ˈmʌtʃ ɒn ˌraɪt ˈnaʊ/",
+          "meaning": "我最近手上事情太多了。",
+          "note": "have got too much on = 事情太多，英式常用。"
+        },
+        {
+          "text": "Maybe another time?",
+          "ipa": "/ˈmeɪ.bi əˈnʌð.ə ˈtaɪm/",
+          "meaning": "下次再约？",
+          "note": "another 英式结尾不读 r。"
+        },
+        {
+          "text": "Let me get back to you.",
+          "ipa": "/ˌlet mi ˌɡet ˈbæk tə juː/",
+          "meaning": "我晚点再答复你。",
+          "note": "还没想好时用，比直接说 no 留有余地。"
+        }
+      ],
+      "example": {
+        "text": "I'd love to, but I'm afraid I can't make it. Maybe another time?",
+        "ipa": "/aɪd ˈlʌv tuː bət aɪm əˈfreɪd aɪ ˈkɑːnt ˈmeɪk ɪt ˈmeɪ.bi əˈnʌð.ə ˈtaɪm/",
+        "meaning": "我很想去，可惜去不了。下次再约？"
+      },
+      "practice": "想一个这周你没法参加的邀约（聚餐、会议或活动），用今天的句子先感谢、再婉拒、最后提一个「下次」，完整说三遍。",
+      "drill": {
+        "text": "afraid",
+        "ipa": "/əˈfreɪd/",
+        "meaning": "恐怕；（客气地）很遗憾。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第十七课：我听不懂，请说慢一点",
+      "minutes": 8,
+      "body": "下次听不懂别人说话时，用自己的礼貌词说「我听不懂」和「可以说慢一点吗？」。现在先各大声说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ；问句里女生用高声的 คะ。ไหม（……吗？）是第十四课学的。",
+      "practice": "下次听不懂别人说话时，用自己的礼貌词说「我听不懂」和「可以说慢一点吗？」。现在先各大声说五遍。",
+      "items": [
+        {
+          "script": "เข้าใจ",
+          "meaning": "明白；听懂。",
+          "note": "降声 + 中声。",
+          "syllables": [
+            {
+              "roman": "khâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "jai",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เข้าใจ",
+          "meaning": "不明白；听不懂。",
+          "note": "ไม่（不）是降声。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "jai",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "พูด",
+          "meaning": "说；讲。",
+          "note": "降声，uu 是长音。",
+          "syllables": [
+            {
+              "roman": "phûut",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ช้าๆ",
+          "meaning": "慢慢地。",
+          "note": "ๆ 表示前一个词再说一遍，两个都是高声。",
+          "syllables": [
+            {
+              "roman": "cháa",
+              "tone": "high"
+            },
+            {
+              "roman": "cháa",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "อีกครั้ง",
+          "meaning": "再一次。",
+          "note": "低声 + 高声。",
+          "syllables": [
+            {
+              "roman": "ìik",
+              "tone": "low"
+            },
+            {
+              "roman": "khráng",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ได้ไหม",
+          "meaning": "可以吗？（放在句末请求别人）",
+          "note": "降声 + 升声。",
+          "syllables": [
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ผมไม่เข้าใจครับ",
+          "meaning": "我听不懂。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "jai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฉันไม่เข้าใจค่ะ",
+          "meaning": "我听不懂。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "jai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "พูดช้าๆได้ไหมครับ",
+          "meaning": "可以说慢一点吗？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phûut",
+              "tone": "falling"
+            },
+            {
+              "roman": "cháa",
+              "tone": "high"
+            },
+            {
+              "roman": "cháa",
+              "tone": "high"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "พูดช้าๆได้ไหมคะ",
+          "meaning": "可以说慢一点吗？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "phûut",
+              "tone": "falling"
+            },
+            {
+              "roman": "cháa",
+              "tone": "high"
+            },
+            {
+              "roman": "cháa",
+              "tone": "high"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "พูดอีกครั้งได้ไหมครับ",
+          "meaning": "可以再说一遍吗？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phûut",
+              "tone": "falling"
+            },
+            {
+              "roman": "ìik",
+              "tone": "low"
+            },
+            {
+              "roman": "khráng",
+              "tone": "high"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "พูดอีกครั้งได้ไหมคะ",
+          "meaning": "可以再说一遍吗？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "phûut",
+              "tone": "falling"
+            },
+            {
+              "roman": "ìik",
+              "tone": "low"
+            },
+            {
+              "roman": "khráng",
+              "tone": "high"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cultivation",
+      "title": "午休走十分钟：让眼睛和脑子离开屏幕",
+      "minutes": 6,
+      "body": "## 今天这句话\n\n> 一切真正伟大的想法，都是在走路时产生的。——尼采\n\n远程工作最容易的一件事，就是从早到晚都对着屏幕：工作看电脑，休息看手机。眼睛没歇，脑子也没歇，下午自然昏沉。\n\n走路是最便宜的「重启键」：不用换衣服、不用器材，十分钟就能让眼睛看远处、让身体动起来，很多卡住的问题也常在走路时想通。\n\n## 怎么做\n\n1. **固定在午休开头**：12 点一到，先出门走 10 分钟，再吃饭或做别的。\n2. **手机放口袋**：不刷、不回消息，只看路、看树、看天。\n3. **往远处看**：KLCC 公园的树和天空都好，让眼睛对焦到远处，缓一缓。\n\n## 今天的小行动\n\n今天 12:00 午休一开始，下楼走 10 分钟。走的时候不看手机，回来后在备忘录写一句：走完之后，感觉有什么不一样？"
+    }
+  ]
+}
