@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-16",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-16T03:09:29.605Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "捆绑销售：套餐为什么总比单点划算",
+      "minutes": 8,
+      "body": "## 今天的概念\n\n**捆绑销售（Bundling）**：商家把几样东西打包成一个「套餐」，总价比分开买便宜一点。你觉得自己占了便宜，商家却往往赚得更多。\n\n为什么商家愿意「便宜卖」？\n\n1. **卖出原本不会买的东西**：你本来只想要一个汉堡，套餐让你顺手多买了薯条和饮料。\n2. **省掉你的比较时间**：一个套餐价，比三个单价好算，你更快做决定。\n3. **把便宜的东西和赚钱的东西放在一起**：饮料、薯条成本很低，利润却高，跟主食绑在一起最好卖。\n\n## 马来西亚的例子\n\n在吉隆坡很常见：快餐店的 *Value Meal*、mamak 的「饭 + 饮料」组合、电信公司把宽带和手机月费一起打包，Grab 和 Foodpanda 上的「两人套餐」。\n\n举个假设的例子：汉堡单点 RM12，薯条 RM6，饮料 RM5，加起来 RM23；套餐卖 RM19。你省了 RM4，但如果你本来只打算花 RM12，其实是**多花了 RM7**。\n\n## 怎么用好它\n\n- **作为买家**：先问自己「如果没有套餐，我会买哪几样？」只把真正想要的东西算进去，再比较价格。\n- **作为卖家**：把一个主打产品和一个成本低、但顾客觉得有用的小东西绑在一起，比直接打折更不伤品牌。\n\n## 小练习\n\n回想你这周买过的一个套餐或组合（外卖、手机月费、健身房会员都可以）。写下：\n\n1. 里面哪几样是你本来就想要的？\n2. 只买这几样要花多少钱？\n3. 这个套餐真的帮你省钱了吗，还是让你多花了？"
+    },
+    {
+      "kind": "english",
+      "title": "报修和投诉：There seems to be a problem with…",
+      "minutes": 8,
+      "body": "想一件家里或公寓里最近坏掉的东西（空调、热水器或网络），用今天的句子给物业写一条报修消息，再大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "There seems to be a problem with the air-con.",
+          "ipa": "/ðeə ˈsiːmz tə bi ə ˈprɒb.ləm wɪð ði ˈeə.kɒn/",
+          "meaning": "空调好像出了点问题。",
+          "note": "There seems to be… 比 There is… 更委婉。air-con 是英式口语里的「空调」，马来西亚也常这么说。"
+        },
+        {
+          "text": "It's not working properly.",
+          "ipa": "/ɪts ˈnɒt ˈwɜː.kɪŋ ˈprɒp.əl.i/",
+          "meaning": "它没法正常运作。",
+          "note": "properly 英式读 /ˈprɒp.əl.i/，第一个音节重读。"
+        },
+        {
+          "text": "It's been like this since Monday.",
+          "ipa": "/ɪts ˈbiːn ˈlaɪk ðɪs sɪns ˈmʌn.deɪ/",
+          "meaning": "从星期一开始就这样了。",
+          "note": "说清楚从什么时候开始，物业更好安排。"
+        },
+        {
+          "text": "Could you send someone to take a look?",
+          "ipa": "/kəd ju ˈsend ˈsʌm.wʌn tə ˈteɪk ə ˈlʊk/",
+          "meaning": "能派个人来看一下吗？",
+          "note": "take a look 是「看一看」，语气轻，不像在指责。"
+        },
+        {
+          "text": "When would be a good time?",
+          "ipa": "/ˈwen wʊd bi ə ˈɡʊd ˈtaɪm/",
+          "meaning": "什么时候方便过来？",
+          "note": "用来约维修时间。"
+        },
+        {
+          "text": "Thanks for sorting it out.",
+          "ipa": "/ˈθæŋks fə ˈsɔː.tɪŋ ɪt ˈaʊt/",
+          "meaning": "谢谢你帮忙处理好。",
+          "note": "sort something out 是英式常用说法，意思是「把问题解决掉」。"
+        }
+      ],
+      "example": {
+        "text": "Hi, there seems to be a problem with the air-con. Could you send someone to take a look?",
+        "ipa": "/ˈhaɪ ðeə ˈsiːmz tə bi ə ˈprɒb.ləm wɪð ði ˈeə.kɒn kəd ju ˈsend ˈsʌm.wʌn tə ˈteɪk ə ˈlʊk/",
+        "meaning": "你好，空调好像出了点问题，能派个人来看一下吗？"
+      },
+      "practice": "想一件家里或公寓里最近坏掉的东西（空调、热水器或网络），用今天的句子给物业写一条报修消息，再大声读三遍。",
+      "drill": {
+        "text": "properly",
+        "ipa": "/ˈprɒp.əl.i/",
+        "meaning": "正常地；好好地。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第十八课：我来自中国，住在吉隆坡",
+      "minutes": 8,
+      "body": "用自己的礼貌词说「我来自中国」和「我住在吉隆坡」，再问一句「你从哪里来？」，每句大声说五遍。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ；问句里女生用高声的 คะ。อยู่（在）是第十一课学的，今天用来说「住在」。ไหน 单独用就是「哪里」，第十一课的 ที่ไหน 也是这个意思。",
+      "items": [
+        {
+          "script": "มา",
+          "meaning": "来。",
+          "syllables": [
+            {
+              "roman": "maa",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "จาก",
+          "meaning": "从。",
+          "syllables": [
+            {
+              "roman": "jàak",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "มาจาก",
+          "meaning": "来自；从……来。",
+          "syllables": [
+            {
+              "roman": "maa",
+              "tone": "mid"
+            },
+            {
+              "roman": "jàak",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ประเทศจีน",
+          "meaning": "中国。",
+          "syllables": [
+            {
+              "roman": "prà",
+              "tone": "low"
+            },
+            {
+              "roman": "thêet",
+              "tone": "falling"
+            },
+            {
+              "roman": "jiin",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "อยู่",
+          "meaning": "住；在。",
+          "note": "复习第十一课：อยู่ 后面接地点，就是「住在……」。",
+          "syllables": [
+            {
+              "roman": "yùu",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "กัวลาลัมเปอร์",
+          "meaning": "吉隆坡。",
+          "syllables": [
+            {
+              "roman": "kua",
+              "tone": "mid"
+            },
+            {
+              "roman": "laa",
+              "tone": "mid"
+            },
+            {
+              "roman": "lam",
+              "tone": "mid"
+            },
+            {
+              "roman": "pəə",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "คุณมาจากไหนครับ",
+          "meaning": "你从哪里来？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "maa",
+              "tone": "mid"
+            },
+            {
+              "roman": "jàak",
+              "tone": "low"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "คุณมาจากไหนคะ",
+          "meaning": "你从哪里来？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "maa",
+              "tone": "mid"
+            },
+            {
+              "roman": "jàak",
+              "tone": "low"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ผมมาจากประเทศจีนครับ",
+          "meaning": "我来自中国。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "maa",
+              "tone": "mid"
+            },
+            {
+              "roman": "jàak",
+              "tone": "low"
+            },
+            {
+              "roman": "prà",
+              "tone": "low"
+            },
+            {
+              "roman": "thêet",
+              "tone": "falling"
+            },
+            {
+              "roman": "jiin",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฉันมาจากประเทศจีนค่ะ",
+          "meaning": "我来自中国。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "maa",
+              "tone": "mid"
+            },
+            {
+              "roman": "jàak",
+              "tone": "low"
+            },
+            {
+              "roman": "prà",
+              "tone": "low"
+            },
+            {
+              "roman": "thêet",
+              "tone": "falling"
+            },
+            {
+              "roman": "jiin",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ผมอยู่กัวลาลัมเปอร์ครับ",
+          "meaning": "我住在吉隆坡。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "kua",
+              "tone": "mid"
+            },
+            {
+              "roman": "laa",
+              "tone": "mid"
+            },
+            {
+              "roman": "lam",
+              "tone": "mid"
+            },
+            {
+              "roman": "pəə",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฉันอยู่กัวลาลัมเปอร์ค่ะ",
+          "meaning": "我住在吉隆坡。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "kua",
+              "tone": "mid"
+            },
+            {
+              "roman": "laa",
+              "tone": "mid"
+            },
+            {
+              "roman": "lam",
+              "tone": "mid"
+            },
+            {
+              "roman": "pəə",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "用自己的礼貌词说「我来自中国」和「我住在吉隆坡」，再问一句「你从哪里来？」，每句大声说五遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "三思而后行：回复之前先停三秒",
+      "minutes": 6,
+      "body": "## 今天这句话\n\n> 季文子三思而后行。——《论语·公冶长》\n\n远程工作，大部分沟通都在消息里。看到一条让人不舒服的消息，手指往往比脑子快，一句带情绪的话发出去就收不回来了。\n\n「三思」不用想三遍那么久，只要在**看到和回复之间留一点空隙**，很多冲动就过去了。\n\n## 怎么做\n\n1. **停三秒**：看到让你皱眉的消息，先不打字，深呼吸一次，心里数三秒。\n2. **问自己一句**：「我回这句话，是为了解决问题，还是为了出气？」\n3. **情绪大的时候，晚一点再回**：先写在备忘录里，过十分钟再看一遍，删掉多余的情绪，再发出去。\n\n## 今天的小行动\n\n今天回复每一条工作消息之前，先停三秒再打字。晚上睡前想一想：今天有没有哪一句，因为停了三秒，说得比原来更好？"
+    }
+  ]
+}
