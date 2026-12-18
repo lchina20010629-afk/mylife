@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-18",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-18T03:06:58.340Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "沉没成本：已经花了的钱，为什么总让你继续亏下去",
+      "minutes": 8,
+      "body": "## 今天的概念\n\n**沉没成本（Sunk Cost）**：指已经花出去、而且无论你现在怎么选都**收不回来**的钱、时间或精力。\n\n按理说，做决定只应该看「未来还能得到什么、还要再付出什么」，跟过去已经花掉的无关。但人很容易陷入**沉没成本谬误**（Sunk Cost Fallacy）：因为舍不得之前的投入，反而继续往里面砸更多时间和钱。\n\n为什么人很难放手？\n\n1. **不愿承认自己选错了**：停下来等于承认「之前那笔白花了」，继续撑着好像就还没亏。\n2. **把「已经投入」当成「理应回报」**：总觉得「都坚持这么久了，说不定再撑一下就值回票价」。\n3. **商家也很懂这一点**：预付卡、大额年费、集点卡，都在先让你掏出一笔沉没成本，之后你就会为了「不浪费」不断回去消费。\n\n## 马来西亚的例子\n\n周末在 KLCC 或 Pavilion 买了一张 RM25 的电影票，看了二十分钟发现剧情很无聊。此时这 RM25 已经沉没了——坐到散场不会退钱，反而多搭进去一个半小时。真正理性的问题不是「票钱怎么办」，而是「接下来这一个半小时，留在这里还是去吃顿好的更值？」\n\n同样，一家开在商圈里连亏半年的小店，房租和装修早就花出去了。决定要不要继续开，该看的是「未来能不能转正」，而不是「装修花了好几万，关了太可惜」。\n\n## 小练习（5 分钟）\n\n1. 想一件你最近一直在硬撑的事：可能是一本看不进去的书、一门买了没怎么上的课、一件买了不合身却占着衣柜的衣服，或一个低效的习惯。\n2. 问自己一句：**「如果今天从零开始，什么都没花过，我还会选它吗？」**\n3. 如果答案是「不会」，今天就把这一项正式止损——合上书、退掉课，或把衣服清出衣柜，把接下来的时间留给更值得的事。"
+    },
+    {
+      "kind": "english",
+      "title": "问路与打车：Could you drop me off here?",
+      "minutes": 8,
+      "body": "假装你正在吉隆坡坐 Grab 去见朋友，快到门口时用今天的句子和司机沟通停车位置，再补一句问路或指路的话，连起来大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Could you drop me off here?",
+          "ipa": "/kʊd ju ˈdrɒp mi ˈɒf ˈhɪə/",
+          "meaning": "能在这里让我下车吗？",
+          "note": "drop someone off 是「把某人送到某处放下」，坐 Grab 快到目的地时最常用。"
+        },
+        {
+          "text": "Just pull over by the entrance.",
+          "ipa": "/dʒʌst ˈpʊl ˈəʊ.və baɪ ði ˈen.trəns/",
+          "meaning": "靠边停在入口旁边就好。",
+          "note": "pull over 是「靠边停车」。the 后面接元音开头的 entrance，读 /ði/。"
+        },
+        {
+          "text": "Turn left at the traffic lights.",
+          "ipa": "/ˈtɜːn ˈleft ət ðə ˈtræf.ɪk ˌlaɪts/",
+          "meaning": "在红绿灯那里左转。",
+          "note": "英式英语常用复数 traffic lights 表示红绿灯。"
+        },
+        {
+          "text": "Go straight on for two minutes.",
+          "ipa": "/ˈɡəʊ ˌstreɪt ˈɒn fə ˈtuː ˈmɪn.ɪts/",
+          "meaning": "直走两分钟。",
+          "note": "go straight on 是英式最常用的「直走」，简短自然。"
+        },
+        {
+          "text": "Is it within walking distance?",
+          "ipa": "/ɪz ɪt wɪˈðɪn ˈwɔː.kɪŋ ˌdɪs.təns/",
+          "meaning": "走着能到吗？（在步行范围内吗？）",
+          "note": "within walking distance 是固定搭配，问路或规划路线时很常用。"
+        },
+        {
+          "text": "How long does it take on foot?",
+          "ipa": "/ˌhaʊ ˈlɒŋ dəz ɪt ˈteɪk ɒn ˈfʊt/",
+          "meaning": "走路要多久？",
+          "note": "on foot 是「步行」，前面不加 the 或 a。"
+        },
+        {
+          "text": "You can't miss it.",
+          "ipa": "/ju ˈkɑːnt ˈmɪs ɪt/",
+          "meaning": "一眼就能看见，不会错过的。",
+          "note": "指完路常补这句让对方放心；英国音 can't 读 /kɑːnt/。"
+        }
+      ],
+      "example": {
+        "text": "Just pull over by the entrance, please. You can drop me off right here.",
+        "ipa": "/dʒʌst ˈpʊl ˈəʊ.və baɪ ði ˈen.trəns pliːz ju kən ˈdrɒp mi ˈɒf ˌraɪt ˈhɪə/",
+        "meaning": "麻烦靠边停在入口旁边就好。你就在这儿放我下车。"
+      },
+      "practice": "假装你正在吉隆坡坐 Grab 去见朋友，快到门口时用今天的句子和司机沟通停车位置，再补一句问路或指路的话，连起来大声读三遍。",
+      "drill": {
+        "text": "within walking distance",
+        "ipa": "/wɪˈðɪn ˈwɔː.kɪŋ ˌdɪs.təns/",
+        "meaning": "在步行范围内。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十课：洗手间在哪里？直走、向左、向右",
+      "minutes": 8,
+      "body": "用自己的礼貌词大声问五遍「洗手间在哪里？」，再分别指着前面、左边、右边说出「直走」「左」「右」。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ；问句里女生用高声的 คะ。ห้อง（房间）加 น้ำ（水）就是「洗手间」。อยู่ 和 ที่ไหน 分别是第十八课和第十一课学过的词。",
+      "items": [
+        {
+          "script": "ห้อง",
+          "meaning": "房间。",
+          "syllables": [
+            {
+              "roman": "hɔ̂ng",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "น้ำ",
+          "meaning": "水。",
+          "syllables": [
+            {
+              "roman": "nám",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ห้องน้ำ",
+          "meaning": "洗手间；卫生间。",
+          "note": "「房间」加「水」就是洗手间，去泰国旅游最实用的词之一。",
+          "syllables": [
+            {
+              "roman": "hɔ̂ng",
+              "tone": "falling"
+            },
+            {
+              "roman": "nám",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "อยู่",
+          "meaning": "在（某个位置）。",
+          "note": "复习第十八课。问某个地方在哪里时，用「地点 + อยู่ที่ไหน」。",
+          "syllables": [
+            {
+              "roman": "yùu",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ที่ไหน",
+          "meaning": "在哪里。",
+          "note": "复习第十一课。",
+          "syllables": [
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ซ้าย",
+          "meaning": "左；左边。",
+          "syllables": [
+            {
+              "roman": "sáai",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ขวา",
+          "meaning": "右；右边。",
+          "syllables": [
+            {
+              "roman": "khwǎa",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ตรงไป",
+          "meaning": "直走。",
+          "syllables": [
+            {
+              "roman": "trong",
+              "tone": "mid"
+            },
+            {
+              "roman": "pai",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ห้องน้ำอยู่ที่ไหนครับ",
+          "meaning": "洗手间在哪里？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "hɔ̂ng",
+              "tone": "falling"
+            },
+            {
+              "roman": "nám",
+              "tone": "high"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ห้องน้ำอยู่ที่ไหนคะ",
+          "meaning": "洗手间在哪里？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "hɔ̂ng",
+              "tone": "falling"
+            },
+            {
+              "roman": "nám",
+              "tone": "high"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        }
+      ],
+      "practice": "用自己的礼貌词大声问五遍「洗手间在哪里？」，再分别指着前面、左边、右边说出「直走」「左」「右」。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "周五的「关机仪式」：把工作留在这一周",
+      "minutes": 6,
+      "body": "## 今天这个小习惯\n\n远程办公最容易踩的一个坑，是**下班没有边界**：电脑合上了，脑子里还在转着没回完的消息和下周一要改的方案，整个周末都在「半休半干」里耗掉了。\n\n心理学里有个现象叫**蔡加尼克效应**：人对「没做完、也没记下来」的事会反复惦记，但只要你把它清清楚楚写进清单、定好下次什么时候处理，大脑就会松开这根弦。\n\n给周五下午加一个五分钟的**关机仪式（Shutdown Ritual）**，明确告诉自己：这一周结束了。\n\n## 怎么做\n\n1. **写下周一的第一步**：在纸上或备忘录里只写一到三件「下周一上午要做的事」，让没做完的事有地方安放。\n2. **收起工作现场**：关掉工作相关的浏览器标签页，把工作聊天调成免打扰。\n3. **做一个物理切换**：合上电脑后立刻离开书桌——下楼游几圈、去健身房练一组，或者出门吃顿喜欢的川菜或泰餐，用身体动作把工作日和周末切开。\n\n## 今天的小行动\n\n今天 18:00 下班前，留出最后 5 分钟走完上面三步，并在心里对自己说一句「这周收工了」。今晚和周末，安心休息，不再翻工作消息。"
+    }
+  ]
+}
