@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-19",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-19T03:09:17.149Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "锚定效应：第一个数字，怎么悄悄决定了你愿意付多少钱",
+      "minutes": 8,
+      "body": "## 今天的概念\n\n**锚定效应（Anchoring Effect）**：人们在做判断或估价时，会不自觉地把**最先看到的那个数字**当成参考点（「锚」），之后的判断都会围绕这个锚上下微调，哪怕那个数字本身毫无依据。\n\n这在商业定价和谈判里几乎无处不在：\n\n1. **划线原价**：标价「原价 RM399，现价 RM199」，你心里的锚被定在了 RM399，哪怕这件东西原本就只值 RM180，你也会觉得自己「赚了 RM200」。\n2. **菜单里的「高价锚」**：餐厅把一道 RM88 的招牌拼盘放在菜单最显眼的位置，并不是指望人人都点它，而是让旁边的 RM38 主菜看起来「挺划算」。\n3. **谈判先开价**：谈薪水、谈合作或砍价时，谁先报出一个有理有据的数字，谁就往往把整场对话的区间拉向了自己这边。\n\n## 马来西亚的例子\n\n年底在吉隆坡的 Pavilion 或 Suria KLCC 逛街，或者刷 Shopee、Lazada 的双十二余热促销时，很多商品会挂出「原价 RM450 → 年终特惠 RM229」的标签。你的注意力很容易被「省了 RM221」吸走，却忘了先问一句：如果没有上面那个划掉的数字，这件东西本身值不值 RM229？\n\n同样，去 KLCC 周边吃一顿不错的川菜或泰餐，菜单首页往往摆着价格最高的硬菜或套餐，等你翻到后面点单时，人均 RM40–50 的菜就会显得非常合理。\n\n## 小练习（5 分钟）\n\n1. 回想你最近一周买过的一样东西，或者今天周末打算去买的东西。\n2. 在心里**把「原价」「折扣比例」「别人卖多少」全部遮掉**，只看物品本身对你的用处，问自己：**「从零估价，我愿意为它付多少钱？」**\n3. 下次看到打折标签时，先遮住划线价再做决定，给自己留十秒钟，跳出商家设好的第一个锚。"
+    },
+    {
+      "kind": "english",
+      "title": "逛街试穿与买单：Do you have this in a medium?",
+      "minutes": 8,
+      "body": "假装你周末在商场挑一件上衣，从礼貌回应店员、问尺码、找试衣间，到最后决定买单刷卡，挑四句连起来大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "I'm just browsing, thanks.",
+          "ipa": "/aɪm dʒʌst ˈbraʊ.zɪŋ θæŋks/",
+          "meaning": "我先随便看看，谢谢。",
+          "note": "店员上前招呼时最自然的一句礼貌回应，browse 是「随意浏览、随便看看」。"
+        },
+        {
+          "text": "Do you have this in a medium?",
+          "ipa": "/də ju ˈhæv ðɪs ɪn ə ˈmiː.di.əm/",
+          "meaning": "这件有中号吗？",
+          "note": "问尺码固定用 in a + 尺码（a small / a medium / a large）；问颜色用 in + 颜色（in black）。"
+        },
+        {
+          "text": "Could I try this on?",
+          "ipa": "/kʊd aɪ ˈtraɪ ðɪs ˈɒn/",
+          "meaning": "我可以试穿这件吗？",
+          "note": "try something on 是「试穿」，代词 this 或 it 放在 try 和 on 中间。"
+        },
+        {
+          "text": "Where's the changing room?",
+          "ipa": "/ˈweəz ðə ˈtʃeɪn.dʒɪŋ ˌruːm/",
+          "meaning": "试衣间在哪里？",
+          "note": "英式英语常用 changing room 或 fitting room 表示试衣间。"
+        },
+        {
+          "text": "It's a bit tight around the shoulders.",
+          "ipa": "/ɪts ə ˈbɪt ˈtaɪt əˈraʊnd ðə ˈʃəʊl.dəz/",
+          "meaning": "肩膀这里有点紧。",
+          "note": "偏紧用 a bit tight，偏松用 a bit loose；英式 shoulder 读 /ˈʃəʊl.də/。"
+        },
+        {
+          "text": "I'll take this one, please.",
+          "ipa": "/aɪl ˈteɪk ˈðɪs wʌn pliːz/",
+          "meaning": "我就买这件，谢谢。",
+          "note": "决定买下时地道说法是 I'll take this one，比 I'll buy 更自然。"
+        },
+        {
+          "text": "Can I pay by card?",
+          "ipa": "/kən aɪ ˈpeɪ baɪ ˈkɑːd/",
+          "meaning": "可以刷卡吗？",
+          "note": "刷卡是 pay by card，付现金是 pay in cash；英国音 card 不卷舌，读 /kɑːd/。"
+        }
+      ],
+      "example": {
+        "text": "Could I try this on? Do you have it in a large?",
+        "ipa": "/kʊd aɪ ˈtraɪ ðɪs ˈɒn də ju ˈhæv ɪt ɪn ə ˈlɑːdʒ/",
+        "meaning": "我可以试穿这件吗？有大号的吗？"
+      },
+      "practice": "假装你周末在商场挑一件上衣，从礼貌回应店员、问尺码、找试衣间，到最后决定买单刷卡，挑四句连起来大声读三遍。",
+      "drill": {
+        "text": "a bit tight around the shoulders",
+        "ipa": "/ə ˈbɪt ˈtaɪt əˈraʊnd ðə ˈʃəʊl.dəz/",
+        "meaning": "肩膀这里有点紧。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十一课：多少钱？可以便宜一点吗？",
+      "minutes": 8,
+      "body": "指着桌上的两样东西，用自己的礼貌词大声问五遍「这个多少钱？」，再练三遍「可以便宜一点吗？」。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生陈述用 ค่ะ、问句用高声的 คะ。今天学的都是逛市场、买东西最常用的词。",
+      "items": [
+        {
+          "script": "อันนี้",
+          "meaning": "这个（指东西）。",
+          "syllables": [
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เท่าไหร่",
+          "meaning": "多少；多少钱。",
+          "note": "问价格最核心的词，放在物品后面就能问「这个多少钱」。",
+          "syllables": [
+            {
+              "roman": "thâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "rài",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "บาท",
+          "meaning": "泰铢（泰国货币单位）。",
+          "syllables": [
+            {
+              "roman": "bàat",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "แพง",
+          "meaning": "贵。",
+          "syllables": [
+            {
+              "roman": "phɛɛng",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ถูก",
+          "meaning": "便宜（也可表示「正确」）。",
+          "syllables": [
+            {
+              "roman": "thùuk",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ลด",
+          "meaning": "减少；打折；便宜一点。",
+          "syllables": [
+            {
+              "roman": "lót",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ได้ไหม",
+          "meaning": "可以吗？行不行？",
+          "note": "加在动词后面就能礼貌询问「……可以吗？」，日常非常百搭。",
+          "syllables": [
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "อันนี้เท่าไหร่ครับ",
+          "meaning": "这个多少钱？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "thâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "rài",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "อันนี้เท่าไหร่คะ",
+          "meaning": "这个多少钱？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "thâo",
+              "tone": "falling"
+            },
+            {
+              "roman": "rài",
+              "tone": "low"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ลดได้ไหมครับ",
+          "meaning": "可以便宜一点吗？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "lót",
+              "tone": "high"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ลดได้ไหมคะ",
+          "meaning": "可以便宜一点吗？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "lót",
+              "tone": "high"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        }
+      ],
+      "practice": "指着桌上的两样东西，用自己的礼貌词大声问五遍「这个多少钱？」，再练三遍「可以便宜一点吗？」。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "慢吃一顿饭：把手机放到伸手够不到的地方",
+      "minutes": 6,
+      "body": "## 今天这个小习惯\n\n平时一个人吃饭，很容易顺手点开短视频或刷消息，一顿饭十分钟就扒拉完了——既没尝出菜的香味，也常常一不小心吃撑。\n\n古人讲**「食不语」**，放到今天，就是吃饭的时候专心吃饭，把注意力还给眼前的食物。放慢进食速度不仅能让大脑及时收到「已经八分饱」的信号、对控制体脂和保持平坦腹部很有帮助，也是给紧绷了一周的神经一次安静的休息。\n\n## 怎么做\n\n1. **物理隔离手机**：开动前把手机扣在餐桌另一头，或者放进包里，不要摆在碗边。\n2. **前五口慢一点**：真正尝一下菜的热度、香气和口感——无论是川菜的麻辣鲜香，还是泰餐的酸辣清爽，专心吃时味道会立体很多。\n3. **每口多嚼几下，中途放下一次筷子**：喝一口水，感受一下胃里的饱腹感，觉得七八分饱就可以停下来。\n\n## 今天的小行动\n\n今天的午餐或晚餐，选一顿全程不看手机、不看屏幕，专心用 15 到 20 分钟把这顿饭慢慢吃完。"
+    }
+  ]
+}
