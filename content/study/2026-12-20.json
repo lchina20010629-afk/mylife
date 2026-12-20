@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-20",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-20T03:02:16.616Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "稀缺效应：为什么「仅剩 2 件」总能让人立刻下单",
+      "minutes": 8,
+      "body": "## 今天的概念\n\n**稀缺效应（Scarcity Effect）**：当人们觉得某样东西「数量有限」或「时间快到了」，大脑会自动给它加上一层更高的价值滤镜，同时触发「怕错过（FOMO）」的紧迫感，让人跳过理性比较，仓促做决定。\n\n在商业世界里，稀缺分为两种：\n\n1. **真实稀缺**：核心地段的物业、产量极低的限定食材、名师一对一的时间——供给本身真的有限。\n2. **人造稀缺**：电商平台的「限时 2 小时闪购」、订房软件的「仅剩最后 1 间」、餐馆每天只卖 20 份的「限量招牌菜」——通过人为设置截止时间或库存门槛，把「我再想想」变成「现在就买」。\n\n## 马来西亚的例子\n\n你在 Agoda 或 Booking 上看周末去槟城、马六甲或兰卡威的酒店时，页面上经常会跳出红字：「此房型仅剩 1 间」「过去 1 小时有 8 人浏览」。哪怕你本来还想再比两家位置和评价，看到那行红字，手指就容易直接点进付款页。\n\n同样，刷 Shopee、Lazada 的 Flash Sale 倒计时，或者在 KLCC 周边看到甜品店、网红泰餐贴出「每日限量」的牌子，人们排队买单的动力里，往往有一半来自东西本身，另一半来自「抢不到就亏了」的心理压力。\n\n## 小练习（5 分钟）\n\n1. 下次看到「限时」「仅剩」「最后一天」的促销提示时，先停下来问自己一句：**「如果明天它还是这个价格、而且随时有货，我还会买吗？」**\n2. 如果答案是「不会」或「再说吧」，那吸引你的多半不是商品本身，而是稀缺感。\n3. 回想你今年买过的一件因为「限时/限量」才下单的东西，看看它现在的使用频率，给自己记下一条避坑经验。"
+    },
+    {
+      "kind": "english",
+      "title": "健身房常用表达：How many sets do you have left?",
+      "minutes": 8,
+      "body": "假装你在楼下健身房练卧推或哑铃，想礼貌问前面的人还剩几组、能不能穿插着用，最后练完把器械让给别人，挑四句连起来大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Are you using this bench?",
+          "ipa": "/ɑː ju ˈjuː.zɪŋ ðɪs ˈbentʃ/",
+          "meaning": "这个卧推凳你在用吗？",
+          "note": "bench 指健身房的训练凳；也可以换成 machine（器械）或 these dumbbells（这副哑铃）。"
+        },
+        {
+          "text": "How many sets do you have left?",
+          "ipa": "/haʊ ˈmen.i ˈsets də ju hæv ˈleft/",
+          "meaning": "你还剩几组？",
+          "note": "set 是训练的「组」，rep 是每组的「次数」。这是健身房最礼貌、最地道的问法。"
+        },
+        {
+          "text": "Mind if I work in with you?",
+          "ipa": "/ˈmaɪnd ɪf aɪ ˈwɜːk ɪn wɪð juː/",
+          "meaning": "介意我跟你轮流穿插着用吗？",
+          "note": "work in 是健身房固定说法，指趁对方组间休息时交替使用同一台器械。"
+        },
+        {
+          "text": "Could you spot me on this set?",
+          "ipa": "/kʊd ju ˈspɒt mi ɒn ðɪs ˈset/",
+          "meaning": "这组你能帮我保护一下吗？",
+          "note": "spot someone 指做大重量（如卧推、深蹲）时在旁边护杠、必要时托一把。"
+        },
+        {
+          "text": "I'm just warming up.",
+          "ipa": "/aɪm dʒʌst ˈwɔː.mɪŋ ˈʌp/",
+          "meaning": "我刚在热身。",
+          "note": "warm up 是「热身」；训练结束拉伸放松可以说 cool down。"
+        },
+        {
+          "text": "I've got two more sets to go.",
+          "ipa": "/aɪv ɡɒt ˈtuː mɔː ˈsets tə ˈɡəʊ/",
+          "meaning": "我还有两组就做完了。",
+          "note": "英式口语很常用 I've got 来表示「我还有……」；two more sets to go 听起来自然又友好。"
+        },
+        {
+          "text": "All yours, I'm done.",
+          "ipa": "/ˌɔːl ˈjɔːz aɪm ˈdʌn/",
+          "meaning": "归你了，我练完了。",
+          "note": "把器械让给在旁边等的人时说这句，简短利落。"
+        }
+      ],
+      "example": {
+        "text": "Hey, how many sets do you have left? Mind if I work in?",
+        "ipa": "/heɪ haʊ ˈmen.i ˈsets də ju hæv ˈleft ˈmaɪnd ɪf aɪ ˈwɜːk ɪn/",
+        "meaning": "嗨，你还剩几组？介意我跟你穿插着用吗？",
+        "note": "把两句合在一起用，既礼貌又高效，语气轻松自然。"
+      },
+      "practice": "假装你在楼下健身房练卧推或哑铃，想礼貌问前面的人还剩几组、能不能穿插着用，最后练完把器械让给别人，挑四句连起来大声读三遍。",
+      "drill": {
+        "text": "work in with someone",
+        "ipa": "/ˈwɜːk ɪn wɪð ˈsʌm.wʌn/",
+        "meaning": "和某人轮流穿插使用同一台器械。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十二课：我要这个，不要太辣",
+      "minutes": 8,
+      "body": "假装你在泰国餐厅或夜市摊前点菜，用自己的礼貌词大声说五遍「我要这个」，再练三遍「不要太辣」和「非常好吃」。",
+      "aside": "礼貌词只表示说话的人。男生用 ครับ，女生用 ค่ะ。今天接着上一课的「这个（อันนี้）」，学会点菜和夸好吃。",
+      "items": [
+        {
+          "script": "เอา",
+          "meaning": "要；拿（点菜、买东西时最常用的动词）。",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เอา",
+          "meaning": "不要。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "ao",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "เผ็ด",
+          "meaning": "辣。",
+          "syllables": [
+            {
+              "roman": "phèt",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เผ็ด",
+          "meaning": "不辣。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "มาก",
+          "meaning": "很；非常；太（放在形容词后面）。",
+          "syllables": [
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "อร่อย",
+          "meaning": "好吃；美味。",
+          "note": "两个音节都是低声，吃泰餐夸老板时非常好用。",
+          "syllables": [
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ̀i",
+              "tone": "low"
+            }
+          ]
+        },
+        {
+          "script": "เอาอันนี้ครับ",
+          "meaning": "我要这个。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เอาอันนี้ค่ะ",
+          "meaning": "我要这个。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "an",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เผ็ดมากครับ",
+          "meaning": "不要太辣。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ไม่เผ็ดมากค่ะ",
+          "meaning": "不要太辣。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "อร่อยมากครับ",
+          "meaning": "非常好吃。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ̀i",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "อร่อยมากค่ะ",
+          "meaning": "非常好吃。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "à",
+              "tone": "low"
+            },
+            {
+              "roman": "rɔ̀i",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "假装你在泰国餐厅或夜市摊前点菜，用自己的礼貌词大声说五遍「我要这个」，再练三遍「不要太辣」和「非常好吃」。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "周日十分钟预演：给下周定一件最重要的事",
+      "minutes": 6,
+      "body": "## 今天的一句话\n\n> 「凡事预则立，不预则废。」——《礼记·中庸》\n\n## 为什么值得做\n\n很多人周日晚上容易莫名焦虑，不是因为下周真的做不完，而是脑子里装着七八件模糊的待办，却没有一件落到纸面上。没有清晰抓手的时候，大脑就会在休息时间反复空转。\n\n不需要做一张密密麻麻的周计划表，只需要在周日傍晚花十分钟，把下周**最想推进的那一件事**挑出来，顺手把明天早上开工的第一步写清楚。心里有了底，今晚才能真正踏实休息，周一上午也不必在琐事里打转。\n\n## 今天的小行动（10 分钟）\n\n1. 今天傍晚找一段安静的十分钟，不刷手机，拿一张纸或打开备忘录。\n2. 只写三行：\n   - **下周最重要的一件事**：做成了，这一周就算没白过。\n   - **周一上午的第一步**：具体到 15 分钟内能动手的动作。\n   - **下周安排的运动次数**：比如去几次健身房、游几次泳，提前留出时间。\n3. 写完就把备忘录合上，剩下的时间安心享受周日。"
+    }
+  ]
+}
