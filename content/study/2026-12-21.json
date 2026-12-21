@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-21",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-21T03:07:02.393Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "转换成本：为什么大家一边吐槽，一边还不换平台",
+      "minutes": 8,
+      "body": "## 核心概念\n\n**转换成本（Switching Costs）**，是指用户从正在使用的产品、平台或服务，换到另一个替代品时，必须付出的全部代价。它不只是「换一家要多花多少钱」，通常还包括三类隐形成本：\n\n1. **经济成本**：解约违约金、重新办卡或买新配件的开销，以及放弃原有会员积分和折扣的损失。\n2. **流程与时间成本**：重新注册、迁移资料、重新绑定自动扣款，还要花时间熟悉新界面。\n3. **习惯与关系成本**：旧平台已经记住了你的偏好、历史记录、收货地址，甚至朋友和同事都在上面。\n\n在商业竞争里，转换成本高的产品往往拥有更强的**客户留存率**和**议价能力**。就算竞品便宜 10%，只要迁移过程够麻烦，大多数人还是会留在原地。\n\n## 生活中的例子\n\n在马来西亚生活，最典型的例子就是**主力银行账户**和**常用外卖/打车平台**。\n\n比如你平时用一家本地银行发工资、绑了 DuitNow、水电网自动扣款，还连着电子钱包和信用卡。哪怕另一家银行推出了利息更高、界面更清爽的 App，想到要一家家去改自动扣款、重新绑卡、重设转账限额，你大概率会算了——这就是很高的**流程转换成本**。\n\n再比如在吉隆坡用惯了 Grab：公司和家里的定位、常用的 KLCC 周边餐厅收藏、历史订单和积分全在里面。新平台想把你拉过去，光靠「一样好用」是不够的，往往得发大额补贴券，或者提供一键导入，先帮你跨过那道门槛。\n\n## 小练习（2 分钟）\n\n挑一个你每周都在用、偶尔会吐槽、但一直没换掉的 App 或服务（银行、手机生态、外卖或云盘都行），写下拦着你换掉它的 **3 个转换成本**，再想想：如果竞争对手想把你拉走，最应该先帮你省掉哪一个？"
+    },
+    {
+      "kind": "english",
+      "title": "远程开会与网络卡顿：Sorry, you broke up for a second.",
+      "minutes": 8,
+      "body": "假装正在开远程视频会，用今天的三句话完整演练一遍：提醒对方静音、说网络断了一下、请对方再说一遍，大声读两遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Can you hear me okay?",
+          "ipa": "/kən juː ˈhɪə miː ˌəʊˈkeɪ/",
+          "meaning": "你听得清我说话吗？",
+          "note": "弱读 can 读 /kən/；英国音 hear 不卷舌，读 /hɪə/。"
+        },
+        {
+          "text": "You're on mute.",
+          "ipa": "/jɔːr ɒn ˈmjuːt/",
+          "meaning": "你开着静音呢。",
+          "note": "英国音 you're 后面接元音 on 时连读出 /r/，重音在 mute。"
+        },
+        {
+          "text": "Sorry, you broke up for a second.",
+          "ipa": "/ˈsɒr.i juː ˌbrəʊk ˈʌp fər ə ˈsek.ənd/",
+          "meaning": "不好意思，你刚才声音断了一下。",
+          "note": "break up 在通话里指「信号卡顿、断断续续」，不是分手。"
+        },
+        {
+          "text": "Could you say that again?",
+          "ipa": "/kʊd juː ˈseɪ ðæt əˈɡen/",
+          "meaning": "能再说一遍吗？",
+          "note": "again 剑桥英国音常用 /əˈɡen/，重音在第二音节。"
+        },
+        {
+          "text": "Let me share my screen.",
+          "ipa": "/ˌlet miː ˈʃeə maɪ ˈskriːn/",
+          "meaning": "我来共享一下屏幕。",
+          "note": "英国音 share 读 /ʃeə/，尾音不卷舌。"
+        },
+        {
+          "text": "My connection is a bit patchy today.",
+          "ipa": "/maɪ kəˈnek.ʃən ɪz ə ˈbɪt ˈpætʃ.i təˈdeɪ/",
+          "meaning": "我今天网络有点不太稳定。",
+          "note": "patchy 在英式英语里非常地道，形容网络或信号时好时坏。"
+        },
+        {
+          "text": "I'll drop out and rejoin.",
+          "ipa": "/aɪl ˌdrɒp ˈaʊt ənd ˌriːˈdʒɔɪn/",
+          "meaning": "我先退一下再重新进会议。",
+          "note": "drop out 指退出当前通话，rejoin 重音在 join 上。"
+        }
+      ],
+      "example": {
+        "text": "Sorry, you broke up for a second—could you say that again?",
+        "ipa": "/ˈsɒr.i juː ˌbrəʊk ˈʌp fər ə ˈsek.ənd kʊd juː ˈseɪ ðæt əˈɡen/",
+        "meaning": "不好意思，你刚才声音断了一下——能再说一遍吗？"
+      },
+      "practice": "假装正在开远程视频会，用今天的三句话完整演练一遍：提醒对方静音、说网络断了一下、请对方再说一遍，大声读两遍。",
+      "drill": {
+        "text": "a bit patchy",
+        "ipa": "/ə ˈbɪt ˈpætʃ.i/",
+        "meaning": "有点不太稳定（形容网络或信号）。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十三课：买单！来杯白开水，不要糖",
+      "minutes": 8,
+      "body": "接着昨天点菜的句子，用自己的礼貌词把「要白开水」「不要甜」「请买单」各说五遍，最后连成一顿饭的完整对话。",
+      "aside": "礼貌词只看说话人自己的性别：男生用 ครับ（高声），女生用 ค่ะ（降声）。今天接着用昨天学过的 เอา（要）和 ไม่（不）。",
+      "items": [
+        {
+          "script": "น้ำเปล่า",
+          "meaning": "白开水；矿泉水。",
+          "syllables": [
+            {
+              "roman": "nám",
+              "tone": "high"
+            },
+            {
+              "roman": "plàao",
+              "tone": "low"
+            }
+          ],
+          "note": "น้ำ 是水，เปล่า 是「纯的、不加料的」，合起来就是白水。"
+        },
+        {
+          "script": "เย็น",
+          "meaning": "冰的；凉的。",
+          "syllables": [
+            {
+              "roman": "yen",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ร้อน",
+          "meaning": "热的。",
+          "syllables": [
+            {
+              "roman": "rɔ́ɔn",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "หวาน",
+          "meaning": "甜的。",
+          "syllables": [
+            {
+              "roman": "wǎan",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ไม่หวาน",
+          "meaning": "不甜；不要糖。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "wǎan",
+              "tone": "rising"
+            }
+          ],
+          "note": "泰国饮料普遍偏甜，点泰奶或咖啡时非常实用。"
+        },
+        {
+          "script": "เก็บเงิน",
+          "meaning": "结账；买单（字面是「收钱」）。",
+          "syllables": [
+            {
+              "roman": "kèp",
+              "tone": "low"
+            },
+            {
+              "roman": "ngən",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "เอาน้ำเปล่าครับ",
+          "meaning": "我要白开水。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "nám",
+              "tone": "high"
+            },
+            {
+              "roman": "plàao",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "เอาน้ำเปล่าค่ะ",
+          "meaning": "我要白开水。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "ao",
+              "tone": "mid"
+            },
+            {
+              "roman": "nám",
+              "tone": "high"
+            },
+            {
+              "roman": "plàao",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ไม่หวานครับ",
+          "meaning": "不要糖（不甜）。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "wǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ไม่หวานค่ะ",
+          "meaning": "不要糖（不甜）。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "wǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "เก็บเงินด้วยครับ",
+          "meaning": "请买单。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "kèp",
+              "tone": "low"
+            },
+            {
+              "roman": "ngən",
+              "tone": "mid"
+            },
+            {
+              "roman": "dûai",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "ด้วย（dûai）加在后面表示「顺便请……」，语气更客气自然。"
+        },
+        {
+          "script": "เก็บเงินด้วยค่ะ",
+          "meaning": "请买单。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "kèp",
+              "tone": "low"
+            },
+            {
+              "roman": "ngən",
+              "tone": "mid"
+            },
+            {
+              "roman": "dûai",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "接着昨天点菜的句子，用自己的礼貌词把「要白开水」「不要甜」「请买单」各说五遍，最后连成一顿饭的完整对话。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "冬至阳生：在忙碌的周一里，给自己留一点热乎气",
+      "minutes": 6,
+      "body": "## 今天的一句话\n\n> 「天时人事日相催，冬至阳生春又来。」——杜甫《小至》\n\n## 为什么值得做\n\n今天是冬至。虽然吉隆坡四季如夏，窗外没有北方的寒风，但冬至依然是一个很好的年末刻度：一年快到头了，很多事情都在往前催，人很容易在年底的最后两周把弦绷得过紧。\n\n古人把冬至看作「一阳生」——最深沉的节点，也是新节奏悄悄冒头的起点。调整状态不必等元旦，也不必一下子立下宏大目标，只要在忙碌的周一里，主动留出一点**慢下来、热乎起来**的片刻，心气就会稳很多。\n\n## 今天的小行动（10 分钟）\n\n1. 今天午休或晚饭时，吃一顿热乎的饭——可以是汤圆、热面，或者一碗你喜欢的川味、泰式热汤，吃的时候尽量不看工作消息。\n2. 顺手给家人或一位很久没联系的朋友发一句简短的「冬至安康」，不必长篇大论，轻轻打个招呼就很好。\n3. 晚上结束工作后，花 5 分钟做一组肩颈和背部拉伸，把这一天的紧绷卸下来。"
+    }
+  ]
+}
