@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-22",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-22T03:05:50.971Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "网络效应：为什么大家都在用的平台，越用越难被替代",
+      "minutes": 8,
+      "body": "## 核心概念\n\n**网络效应（Network Effects）**，是指一个产品或平台对单个用户的价值，会随着使用它的人数增加而不断放大。昨天讲的「转换成本」解释了用户为什么懒得走，今天的「网络效应」则解释了为什么大家会越聚越密、最后形成「赢家通吃」。\n\n常见的网络效应主要有两种：\n\n1. **同边网络效应（直接网络效应）**：同一类用户越多，彼此越有用。比如通讯软件，如果只有你一个人装了，它毫无用处；当你的朋友、同事、客户都在上面时，它的价值会成倍增长。\n2. **跨边网络效应（间接网络效应）**：一边用户变多，会吸引另一边用户加入，形成正循环。比如外卖或打车平台：乘客越多，司机接单越快、收入越稳；司机越多，乘客等车越短，又会吸引更多乘客。\n\n网络效应一旦跨过临界点，就会变成极深的商业护城河。新竞争者就算界面更漂亮、抽成更低，只要「上面人不够多」，也很难抢走老平台的饭碗。\n\n## 生活中的例子\n\n在马来西亚生活，**WhatsApp** 和 **Touch 'n Go eWallet（搭配 DuitNow QR）** 就是两种网络效应的教科书案例。\n\n先看 **WhatsApp**：在吉隆坡，不管你是联系公寓管理处、找装修师傅、预约餐厅，还是跟本地快递员确认放货位置，对方几乎默认用 WhatsApp。哪怕你觉得别的聊天软件功能更强，只要周围人都留在 WhatsApp 上，你就很难彻底不用它——这是典型的**同边网络效应**。\n\n再看 **电子钱包与扫码支付**：无论是 Sunway Velocity 里的商场门店，还是楼下的茶室和小贩摊位，越来越多商家把 DuitNow QR 和 TNG 收款码贴在柜台前；商家越全，大家越习惯出门只带手机；用手机付款的人越多，还没接入的摊主就越有动力去开通——这就是**跨边网络效应**带来的滚雪球效应。\n\n## 小练习（2 分钟）\n\n想一想你这周在吉隆坡用过的 **2 个平台或 App**（比如 Grab、Shopee、WhatsApp、小红书或某个二手交易平台），分别判断：\n\n1. 它是**同边网络效应**还是**跨边网络效应**，或者两者都有？\n2. 如果一家新公司想挑战它，在「冷启动」几乎没有用户的时候，最应该先从哪一小群人或哪一个细分场景切入？"
+    },
+    {
+      "kind": "english",
+      "title": "咖啡馆点单与办公：Could I get an iced latte, please?",
+      "minutes": 8,
+      "body": "假装走进一家咖啡馆点一杯少冰拿铁打包，并顺便问 Wi-Fi 密码和座位是否有人，把今天的句子连起来大声读两遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Could I get an iced latte, please?",
+          "ipa": "/kʊd aɪ ˈɡet ən ˌaɪst ˈlɑː.teɪ pliːz/",
+          "meaning": "请问可以来一杯冰拿铁吗？",
+          "note": "点单用 Could I get… 很自然礼貌；latte 英国音读 /ˈlɑː.teɪ/。"
+        },
+        {
+          "text": "To have here or to take away?",
+          "ipa": "/tə ˈhæv hɪər ɔː tə ˌteɪk əˈweɪ/",
+          "meaning": "在这里喝还是打包带走？",
+          "note": "英式与马来西亚咖啡馆常说 take away；here 后接元音 or 连读出 /r/。"
+        },
+        {
+          "text": "To take away, please.",
+          "ipa": "/tə ˌteɪk əˈweɪ pliːz/",
+          "meaning": "打包带走，谢谢。",
+          "note": "主重音在 away 的第二音节 /ˈweɪ/，前面 take 带次重音。"
+        },
+        {
+          "text": "Could I have it with less ice?",
+          "ipa": "/kʊd aɪ ˈhæv ɪt wɪð ˌles ˈaɪs/",
+          "meaning": "可以少放点冰吗？",
+          "note": "换掉 less ice 就能举一反三，比如 no sugar、less sweet。"
+        },
+        {
+          "text": "Do you have oat milk?",
+          "ipa": "/duː juː ˈhæv ˈəʊt mɪlk/",
+          "meaning": "你们有燕麦奶吗？",
+          "note": "oat 英国音是双元音 /əʊ/，注意不要读成单元音。"
+        },
+        {
+          "text": "What's the Wi-Fi password?",
+          "ipa": "/wɒts ðə ˈwaɪ.faɪ ˈpɑːs.wɜːd/",
+          "meaning": "请问 Wi-Fi 密码是多少？",
+          "note": "password 英国音第一音节是长元音 /ɑː/，第二音节不卷舌读 /wɜːd/。"
+        },
+        {
+          "text": "Is this seat taken?",
+          "ipa": "/ɪz ðɪs ˈsiːt ˈteɪ.kən/",
+          "meaning": "这个座位有人坐吗？",
+          "note": "在咖啡馆找位置办公时最常用，简洁又礼貌。"
+        }
+      ],
+      "example": {
+        "text": "Could I get an iced latte with less ice, to take away, please?",
+        "ipa": "/kʊd aɪ ˈɡet ən ˌaɪst ˈlɑː.teɪ wɪð ˌles ˈaɪs tə ˌteɪk əˈweɪ pliːz/",
+        "meaning": "请问可以来一杯少冰的冰拿铁打包带走吗？"
+      },
+      "practice": "假装走进一家咖啡馆点一杯少冰拿铁打包，并顺便问 Wi-Fi 密码和座位是否有人，把今天的句子连起来大声读两遍。",
+      "drill": {
+        "text": "to take away",
+        "ipa": "/tə ˌteɪk əˈweɪ/",
+        "meaning": "打包带走。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十四课：你喜欢吗？我喜欢吃泰国菜",
+      "minutes": 8,
+      "body": "接着前两课的点菜句型，用自己的礼貌词把「你喜欢吗」「我喜欢泰国菜」「我喜欢吃辣」各说五遍，注意 ชอบ 的降声和 อาหาร 中 หาร 的升声。",
+      "aside": "今天学习表达「喜欢」和「吃」，顺便复习第二十二课学过的 เผ็ด（辣）。礼貌词按说话人自己的性别：男生用 ครับ，女生陈述用 ค่ะ、提问用 คะ。",
+      "items": [
+        {
+          "script": "ชอบ",
+          "meaning": "喜欢。",
+          "syllables": [
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            }
+          ],
+          "note": "长元音 ɔɔ，降声，先高后降，收尾双唇合拢停住。"
+        },
+        {
+          "script": "ไม่ชอบ",
+          "meaning": "不喜欢。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "กิน",
+          "meaning": "吃；喝（口语中常用）。",
+          "syllables": [
+            {
+              "roman": "kin",
+              "tone": "mid"
+            }
+          ],
+          "note": "不送气清音 k，听起来接近汉语拼音的 g，中声平平读出。"
+        },
+        {
+          "script": "อาหาร",
+          "meaning": "食物；菜肴。",
+          "syllables": [
+            {
+              "roman": "aa",
+              "tone": "mid"
+            },
+            {
+              "roman": "hǎan",
+              "tone": "rising"
+            }
+          ],
+          "note": "第二音节结尾的 ร 读作鼻音 n，升声先低后扬。"
+        },
+        {
+          "script": "ไทย",
+          "meaning": "泰国；泰式的。",
+          "syllables": [
+            {
+              "roman": "thai",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "อาหารไทย",
+          "meaning": "泰国菜。",
+          "syllables": [
+            {
+              "roman": "aa",
+              "tone": "mid"
+            },
+            {
+              "roman": "hǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "thai",
+              "tone": "mid"
+            }
+          ],
+          "note": "泰语修饰词放在后面，所以是「菜肴 + 泰国」。"
+        },
+        {
+          "script": "คุณชอบไหมครับ",
+          "meaning": "你喜欢吗？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "คุณชอบไหมคะ",
+          "meaning": "你喜欢吗？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "khun",
+              "tone": "mid"
+            },
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ผมชอบอาหารไทยครับ",
+          "meaning": "我喜欢泰国菜。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            },
+            {
+              "roman": "aa",
+              "tone": "mid"
+            },
+            {
+              "roman": "hǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "thai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฉันชอบอาหารไทยค่ะ",
+          "meaning": "我喜欢泰国菜。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            },
+            {
+              "roman": "aa",
+              "tone": "mid"
+            },
+            {
+              "roman": "hǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "thai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ผมชอบกินเผ็ดครับ",
+          "meaning": "我喜欢吃辣。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            },
+            {
+              "roman": "kin",
+              "tone": "mid"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฉันชอบกินเผ็ดค่ะ",
+          "meaning": "我喜欢吃辣。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "chɔ̂ɔp",
+              "tone": "falling"
+            },
+            {
+              "roman": "kin",
+              "tone": "mid"
+            },
+            {
+              "roman": "phèt",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "接着前两课的点菜句型，用自己的礼貌词把「你喜欢吗」「我喜欢泰国菜」「我喜欢吃辣」各说五遍，注意 ชอบ 的降声和 อาหาร 中 หาร 的升声。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "做「减法清单」：每天先划掉一件不必今天做的事",
+      "minutes": 6,
+      "body": "## 今天的一句话\n\n> 「为学日益，为道日损。」——《道德经》第四十八章\n\n## 为什么值得做\n\n人越忙的时候，越容易不断往待办清单里加东西：顺手回一条不急的消息、提前研究一个下个月才要用的工具、把本来已经够好的细节又反复改三遍。结果一天下来忙得团团转，真正重要的事反而被挤到了晚上。\n\n《道德经》里说「日损」，不是让人躺平，而是提醒我们：**专注力靠的不是拼命加法，而是清醒地做减法。** 主动决定「今天先不做哪件事」，和决定「今天一定要做哪件事」同样重要。把不紧急的杂念先请出今天的视野，心才会真正静下来。\n\n## 今天的小行动（5 分钟）\n\n1. 打开你今天的待办清单（或者在脑子里过一遍今天想做的事），挑出 **1 到 2 件其实可以挪到明天或本周晚些时候、甚至根本不必做的事**，果断划掉或移出今天。\n2. 划掉之后，把省下来的那 30 分钟，完整留给今天最重要的一件事，或者留给傍晚的运动和休息。\n3. 今晚睡前回看一眼：少了那件「看起来该做、其实不急」的事，今天是不是反而更从容了？"
+    }
+  ]
+}
