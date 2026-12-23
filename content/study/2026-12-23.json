@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-23",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-23T03:04:08.355Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "飞轮效应：怎么把一次增长，变成停不下来的正循环",
+      "minutes": 8,
+      "body": "## 核心概念\n\n**飞轮效应（Flywheel Effect）**，由管理学者吉姆·柯林斯在《从优秀到卓越》里提出。想象一个又重又大的金属飞轮：最初推动它非常吃力，你使出全身力气可能才转了半圈；但只要你沿着同一个方向持续施力，第二圈会比第一圈轻松，十圈、一百圈之后，飞轮自身的惯性就会带动它高速运转，想停都难。\n\n前两天我们聊了**转换成本**（用户懒得走）和**网络效应**（人越多越好用）。今天的**飞轮效应**把它们串了起来：一家公司不是靠一次爆款或一场大促赢下来的，而是靠**几个互相推动的环节**首尾相连、一圈圈越转越快。\n\n好的飞轮通常有三个特征：\n\n1. **方向一致**：每一个环节的改进，都会顺势喂养下一个环节，而不是各干各的。\n2. **有正反馈**：起点和终点能连成一个闭环（A 带来 B，B 带来 C，C 又反过来加强 A）。\n3. **重在启动和持续**：前期最慢、最容易让人怀疑「到底值不值」，一旦跨过临界点，边际成本会越来越低。\n\n要警惕的伪飞轮则是**「纯补贴循环」**：烧钱买流量 → 数据好看 → 融钱继续烧。一旦停掉补贴，用户立刻散去，飞轮并没有自己的惯性。\n\n## 生活中的例子\n\n在马来西亚日常生活的 **Grab**，就是一个很清晰的飞轮案例：\n\n**更快的派单与更低的价格（或更丰富的选择）** → 吸引**更多乘客与外卖消费者** → 订单变多，让**更多司机、骑手与餐厅商家愿意接入** → 覆盖密度提升、空跑率下降 → 派单更快、履约成本更低，再反过来回到第一环。\n\n当它把 **GrabFood、GrabMart、GrabPay** 和数字银行接进同一个生态后，用户点外卖攒下的积分和绑定的支付方式，又同时强化了昨天的「转换成本」和「网络效应」。\n\n你再看吉隆坡商场（比如 Sunway Velocity）里越开越密的茶饮或快餐连锁，也常走类似的飞轮：**规模扩大 → 采购与冷链成本下降 → 售价更亲民、出餐更稳定 → 客流更多、翻台更快 → 能谈下更好的铺位和更强的规模**。\n\n## 小练习（2 分钟）\n\n用「A → B → C → D → 回到 A」的格式，画一个**你自己的 4 节点小飞轮**（可以选工作技能、健身习惯，或者你最熟悉的一家马来西亚品牌）。写完问自己一句：\n\n> **哪一个环节是我今天推起来最费力、但只要动起来就能带活整圈的「第一个推力」？**"
+    },
+    {
+      "kind": "english",
+      "title": "去药店买药：Do you have anything for a sore throat?",
+      "minutes": 8,
+      "body": "假设你在 Watsons 或 Guardian 的药剂柜台，告诉药剂师你从昨天开始头疼、嗓子疼，并问这药会不会让人犯困、多久吃一次、是不是饭后吃，把今天的句子连起来大声读两遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。",
+      "phrases": [
+        {
+          "text": "Do you have anything for a sore throat?",
+          "ipa": "/duː juː hæv ˈen.i.θɪŋ fər ə ˌsɔː ˈθrəʊt/",
+          "meaning": "请问有没有治嗓子疼的药？",
+          "note": "在药店说症状最万能的句型是 Do you have anything for…?，把 sore throat 换成 headache、fever 就能通用。"
+        },
+        {
+          "text": "I've had a headache since yesterday.",
+          "ipa": "/aɪv hæd ə ˈhed.eɪk sɪns ˈjes.tə.deɪ/",
+          "meaning": "我从昨天开始就头疼。",
+          "note": "表示「从昨天一直持续到现在」用现在完成时 I've had… since yesterday。"
+        },
+        {
+          "text": "Could you recommend something for a bad cough?",
+          "ipa": "/kʊd juː ˌrek.əˈmend ˈsʌm.θɪŋ fər ə ˌbæd ˈkɒf/",
+          "meaning": "请问能推荐一点治严重咳嗽的药吗？",
+          "note": "cough 英国音读 /kɒf/；recommend 主重音在最后一个音节 /ˈmend/。"
+        },
+        {
+          "text": "Will these tablets make me drowsy?",
+          "ipa": "/wɪl ðiːz ˈtæb.ləts meɪk miː ˈdraʊ.zi/",
+          "meaning": "这些药片会让人犯困吗？",
+          "note": "白班办公或开车前一定要问这一句；「不犯困的」可以说 non-drowsy。"
+        },
+        {
+          "text": "How often should I take this medicine?",
+          "ipa": "/haʊ ˈɒf.ən ʃʊd aɪ ˈteɪk ðɪs ˈmed.ɪ.sən/",
+          "meaning": "这药我该多久吃一次？",
+          "note": "medicine 英国音是 /ˈmed.ɪ.sən/；often 常见英国音读 /ˈɒf.ən/，不读出 t。"
+        },
+        {
+          "text": "Should I take them after meals?",
+          "ipa": "/ʃʊd aɪ ˈteɪk ðəm ˈɑːf.tə mɪəlz/",
+          "meaning": "我应该在饭后吃吗？",
+          "note": "eat medicine 是中式表达，英语里「吃药」固定用 take medicine / take tablets。"
+        },
+        {
+          "text": "I'm allergic to penicillin.",
+          "ipa": "/aɪm əˈlɜː.dʒɪk tə ˌpen.əˈsɪl.ɪn/",
+          "meaning": "我对青霉素过敏。",
+          "note": "allergic 重音在第二音节 /ˈlɜː/；遇到过敏史一定要先告诉药剂师或医生。"
+        }
+      ],
+      "example": {
+        "text": "Take two tablets twice a day after meals, not on an empty stomach.",
+        "ipa": "/teɪk ˈtuː ˈtæb.ləts ˈtwaɪs ə deɪ ˈɑːf.tə mɪəlz nɒt ɒn ən ˈemp.ti ˈstʌm.ək/",
+        "meaning": "一天两次，每次两片，饭后服用，不要空腹吃。"
+      },
+      "practice": "假设你在 Watsons 或 Guardian 的药剂柜台，告诉药剂师你从昨天开始头疼、嗓子疼，并问这药会不会让人犯困、多久吃一次、是不是饭后吃，把今天的句子连起来大声读两遍。",
+      "drill": {
+        "text": "on an empty stomach",
+        "ipa": "/ɒn ən ˈemp.ti ˈstʌm.ək/",
+        "meaning": "空腹。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十五课：有点不舒服——头疼、感冒、找药店",
+      "minutes": 8,
+      "body": "搭配今天的英语药店场景，把「我不舒服」「我头疼」「药店在哪里」各说五遍，注意 ปวด 的低声、หัว 和 ขาย 的升声、ท้อง 和 ร้าน 的高声。",
+      "aside": "今天复用前面学过的 ไม่（不）、อยู่ที่ไหน（在哪里）和 สบาย（舒服），再新学「疼」「药」「药店」几个救命词。礼貌词按说话人自己的性别：男生用 ครับ，女生陈述用 ค่ะ、提问用 คะ。",
+      "items": [
+        {
+          "script": "ไม่สบาย",
+          "meaning": "不舒服；身体不适。",
+          "syllables": [
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "baai",
+              "tone": "mid"
+            }
+          ],
+          "note": "就是「ไม่（不）+ สบาย（舒服）」，ส（sà）读轻短低声。"
+        },
+        {
+          "script": "ปวด",
+          "meaning": "疼；酸痛（持续性的隐痛或胀痛）。",
+          "syllables": [
+            {
+              "roman": "pùat",
+              "tone": "low"
+            }
+          ],
+          "note": "双元音 ua，低声，结尾 t 含住不爆破。"
+        },
+        {
+          "script": "หัว",
+          "meaning": "头。",
+          "syllables": [
+            {
+              "roman": "hǔa",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ปวดหัว",
+          "meaning": "头疼。",
+          "syllables": [
+            {
+              "roman": "pùat",
+              "tone": "low"
+            },
+            {
+              "roman": "hǔa",
+              "tone": "rising"
+            }
+          ]
+        },
+        {
+          "script": "ท้อง",
+          "meaning": "肚子；腹部。",
+          "syllables": [
+            {
+              "roman": "thɔ́ɔng",
+              "tone": "high"
+            }
+          ],
+          "note": "长元音 ɔɔ，高声；把 หัว 换成 ท้อง 就是 ปวดท้อง（肚子疼）。"
+        },
+        {
+          "script": "เป็นหวัด",
+          "meaning": "感冒了。",
+          "syllables": [
+            {
+              "roman": "pen",
+              "tone": "mid"
+            },
+            {
+              "roman": "wàt",
+              "tone": "low"
+            }
+          ],
+          "note": "หวัด（wàt）和 สวัสดี 里的 วัส 同音，都是低声。"
+        },
+        {
+          "script": "ยา",
+          "meaning": "药。",
+          "syllables": [
+            {
+              "roman": "yaa",
+              "tone": "mid"
+            }
+          ]
+        },
+        {
+          "script": "ร้านขายยา",
+          "meaning": "药店（字面是「卖药的店」）。",
+          "syllables": [
+            {
+              "roman": "ráan",
+              "tone": "high"
+            },
+            {
+              "roman": "khǎai",
+              "tone": "rising"
+            },
+            {
+              "roman": "yaa",
+              "tone": "mid"
+            }
+          ],
+          "note": "ร้าน（店，高声）+ ขาย（卖，升声）+ ยา（药，中声）。"
+        },
+        {
+          "script": "ผมไม่สบายครับ",
+          "meaning": "我不舒服。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "baai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฉันไม่สบายค่ะ",
+          "meaning": "我不舒服。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "baai",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ผมปวดหัวครับ",
+          "meaning": "我头疼。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "pùat",
+              "tone": "low"
+            },
+            {
+              "roman": "hǔa",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ฉันปวดหัวค่ะ",
+          "meaning": "我头疼。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chǎn",
+              "tone": "rising"
+            },
+            {
+              "roman": "pùat",
+              "tone": "low"
+            },
+            {
+              "roman": "hǔa",
+              "tone": "rising"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "ร้านขายยาอยู่ที่ไหนครับ",
+          "meaning": "药店在哪里？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "ráan",
+              "tone": "high"
+            },
+            {
+              "roman": "khǎai",
+              "tone": "rising"
+            },
+            {
+              "roman": "yaa",
+              "tone": "mid"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ร้านขายยาอยู่ที่ไหนคะ",
+          "meaning": "药店在哪里？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "ráan",
+              "tone": "high"
+            },
+            {
+              "roman": "khǎai",
+              "tone": "rising"
+            },
+            {
+              "roman": "yaa",
+              "tone": "mid"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ]
+        }
+      ],
+      "practice": "搭配今天的英语药店场景，把「我不舒服」「我头疼」「药店在哪里」各说五遍，注意 ปวด 的低声、หัว 和 ขาย 的升声、ท้อง 和 ร้าน 的高声。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "张弛有度：两件事之间，留五分钟「空白缓冲」",
+      "minutes": 6,
+      "body": "## 一句话\n\n> **一张一弛，文武之道也。** —— 《礼记·杂记下》\n\n弓弦一直绷紧，就会失去弹性甚至崩断；人的注意力也是如此。很多人不是被工作本身累垮的，而是被**无缝衔接的切换**消耗光的——刚关掉一个会议，下一秒就点开新文档；刚放下键盘，立刻刷起手机。大脑根本没有时间把上一件事的「后台进程」关掉。\n\n## 一个小习惯\n\n**两件事之间，留五分钟「空白缓冲」：**\n\n- 结束一段专注工作或一场会议后，**先别急着切进下一件事**，也别顺手摸手机。\n- 站起来倒一杯温水、望一会儿窗外、松一下肩膀，或者只是慢呼慢吸五次。\n- 让上一件事真正合上盖子，再开始下一件事。\n\n## 今天就能做的小行动\n\n今天挑**两个你平时习惯无缝切换的节点**（比如上午工作结束切到午休 12:00 前，或者下午工作结束切到去健身/吃饭前），刻意给自己留出 **5 分钟不看屏幕的空白缓冲**。晚上回想一下：留白之后，下一件事的专注力和心情有没有轻快一点？"
+    }
+  ]
+}
