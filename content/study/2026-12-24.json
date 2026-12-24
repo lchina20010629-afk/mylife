@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-24",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-24T03:08:47.791Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "护城河效应：好生意怎么赚得到钱，还守得住钱",
+      "minutes": 8,
+      "body": "## 核心概念\n\n**护城河效应（Economic Moat）**，是沃伦·巴菲特普及的一个经典商业比喻：如果一家公司是一座赚钱的城堡，竞争对手迟早会带着资金、团队和低价策略来攻城；真正决定它能不能**长期保持超额利润**的，是城堡外面那条又宽又深的护城河。\n\n过去一周我们拆了好几个商业概念——**转换成本**、**网络效应**、**飞轮效应**——今天用「护城河」把它们收拢成一张全景图。研究机构晨星（Morningstar）把真正可持续的护城河归纳为五类：\n\n1. **无形资产**：让人愿意多付钱的品牌心智、专利技术或稀缺牌照（不是「装修挺好看」）。\n2. **转换成本**：客户搬走的钱、时间和出错风险太高，宁愿留下来。\n3. **网络效应**：用的人越多，对每个人都越好用。\n4. **成本优势**：靠采购规模、供应链效率或独特位置，长期用更低的成本卖同样的东西。\n5. **有效规模**：一个细分市场只能养活一两家赚钱的玩家，后来者进来大家都亏，理性对手就不敢硬挤。\n\n最容易踩的坑，是把**「暂时领先」误当成护城河**。比如：某家网红店排队两小时、某个产品先发半年、或者砸钱打折换来的热闹——只要没有上面五类结构支撑，竞争对手一抄就平。\n\n## 生活中的例子\n\n在马来西亚日常就能看到三种很扎实的护城河：\n\n- **Mr. D.I.Y.（成本优势 + 有效规模）**：卖的都是几令吉到几十令吉的日用五金和家居小物，单价不高但门店密、采购量大、自有供应链稳。小店想卖更便宜会亏本，新连锁想在每个社区商场铺出同样密度也很难算平账。\n- **Maybank / Public Bank（转换成本 + 牌照壁垒）**：你的工资入账、房贷、信用卡自动扣款、日常 Maybank2u / MAE 都在里面，换银行要重新改一堆绑定，再加上金融牌照门槛极高，这就是又厚又稳的护城河。\n- **老字号餐饮（无形资产）**：像吉隆坡不少开了一二十年的茶餐室或肉骨茶老店，大家认的就是那个味和「周末顺路必吃」的习惯；但它也怕核心配方外流或二代接班走样，所以无形资产需要一直保养，不是一劳永逸。\n\n## 小练习（2 分钟）\n\n挑一家你经常消费的马来西亚品牌（或者你自己正在做的工作项目 / 副业），问自己两个问题：\n\n1. 如果明天有人带着 **1000 万令吉**在隔壁开一家一模一样的店，他**最难抄走**的是上面五类里的哪一条？\n2. 如果没有哪一条特别难抄，那它现在的生意靠的是**护城河**，还是只是**先发 / 努力 / 运气**？"
+    },
+    {
+      "kind": "english",
+      "title": "预约看医生：I'd like to see a doctor.",
+      "minutes": 8,
+      "body": "假设昨天在药店买的药还没管用，你今天打电话给诊所预约下午看医生：说明从昨晚开始发烧、肚子一阵阵刺痛，问门诊能不能用保险报销，以及能不能开病假单（MC）。把今天的句子连起来大声读两遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 是次重音。注意辅音 /ɡ/ 写成 ɡ，不要和字母 g 混淆。",
+      "phrases": [
+        {
+          "text": "I'd like to see a doctor.",
+          "ipa": "/aɪd ˈlaɪk tə siː ə ˈdɒk.tə/",
+          "meaning": "我想看医生。",
+          "note": "走进诊所或打电话预约时最自然的一句开场；I'd like to 比 I want to 礼貌得多。"
+        },
+        {
+          "text": "Could I book an appointment for this afternoon?",
+          "ipa": "/kʊd aɪ ˈbʊk ən əˈpɔɪnt.mənt fə ðɪs ˌɑːf.təˈnuːn/",
+          "meaning": "请问能帮我预约今天下午的门诊吗？",
+          "note": "appointment 重音在第二音节 /ˈpɔɪnt/；afternoon 主重音在最后 /ˈnuːn/。"
+        },
+        {
+          "text": "I've been running a fever since last night.",
+          "ipa": "/aɪv bɪn ˈrʌn.ɪŋ ə ˈfiː.və sɪns ˌlɑːst ˈnaɪt/",
+          "meaning": "我从昨晚开始一直在发烧。",
+          "note": "「发烧」在英语里常说 run a fever 或 have a fever；用现在完成进行时强调从昨晚一直持续到现在。"
+        },
+        {
+          "text": "I have a sharp pain in my stomach.",
+          "ipa": "/aɪ hæv ə ˌʃɑːp ˈpeɪn ɪn maɪ ˈstʌm.ək/",
+          "meaning": "我肚子有一阵刺痛。",
+          "note": "sharp pain 是「刺痛/剧痛」，如果是隐隐作痛可以说 dull pain；stomach 读 /ˈstʌm.ək/，结尾不是 /tʃ/。"
+        },
+        {
+          "text": "How long has this been going on?",
+          "ipa": "/haʊ ˈlɒŋ həz ðɪs bɪn ˈɡəʊ.ɪŋ ɒn/",
+          "meaning": "这种情况持续多久了？",
+          "note": "医生最常问的句子之一，听懂后直接接 For two days. 或 Since yesterday. 就行。"
+        },
+        {
+          "text": "Is it covered by my insurance?",
+          "ipa": "/ɪz ɪt ˈkʌv.əd baɪ maɪ ɪnˈʃɔː.rəns/",
+          "meaning": "这在我的保险报销范围内吗？",
+          "note": "在马来西亚去私人诊所（clinic）或医院非常实用；insurance 剑桥英国音主读 /ɪnˈʃɔː.rəns/。"
+        },
+        {
+          "text": "Could I get a medical certificate?",
+          "ipa": "/kʊd aɪ ˈɡet ə ˈmed.ɪ.kəl səˈtɪf.ɪ.kət/",
+          "meaning": "请问能帮我开一张病假单吗？",
+          "note": "马来西亚职场常简称 MC，全称就是 medical certificate；certificate 重音在第二音节 /ˈtɪf/，末尾弱读为 /kət/。"
+        }
+      ],
+      "example": {
+        "text": "Your appointment is confirmed for three o'clock, so please arrive ten minutes early.",
+        "ipa": "/jɔːr əˈpɔɪnt.mənt ɪz kənˈfɜːmd fə ˌθriː əˈklɒk səʊ pliːz əˈraɪv ˌten ˈmɪn.ɪts ˈɜː.li/",
+        "meaning": "您的预约已确认在三点，请提前十分钟到达。"
+      },
+      "practice": "假设昨天在药店买的药还没管用，你今天打电话给诊所预约下午看医生：说明从昨晚开始发烧、肚子一阵阵刺痛，问门诊能不能用保险报销，以及能不能开病假单（MC）。把今天的句子连起来大声读两遍。",
+      "drill": {
+        "text": "a medical certificate",
+        "ipa": "/ə ˈmed.ɪ.kəl səˈtɪf.ɪ.kət/",
+        "meaning": "病假单（MC）。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十六课：现在几点？早、中、晚与饭后吃药",
+      "minutes": 8,
+      "body": "接上昨天的药店场景，把「现在几点？」「饭后吃药」连着说五遍，注意 กี่ 和 ก่อน 的低声、นี้ 和 เช้า 的高声、หลัง 和 อาหาร 的升声。",
+      "aside": "今天复用前面学过的 วัน（天）、เย็น（之前学过「凉」，也能指「傍晚」）、กิน（吃）、อาหาร（食物）和 ยา（药）。礼貌词按说话人自己的性别：男生用 ครับ，女生陈述用 ค่ะ、提问用 คะ。",
+      "items": [
+        {
+          "script": "กี่โมง",
+          "meaning": "几点？（问时间）",
+          "syllables": [
+            {
+              "roman": "kìi",
+              "tone": "low"
+            },
+            {
+              "roman": "moong",
+              "tone": "mid"
+            }
+          ],
+          "note": "กี่ 是「几」，低声；โมง 是「点钟」，中声。"
+        },
+        {
+          "script": "ตอนนี้",
+          "meaning": "现在。",
+          "syllables": [
+            {
+              "roman": "tɔɔn",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            }
+          ],
+          "note": "ตอน 是「时段、的时候」，นี้ 是「这」（和 วันนี้ 里的 นี้ 同一个字）。"
+        },
+        {
+          "script": "เช้า",
+          "meaning": "早上。",
+          "syllables": [
+            {
+              "roman": "cháo",
+              "tone": "high"
+            }
+          ],
+          "note": "高声；前面加上 ตอน 就是 ตอนเช้า（在早上）。"
+        },
+        {
+          "script": "กลางวัน",
+          "meaning": "中午；白天。",
+          "syllables": [
+            {
+              "roman": "klaang",
+              "tone": "mid"
+            },
+            {
+              "roman": "wan",
+              "tone": "mid"
+            }
+          ],
+          "note": "กลาง 是「中间」，วัน 是「天」，字面是「一天当中的时段」。"
+        },
+        {
+          "script": "เย็น",
+          "meaning": "傍晚（也表示「凉、冰」）。",
+          "syllables": [
+            {
+              "roman": "yen",
+              "tone": "mid"
+            }
+          ],
+          "note": "第 23 课学过它表示「凉」；说时间时 ตอนเย็น 就是「傍晚/下午四五点后」。"
+        },
+        {
+          "script": "กลางคืน",
+          "meaning": "夜里；深夜。",
+          "syllables": [
+            {
+              "roman": "klaang",
+              "tone": "mid"
+            },
+            {
+              "roman": "khʉʉn",
+              "tone": "mid"
+            }
+          ],
+          "note": "คืน 是「夜晚」，两个音节都是中声；注意长元音 ʉʉ 的口型扁平靠后。"
+        },
+        {
+          "script": "ก่อน",
+          "meaning": "之前。",
+          "syllables": [
+            {
+              "roman": "kɔ̀ɔn",
+              "tone": "low"
+            }
+          ],
+          "note": "低声；放在 อาหาร 前面就是 ก่อนอาหาร（饭前）。"
+        },
+        {
+          "script": "หลัง",
+          "meaning": "之后。",
+          "syllables": [
+            {
+              "roman": "lǎng",
+              "tone": "rising"
+            }
+          ],
+          "note": "升声；读的时候音调先微微下沉再扬起来。"
+        },
+        {
+          "script": "หลังอาหาร",
+          "meaning": "饭后。",
+          "syllables": [
+            {
+              "roman": "lǎng",
+              "tone": "rising"
+            },
+            {
+              "roman": "aa",
+              "tone": "mid"
+            },
+            {
+              "roman": "hǎan",
+              "tone": "rising"
+            }
+          ],
+          "note": "药袋上最常见的使用说明之一，把 หลัง 换成 ก่อน 就是「饭前」。"
+        },
+        {
+          "script": "ตอนนี้กี่โมงครับ",
+          "meaning": "现在几点？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "tɔɔn",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "kìi",
+              "tone": "low"
+            },
+            {
+              "roman": "moong",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "ตอนนี้กี่โมงคะ",
+          "meaning": "现在几点？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "tɔɔn",
+              "tone": "mid"
+            },
+            {
+              "roman": "níi",
+              "tone": "high"
+            },
+            {
+              "roman": "kìi",
+              "tone": "low"
+            },
+            {
+              "roman": "moong",
+              "tone": "mid"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "note": "提问时女生用高声 คะ，不要读成降声 ค่ะ。"
+        },
+        {
+          "script": "กินยาหลังอาหารครับ",
+          "meaning": "饭后吃药。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "kin",
+              "tone": "mid"
+            },
+            {
+              "roman": "yaa",
+              "tone": "mid"
+            },
+            {
+              "roman": "lǎng",
+              "tone": "rising"
+            },
+            {
+              "roman": "aa",
+              "tone": "mid"
+            },
+            {
+              "roman": "hǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "泰语里「吃药」直接说 กินยา（吃+药），不用换动词。"
+        },
+        {
+          "script": "กินยาหลังอาหารค่ะ",
+          "meaning": "饭后吃药。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "kin",
+              "tone": "mid"
+            },
+            {
+              "roman": "yaa",
+              "tone": "mid"
+            },
+            {
+              "roman": "lǎng",
+              "tone": "rising"
+            },
+            {
+              "roman": "aa",
+              "tone": "mid"
+            },
+            {
+              "roman": "hǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "接上昨天的药店场景，把「现在几点？」「饭后吃药」连着说五遍，注意 กี่ 和 ก่อน 的低声、นี้ 和 เช้า 的高声、หลัง 和 อาหาร 的升声。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "分开事实与评价：先问「发生了什么」，少说「怎么总是这样」",
+      "minutes": 6,
+      "body": "## 今日一念\n\n> 「使我们烦恼的，往往不是事情本身，而是我们对事情的看法。」\n\n这句话常被归在古希腊斯多葛派哲学家爱比克泰德（Epictetus）名下，讲的是一件很实在的小事：我们每天大半的烦躁，其实来自大脑在**一秒钟内自动添油加醋**。\n\n比如：\n\n- 事实是：对方这条消息隔了三个小时才回。\n- 评价是：他根本不重视这件事 / 他总是在拖延。\n\n- 事实是：今天的计划只完成了一半。\n- 评价是：我真没自制力，每次都这样。\n\n一旦把「评价」当成「事实」，心情会瞬间绷紧，接着要么生闷气，要么说出伤人的话，要么干脆破罐破摔。\n\n把它们拆开很简单：先用**摄像头能拍到、录音机能录到**的话复述一遍，那就是事实；其余带情绪的形容词（「总是」「根本」「完了」「故意」）先搁在一边。很多事情一旦回到事实本身，其实小得多，也更好解决。\n\n## 今天的小行动（1 分钟）\n\n今天如果遇到一件让你皱眉的小事——无论是工作沟通卡住、外卖迟到，还是某个计划没赶上——在心里做一次 **「换句练习」**：\n\n1. 先写下你脑子里冒出来的第一句抱怨（通常是评价）。\n2. 再把它改写成一句**没有形容词、像新闻陈述一样平实的话**（事实）。\n3. 然后只针对这句事实，决定下一步做不做、怎么做。"
+    }
+  ]
+}
