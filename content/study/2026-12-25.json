@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-25",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-25T03:02:28.870Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "单位经济模型：卖一单到底赚不赚钱，先看 CAC 和 LTV",
+      "minutes": 8,
+      "body": "## 核心概念\n\n**单位经济模型（Unit Economics）**，回答的是一个最朴素、也最容易被热热闹闹的营收掩盖的问题：**每卖出一单（或每多留住一个客户），扣掉直接成本后，你到底是在赚钱还是在贴钱？**\n\n前几天我们聊了护城河、飞轮、网络效应和订阅制，这些讲的都是「做大之后怎么更强」；而单位经济模型负责先泼一盆冷水——**如果单笔生意本身是亏的，卖得越多、飞轮转得越快，反而亏得越快。**\n\n做最精简的拆解，只需要记住三个核心数字：\n\n1. **ARPU / 单客毛利（Contribution Margin）**：卖一杯咖啡或收一个月会员费，减掉原料、包装、平台抽成、履约配送等**直接可变成本**后，真正落进口袋的钱。\n2. **CAC（Customer Acquisition Cost，获客成本）**：把一个新客户拉过来并让他第一次下单，平均花掉多少广告费、首单补贴和地推成本。\n3. **LTV（Lifetime Value，客户终身价值）**：这个客户在你这里从头到尾一共能贡献多少**毛利**（不是营业额！）。\n\n行业里常用的健康底线是两条：**LTV ÷ CAC ≥ 3**，以及 **CAC 回本周期 ≤ 12 个月**（现金流紧的小生意，最好 3～6 个月就能回本）。\n\n## 马来西亚生活里的例子\n\n假设吉隆坡 Sunway Velocity 商场楼下新开了一家主打平价现磨的咖啡店，想模仿 ZUS Coffee 或本地连锁的玩法抢客：\n\n- 一杯美式 / 拿铁日常卖 **RM9.90**，豆子、牛奶、杯子加平台手续费等直接成本约 **RM4.50**，每杯**毛利 RM5.40**。\n- 为了拉新，它推「下载 App 首杯 **RM2.90**」活动，等于每拉来一个新客直接补贴 RM7，再算上商圈传单和小红书/TikTok 投流，**综合 CAC ≈ RM15**。\n\n现在看两种截然不同的结局：\n\n- **情况 A（只是薅羊毛）**：顾客喝完首杯便宜咖啡就再也不来了。这家店每新增 1 个客户，净亏 `RM5.40 - RM15` 再加上首杯补贴——忙得排队排到门口，月底账上一看还是亏。\n- **情况 B（养成复购习惯）**：顾客觉得味道顺口、离办公室近，每个月复购 4 杯、持续留存 6 个月，总共买 24 杯。他的 **LTV = 24 × RM5.40 = RM129.60**。算下来 **LTV ÷ CAC ≈ 8.6**，不到一个月（买第 3 杯时）就把 RM15 的获客成本挣回来了。\n\n同样的「RM2.90 首杯」补贴，单看活动都在亏钱；决定它是「烧钱买流量」还是「高回报投资」的，正是**复购率和单客毛利**。\n\n## 常见误区\n\n- **拿营业额算 LTV**：营业额里包含原料和抽成，不算真正赚到的钱，必须用**毛利**算。\n- **只看总用户数增长，不看渠道拆分**：线上投流拉来的客和写字楼熟客推荐来的客，CAC 和留存可能差出好几倍，混在一起算平均数会误导判断。\n\n## 今日 1 分钟小练习\n\n挑一家你最近常消费的店（楼下健身房、咖啡店、Grab 会员或常用外卖店），在脑海里快速估三个数：\n\n1. 它每单大概卖多少钱、能剩多少毛利？\n2. 它为了拉你进去，大概花了多少补贴或推广费（CAC）？\n3. 你过去半年买了多少次（估一下 LTV）——这门生意在**你一个人身上**回本了吗？"
+    },
+    {
+      "kind": "english",
+      "title": "酒店入住与退房：I have a reservation under my name.",
+      "minutes": 8,
+      "body": "挑 3 句办入住或退房最可能用到的句子大声读三遍；注意 reservation 的重音在 /ˈveɪ/，luggage 和 get 里的辅音是 /ɡ/，check-out 作名词时重音在前 /ˈtʃek.aʊt/。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，次重音用 ˌ。短语中不重读的 a 读 /ə/，for 在元音前连读 /fər/。",
+      "phrases": [
+        {
+          "text": "I have a reservation under my name.",
+          "ipa": "/aɪ hæv ə ˌrez.əˈveɪ.ʃən ˈʌn.də maɪ ˈneɪm/",
+          "meaning": "我用我的名字订了房间。",
+          "note": "reservation 是四个音节，次重音在 rez，主重音在 veɪ；under 后面接辅音，英国音不卷舌。"
+        },
+        {
+          "text": "Could I check in early?",
+          "ipa": "/kʊd aɪ ˌtʃek ˈɪn ˈɜː.li/",
+          "meaning": "我可以提前办理入住吗？",
+          "note": "check in 作动词短语时，重音通常落在 in 上；early 的长元音 /ɜː/ 拉长一点。"
+        },
+        {
+          "text": "Is breakfast included?",
+          "ipa": "/ɪz ˈbrek.fəst ɪnˈkluː.dɪd/",
+          "meaning": "包含早餐吗？",
+          "note": "breakfast 读 /ˈbrek.fəst/，第二个音节弱读成 /fəst/，不要按拼写读成 fast。"
+        },
+        {
+          "text": "What time is check-out?",
+          "ipa": "/wɒt ˈtaɪm ɪz ˈtʃek.aʊt/",
+          "meaning": "几点退房？",
+          "note": "check-out 作名词时，主重音在前面的 ˈtʃek。"
+        },
+        {
+          "text": "Could we extend our stay by one night?",
+          "ipa": "/kʊd wiː ɪkˈstend aʊə ˈsteɪ baɪ ˌwʌn ˈnaɪt/",
+          "meaning": "我们可以多住一晚吗？",
+          "note": "extend a stay 是「延长入住」的固定说法；our 在辅音前读 /aʊə/。"
+        },
+        {
+          "text": "Could you hold our luggage for a few hours?",
+          "ipa": "/kʊd juː ˈhəʊld aʊə ˈlʌɡ.ɪdʒ fər ə ˌfjuː ˈaʊəz/",
+          "meaning": "能帮我们寄存几小时行李吗？",
+          "note": "luggage 是不可数名词，不加 s；for a 连读成 /fər ə/，hours 里的 h 不发音。"
+        },
+        {
+          "text": "Could I get a late check-out?",
+          "ipa": "/kʊd aɪ ˈɡet ə ˌleɪt ˈtʃek.aʊt/",
+          "meaning": "我可以申请延迟退房吗？",
+          "note": "前面加上 if possible 会更客气。"
+        }
+      ],
+      "example": {
+        "text": "Your room isn't ready yet, so we can hold your luggage until two o'clock.",
+        "ipa": "/jɔː ˈruːm ˈɪz.ənt ˈred.i jet səʊ wiː kən ˈhəʊld jɔː ˈlʌɡ.ɪdʒ ənˈtɪl ˌtuː əˈklɒk/",
+        "meaning": "您的房间还没准备好，我们可以先帮您把行李寄存到两点。",
+        "note": "句中的 can 弱读成 /kən/；until 英国音常用 /ənˈtɪl/。"
+      },
+      "practice": "挑 3 句办入住或退房最可能用到的句子大声读三遍；注意 reservation 的重音在 /ˈveɪ/，luggage 和 get 里的辅音是 /ɡ/，check-out 作名词时重音在前 /ˈtʃek.aʊt/。",
+      "drill": {
+        "text": "a late check-out",
+        "ipa": "/ə ˌleɪt ˈtʃek.aʊt/",
+        "meaning": "延迟退房。",
+        "note": "常用搭配还有 early check-in（提前入住）。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十七课：住酒店——有空房吗？钥匙与开空调",
+      "minutes": 8,
+      "body": "把「请问有空房吗？」和「请帮忙开一下空调。」分别按男生和女生版各读五遍；注意 ห้อง 和 ว่าง 都是降声，เปิด 和 ปิด 是低声，แอร์ 是中声，ไหม 是升声。",
+      "aside": "今天复用第 20 课学过的 ห้อง（房间）和第 19/21 课学过的 ไหม（吗）。礼貌词按说话人自己的性别：男生用 ครับ，女生陈述用 ค่ะ、提问用 คะ。",
+      "items": [
+        {
+          "script": "โรงแรม",
+          "meaning": "酒店；旅馆。",
+          "syllables": [
+            {
+              "roman": "roong",
+              "tone": "mid"
+            },
+            {
+              "roman": "rɛɛm",
+              "tone": "mid"
+            }
+          ],
+          "note": "两个音节都是中声；长元音 oo 和 ɛɛ 都要读足。"
+        },
+        {
+          "script": "ว่าง",
+          "meaning": "空着的；空闲的。",
+          "syllables": [
+            {
+              "roman": "wâang",
+              "tone": "falling"
+            }
+          ],
+          "note": "降声；既可以指房间、座位空着，也可以说人「有空」。"
+        },
+        {
+          "script": "ห้องว่าง",
+          "meaning": "空房。",
+          "syllables": [
+            {
+              "roman": "hɔ̂ng",
+              "tone": "falling"
+            },
+            {
+              "roman": "wâang",
+              "tone": "falling"
+            }
+          ],
+          "note": "ห้อง（房间）+ ว่าง（空着），连续两个降声。"
+        },
+        {
+          "script": "กุญแจ",
+          "meaning": "钥匙。",
+          "syllables": [
+            {
+              "roman": "kun",
+              "tone": "mid"
+            },
+            {
+              "roman": "jɛɛ",
+              "tone": "mid"
+            }
+          ],
+          "note": "ก 是不送气 k，จ 读作 j，两个音节都是中声。"
+        },
+        {
+          "script": "เปิด",
+          "meaning": "打开（灯、空调、门）。",
+          "syllables": [
+            {
+              "roman": "pə̀ət",
+              "tone": "low"
+            }
+          ],
+          "note": "低声；ป 是不送气 p，长元音 əə 唇形放松、舌位居中。"
+        },
+        {
+          "script": "ปิด",
+          "meaning": "关闭（灯、空调、门）。",
+          "syllables": [
+            {
+              "roman": "pìt",
+              "tone": "low"
+            }
+          ],
+          "note": "เปิด 的反义词，也是低声、短元音 i，结尾干净收住。"
+        },
+        {
+          "script": "แอร์",
+          "meaning": "空调。",
+          "syllables": [
+            {
+              "roman": "ɛɛ",
+              "tone": "mid"
+            }
+          ],
+          "note": "来自英文 air conditioner 的缩写，中声，直接长读 ɛɛ。"
+        },
+        {
+          "script": "ไฟ",
+          "meaning": "灯；灯光（也可表示「火」）。",
+          "syllables": [
+            {
+              "roman": "fai",
+              "tone": "mid"
+            }
+          ],
+          "note": "中声；เปิดไฟ 是「开灯」，ปิดไฟ 是「关灯」。"
+        },
+        {
+          "script": "ช่วย",
+          "meaning": "帮忙；请帮我……",
+          "syllables": [
+            {
+              "roman": "chûai",
+              "tone": "falling"
+            }
+          ],
+          "note": "降声；放在动词前面，可以很自然地表示「请帮我做某事」。"
+        },
+        {
+          "script": "หน่อย",
+          "meaning": "一点；放在句末让请求更客气。",
+          "syllables": [
+            {
+              "roman": "nɔ̀i",
+              "tone": "low"
+            }
+          ],
+          "note": "低声；加在请求句末相当于中文的「一下」，语气立刻柔和很多。"
+        },
+        {
+          "script": "มีห้องว่างไหมครับ",
+          "meaning": "请问有空房吗？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "mii",
+              "tone": "mid"
+            },
+            {
+              "roman": "hɔ̂ng",
+              "tone": "falling"
+            },
+            {
+              "roman": "wâang",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "มี（有）+ ห้องว่าง（空房）+ ไหม（吗），非常高频。"
+        },
+        {
+          "script": "มีห้องว่างไหมคะ",
+          "meaning": "请问有空房吗？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "mii",
+              "tone": "mid"
+            },
+            {
+              "roman": "hɔ̂ng",
+              "tone": "falling"
+            },
+            {
+              "roman": "wâang",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "note": "提问时女生用高声 คะ，不要读成降声 ค่ะ。"
+        },
+        {
+          "script": "ช่วยเปิดแอร์หน่อยครับ",
+          "meaning": "请帮忙开一下空调。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "chûai",
+              "tone": "falling"
+            },
+            {
+              "roman": "pə̀ət",
+              "tone": "low"
+            },
+            {
+              "roman": "ɛɛ",
+              "tone": "mid"
+            },
+            {
+              "roman": "nɔ̀i",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "把 แอร์ 换成 ไฟ（灯），就是「请帮忙开一下灯」。"
+        },
+        {
+          "script": "ช่วยเปิดแอร์หน่อยค่ะ",
+          "meaning": "请帮忙开一下空调。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "chûai",
+              "tone": "falling"
+            },
+            {
+              "roman": "pə̀ət",
+              "tone": "low"
+            },
+            {
+              "roman": "ɛɛ",
+              "tone": "mid"
+            },
+            {
+              "roman": "nɔ̀i",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        }
+      ],
+      "practice": "把「请问有空房吗？」和「请帮忙开一下空调。」分别按男生和女生版各读五遍；注意 ห้อง 和 ว่าง 都是降声，เปิด 和 ปิด 是低声，แอร์ 是中声，ไหม 是升声。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "具体感恩：把「还不错」拆成三件看得见的小事",
+      "minutes": 6,
+      "body": "## 今日一念\n\n> 「快乐并不总是来自于得到更多，很多时候，它来自于终于看见了自己已经拥有的。」\n\n今天是 12 月 25 日周五，也是马来西亚的公共假期。走到一年的最后一周，很多人会习惯性进入「盘点与焦虑模式」——盯着今年还有哪些目标没达成、下一年还有多少事情要追。\n\n但心理学里有个被反复验证的简单规律：大脑天生对「缺失和威胁」更敏感，却会迅速适应已经拥有的好东西（**享乐适应**）。如果不刻意停下来辨认，一天过得其实不错，晚上躺下脑海里剩的往往还是「哪件事没做好」。\n\n破解它不需要写几千字的心灵鸡汤，只需要一个反直觉的小动作：**把笼统的「今天还不错」，拆成三件具体、看得见、有画面感的小事。**\n\n对比一下两种写法：\n\n- 笼统版：「今天休息得挺好，挺开心的。」（大脑几秒就忘了，没留下真实温度。）\n- 具体版：\n  1. 早上不用赶时间，慢慢喝完了一杯热咖啡，窗外光线很好。\n  2. 楼下泳池人不多，安静游完了预定距离，出水时肩膀很松快。\n  3. 晚饭吃了一顿合胃口的辣菜 / 泰餐，饭后散步吹到了晚风。\n\n越具体，越有感官细节（温度、声音、味道、某一句让你笑的话），大脑就越容易真正把这份「还不错」存进记忆里——它不是自我安慰，而是帮你的注意力找回平衡。\n\n## 今日小行动\n\n今天晚饭后或睡前，拿出手机备忘录（或今天的日记），花 **2 分钟** 写下今天的 **3 件具体小好事**，守住三个小要求：\n\n- 每一件不超过两句话，但必须带一个**具体细节**（时间、地点、味道或动作）；\n- 不用强行找「大事」，哪怕是一顿热饭、一次不堵车的出门、一阵凉风都算数；\n- 写完安静读一遍，然后放下手机——**周五和节日，好好过完眼前这一天就很好。**"
+    }
+  ]
+}
