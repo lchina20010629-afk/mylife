@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-26",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-26T03:09:36.704Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "流失率与留存率：桶底在漏水，再怎么拉新也装不满",
+      "minutes": 8,
+      "body": "## 核心概念\n\n昨天我们算了 **LTV（客户终身价值）** 和 **CAC（获客成本）**。今天往深一层拆：**决定 LTV 到底有多大的，往往不是你拉了多少新客，而是老客留下来多久。**\n\n两个必须成对看的指标：\n\n- **流失率（Churn Rate）**：一个周期（通常按月或按年）里，原来付钱或活跃的客户中，有多少人离开了。公式：`流失率 = 本期流失客户数 ÷ 期初客户总数`。\n- **留存率（Retention Rate）**：同一批客户里，有多少人继续留下来。公式：`留存率 = 1 − 流失率`。\n\n有一个非常实用的粗算公式（适合订阅制或稳定复购生意）：\n\n**平均客户生命周期 ≈ 1 ÷ 月流失率**\n\n看一眼这张对照表，就能感受到它的杠杆有多猛：\n\n| 月流失率 | 平均留存时长 | 若单客月毛利 RM 50，LTV ≈ |\n| --- | --- | --- |\n| 10% | 10 个月 | RM 500 |\n| 5% | 20 个月 | RM 1,000 |\n| 2% | 50 个月 | RM 2,500 |\n\n注意：**单价没涨、广告费没加，只是把月流失率从 10% 降到 5%，单个客户的终身价值就直接翻了一倍。** 反过来，如果月流失率高达 15%～20%，就像往一只桶底破了大洞的桶里拼命灌水——拉新做得越猛，漏得也越快。\n\n## 马来西亚生活里的例子\n\n看看身边的三种订阅或复购生意，就能直观看到「怎么堵漏」：\n\n1. **小区或商场健身房**：很多人 1 月办卡热情高涨，2 月去得少，3 月就不续费了。健身房最怕的不是某个月没招到新人，而是会员在「第 2～3 周断练」之后悄悄流失——所以好健身房会推打卡奖励、入场体测或约课提醒，专门防「刚办卡就消失」。\n2. **本地电讯配套（Postpaid vs Prepaid）**：为什么 CelcomDigi、Maxis 等运营商宁愿给合约用户送折扣手机、叠加家庭副卡，也不轻易让老用户解约？因为一旦绑定了家庭宽带或副卡，转换成本升高、流失率下降，LTV 就会稳稳拉开。\n3. **咖啡与外卖会员（如 GrabUnlimited / 咖啡 App）**：如果用户一个月只点一两次，到期大概率不续；一旦平台用「免运费券 + 生日礼 + 每周提醒」帮他养成每周下单的习惯，流失率骤降，毛利空间就出来了。\n\n## 一句话总结\n\n> **先补洞，再加水。** 在砸钱拉新之前，先问一句：上个月来过的那 100 个人，这个月还有多少个回来？\n\n## 今日小练习（2 分钟）\n\n想一个你平时**一直在续费或高频复购**的服务（健身房、外卖会员、云盘、咖啡店或理发店都行），用 3 行字写下来：\n\n1. 你最可能因为什么原因**停掉它**（这就是它的流失触发点）？\n2. 商家现在用了什么动作在**挽留你**（积分、提醒、绑定便利、降价）？\n3. 如果你是老板，会优先花钱「多拉 100 个新客」，还是「让现有流失率降 3%」？为什么？"
+    },
+    {
+      "kind": "english",
+      "title": "机场值机与托运：Could I have a window seat, please?",
+      "minutes": 8,
+      "body": "挑 3 句值机或托运时最常用的句子大声读三遍；注意 aisle 读 /aɪl/（s 不发音），luggage 里用 /ɡ/，boarding pass 在英国音里是 /ˈbɔː.dɪŋ ˌpɑːs/。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，次重音用 ˌ。浊塞音用 ɡ。短语里不重读的 a 读 /ə/，an 读 /ən/，to 读 /tə/，for 读 /fə/，at 读 /ət/。",
+      "phrases": [
+        {
+          "text": "I'd like to check in for my flight to Bangkok.",
+          "ipa": "/aɪd ˈlaɪk tə ˌtʃek ˈɪn fə maɪ ˈflaɪt tə bæŋˈkɒk/",
+          "meaning": "我想办理飞往曼谷的航班值机。",
+          "note": "Bangkok 在剑桥英国音里重音在第二音节 bæŋˈkɒk；to 和 for 弱读成 /tə/、/fə/。"
+        },
+        {
+          "text": "Could I have a window seat, please?",
+          "ipa": "/kʊd aɪ ˈhæv ə ˈwɪn.dəʊ ˌsiːt ˈpliːz/",
+          "meaning": "请问可以给我靠窗的座位吗？",
+          "note": "想要靠过道把 window 换成 aisle（/aɪl/，s 不发音），前面冠词要改成 an。"
+        },
+        {
+          "text": "Do you have any bags to check in?",
+          "ipa": "/duː juː ˈhæv ˈen.i ˈbæɡz tə ˌtʃek ˈɪn/",
+          "meaning": "您有行李需要托运吗？",
+          "note": "这是值机柜台最常听到的问句；bags 结尾是 /ɡz/。"
+        },
+        {
+          "text": "Is this bag within the weight limit?",
+          "ipa": "/ɪz ðɪs ˈbæɡ wɪˈðɪn ðə ˈweɪt ˌlɪm.ɪt/",
+          "meaning": "这个箱子在限重范围内吗？",
+          "note": "within 重音在后 /wɪˈðɪn/；weight 和 wait 同音，都读 /weɪt/。"
+        },
+        {
+          "text": "Where is the boarding gate?",
+          "ipa": "/ˈweər ɪz ðə ˈbɔː.dɪŋ ˌɡeɪt/",
+          "meaning": "登机口在哪里？",
+          "note": "where is 连读时出现 /r/ 音；gate 读 /ɡeɪt/，boarding 在英国音里不卷舌。"
+        },
+        {
+          "text": "Is my flight on time?",
+          "ipa": "/ɪz maɪ ˈflaɪt ɒn ˈtaɪm/",
+          "meaning": "我的航班准点吗？",
+          "note": "on time 是「准点」；如果晚点，对方会说 delayed（/dɪˈleɪd/）。"
+        },
+        {
+          "text": "Does my luggage go straight through to Shanghai?",
+          "ipa": "/dʌz maɪ ˈlʌɡ.ɪdʒ ɡəʊ ˈstreɪt θruː tə ˌʃæŋˈhaɪ/",
+          "meaning": "我的托运行李会直挂到上海吗？",
+          "note": "go straight through 指转机时行李直挂终点站；Shanghai 在剑桥英国音里主重音在 haɪ。"
+        }
+      ],
+      "example": {
+        "text": "Here's your boarding pass. Boarding starts at gate B12 in forty minutes.",
+        "ipa": "/ˈhɪəz jɔː ˈbɔː.dɪŋ ˌpɑːs ˈbɔː.dɪŋ ˈstɑːts ət ˌɡeɪt biː ˈtwelv ɪn ˈfɔː.ti ˈmɪn.ɪts/",
+        "meaning": "这是您的登机牌。四十分钟后在 B12 登机口开始登机。"
+      },
+      "practice": "假设你刚到吉隆坡机场柜台，挑 3 句连起来大声读三遍；再练下面这组对比，把 aisle 的 /aɪl/ 读干净。",
+      "drill": {
+        "text": "a window seat or an aisle seat",
+        "ipa": "/ə ˈwɪn.dəʊ ˌsiːt ɔːr ən ˈaɪl ˌsiːt/",
+        "meaning": "靠窗座位还是靠过道座位"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第二十八课：出发去机场——行李、护照、机票",
+      "minutes": 8,
+      "body": "把「去机场。」和「行李很重。」分别按男生和女生版各读五遍，再练「机场在哪里？」；注意 สนามบิน 是低-升-中，กระเป๋า 是低-升，พาสปอร์ต 是高-低-低，หนัก 是低声。",
+      "aside": "今天复用第 20/25 课学过的 อยู่ที่ไหน（在哪里）和第 22 课的 มาก（很）。礼貌词只按说话人自己的性别：男生用 ครับ，女生陈述用 ค่ะ、提问用 คะ。",
+      "items": [
+        {
+          "script": "ไป",
+          "meaning": "去；前往。",
+          "syllables": [
+            {
+              "roman": "pai",
+              "tone": "mid"
+            }
+          ],
+          "note": "中声；ป 是不送气 p，直接接地点就是「去某地」。"
+        },
+        {
+          "script": "สนามบิน",
+          "meaning": "机场。",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "nǎam",
+              "tone": "rising"
+            },
+            {
+              "roman": "bin",
+              "tone": "mid"
+            }
+          ],
+          "note": "低-升-中；字面是「飞行的场地」。"
+        },
+        {
+          "script": "เครื่องบิน",
+          "meaning": "飞机。",
+          "syllables": [
+            {
+              "roman": "khrʉ̂ang",
+              "tone": "falling"
+            },
+            {
+              "roman": "bin",
+              "tone": "mid"
+            }
+          ],
+          "note": "降-中；后面的 บิน（飞）和机场 สนามบิน 里的 บิน 是同一个词。"
+        },
+        {
+          "script": "ตั๋ว",
+          "meaning": "票；机票。",
+          "syllables": [
+            {
+              "roman": "tǔa",
+              "tone": "rising"
+            }
+          ],
+          "note": "升声；ต 是不送气 t，「机票」连起来说 ตั๋วเครื่องบิน。"
+        },
+        {
+          "script": "กระเป๋า",
+          "meaning": "包；行李箱。",
+          "syllables": [
+            {
+              "roman": "krà",
+              "tone": "low"
+            },
+            {
+              "roman": "pǎo",
+              "tone": "rising"
+            }
+          ],
+          "note": "低-升；日常指背包、钱包或行李箱都用它。"
+        },
+        {
+          "script": "หนัก",
+          "meaning": "重；沉。",
+          "syllables": [
+            {
+              "roman": "nàk",
+              "tone": "low"
+            }
+          ],
+          "note": "低声，短元音 a，结尾 k 收住不放气。"
+        },
+        {
+          "script": "พาสปอร์ต",
+          "meaning": "护照。",
+          "syllables": [
+            {
+              "roman": "pháat",
+              "tone": "high"
+            },
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "pɔ̀ɔt",
+              "tone": "low"
+            }
+          ],
+          "note": "高-低-低；外来词，口语比正式词 หนังสือเดินทาง 常用得多。"
+        },
+        {
+          "script": "ถึง",
+          "meaning": "到达；抵达。",
+          "syllables": [
+            {
+              "roman": "thʉ̌ng",
+              "tone": "rising"
+            }
+          ],
+          "note": "升声；ถ 是送气 th，短元音 ʉ 嘴唇不圆，结尾 ng 鼻音收稳。"
+        },
+        {
+          "script": "ไปสนามบินครับ",
+          "meaning": "去机场。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "nǎam",
+              "tone": "rising"
+            },
+            {
+              "roman": "bin",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "上车告诉司机目的地时最简洁的一句。"
+        },
+        {
+          "script": "ไปสนามบินค่ะ",
+          "meaning": "去机场。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "nǎam",
+              "tone": "rising"
+            },
+            {
+              "roman": "bin",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "กระเป๋าหนักมากครับ",
+          "meaning": "行李很重。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "krà",
+              "tone": "low"
+            },
+            {
+              "roman": "pǎo",
+              "tone": "rising"
+            },
+            {
+              "roman": "nàk",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "กระเป๋าหนักมากค่ะ",
+          "meaning": "行李很重。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "krà",
+              "tone": "low"
+            },
+            {
+              "roman": "pǎo",
+              "tone": "rising"
+            },
+            {
+              "roman": "nàk",
+              "tone": "low"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ]
+        },
+        {
+          "script": "สนามบินอยู่ที่ไหนครับ",
+          "meaning": "机场在哪里？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "nǎam",
+              "tone": "rising"
+            },
+            {
+              "roman": "bin",
+              "tone": "mid"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ]
+        },
+        {
+          "script": "สนามบินอยู่ที่ไหนคะ",
+          "meaning": "机场在哪里？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "nǎam",
+              "tone": "rising"
+            },
+            {
+              "roman": "bin",
+              "tone": "mid"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "note": "疑问句末尾女生用高声 คะ。"
+        }
+      ],
+      "practice": "对着镜子把「ไปสนามบิน」「กระเป๋าหนักมาก」「สนามบินอยู่ที่ไหน」按自己的礼貌词各读五遍；特别留意 สนามบิน（低-升-中）和 กระเป๋า（低-升）的声调起伏。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "「不带目的地」散步三十分钟：给大脑一次自由漫游",
+      "minutes": 6,
+      "body": "> 「人并不是只有赶路的时候才在往前走；有时候，慢下来看一眼路边的云，脑子里的结反而自己松开了。」\n\n工作日里，我们的每一步几乎都有明确目的：去健身房是为了完成训练，去商场是为了买东西，打开手机是为了查信息或回消息。久而久之，连休息都容易变成一项「要高效完成的任务」。\n\n今天是周六。心理学和神经科学里有一个有趣的现象：当你暂时不再盯着具体任务、只是轻松走动时，大脑会切入「默认模式网络（Default Mode Network）」。这时之前塞在脑海里打架的念头，往往会悄悄重新排序，很多卡了好几天的思路，偏偏是在散步、洗澡或放空时突然冒出来。\n\n所谓「不带目的地」散步，其实就三件小事：\n\n1. **不设步数和配速目标**：不看运动手环，也不必追求走多快；\n2. **不刷手机、不听干货播客**：如果实在想听点什么，最多只听轻柔的纯音乐，最好是直接听周围的风声、车声和人声；\n3. **只管抬头看**：看看太阳落到楼的哪一边、路边新开了哪家小店、树影在地上的形状。\n\n你不需要靠这一次散步「想出什么大答案」——**仅仅是允许自己有三十分钟不产出、不赶路，就已经在给心神充电了。**\n\n## 今日小行动\n\n今天傍晚太阳没那么毒的时候（或者晚饭后），挑一条你平时不太走的路线，做一次 **20～30 分钟「无目的散步」**：\n\n- 手机调成勿扰装进兜里，只用来看时间或应急；\n- 不开导航、不赶时间，走到某个路口想左转就左转；\n- 回来时，如果脑海里冒出任何新鲜念头或一个舒服的画面，随手记进今天的备忘录或日记里；没有也没关系，本身就很好。"
+    }
+  ]
+}
