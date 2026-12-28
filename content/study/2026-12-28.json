@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-28",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-28T03:05:46.011Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "范围经济：同一套本事，怎么同时撑起好几门生意",
+      "minutes": 8,
+      "body": "## 核心概念\n\n昨天我们看了**规模经济**：卖得越多，固定成本摊得越薄，单件成本越低。今天往旁边走一步，看一个容易混在一起、其实方向不同的概念：**范围经济（Economies of Scope）**。\n\n- **规模经济**问的是：同一种产品，产量变大以后，单件会不会更便宜。\n- **范围经济**问的是：同一家公司同时做几种相关的产品或服务，总成本会不会低于分开做。\n\n如果共用的是同一套厨房、同一支团队、同一个品牌或同一批顾客，那么多做一门相关生意，新增成本往往比从零再开一家公司低。省下来的，不是“产量堆出来的”，而是“资源被重复使用”。\n\n一个简单的判断：\n\n> 两种东西如果能共用投入，合在一起做，就可能比分开做更省。\n\n注意边界。如果两门生意看起来热闹，却要完全不同的设备、牌照和人手，共用很少，范围经济就不成立，甚至会变成互相拖累。\n\n## 马来西亚生活里的例子\n\n1. **便利店顺便卖咖啡和缴费服务**：店面、收银员和冷柜已经在那里。再加一台咖啡机、一个缴水电费的窗口，新增的主要是设备和少量培训，而不是再租一间店。同一批路过的人，可以一次买齐。\n2. **吉隆坡的商场餐饮**：中央厨房如果同时供应几家档口的酱料和半成品，研发、采购和冷链可以共用。这和“同一道菜做一万份”的规模经济不同，重点是几种菜共用一套后厨。\n3. **你会写代码的工作**：同一套登录、支付或报表能力，如果能复用到第二个小工具里，第二个工具的开发成本会明显下降。这就是个人技能上的范围经济：不是把一件事重复一万遍，而是让一套本事服务几件相关的事。\n\n## 一句话总结\n\n> **规模经济是把同一件事做大；范围经济是让同一套资源做好几件相关的事。**\n\n## 今日小练习（2 分钟）\n\n用 3 行字写下来：\n\n1. 你最近常去的一家店，除了主业还卖什么？它多出来的那一项，共用了店面、人手还是顾客？\n2. 你现在会的一项技能，还能顺手支撑哪一件相关的事？\n3. 反过来想一件“看起来能一起做、其实几乎不能共用”的事，为什么它不算范围经济？"
+    },
+    {
+      "kind": "english",
+      "title": "出机场进城：Where can I get a taxi?",
+      "minutes": 8,
+      "body": "挑 3 句从机场进城时最常用的句子，大声读三遍；再假装坐上出租车，用英语说出目的地，并问一句车费、要一张收据。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，次重音用 ˌ。浊塞音用 ɡ。短语里不重读的 can 读 /kən/，could 读 /kəd/，to 读 /tə/，a 读 /ə/，the 在辅音前读 /ðə/。英音词尾 r 不发音，只有后面紧跟元音时才会连读（如 there a）。",
+      "phrases": [
+        {
+          "text": "Where can I get a taxi?",
+          "ipa": "/ˈweə kən aɪ ˈɡet ə ˈtæk.si/",
+          "meaning": "我在哪里可以打到出租车？",
+          "note": "where 英音 /weə/，不卷舌；can 弱读 /kən/；taxi 重音在前 /ˈtæk.si/。"
+        },
+        {
+          "text": "Could you take me to this address, please?",
+          "ipa": "/kəd juː ˈteɪk miː tə ðɪs əˈdres ˈpliːz/",
+          "meaning": "请带我去这个地址好吗？",
+          "note": "could 弱读 /kəd/；address 作名词时英国音重音在第二音节 /əˈdres/。"
+        },
+        {
+          "text": "How much is it to the city centre?",
+          "ipa": "/ˈhaʊ ˈmʌtʃ ɪz ɪt tə ðə ˈsɪt.i ˈsen.tə/",
+          "meaning": "到市中心要多少钱？",
+          "note": "centre 是英式拼写，英国音 /ˈsen.tə/，词尾不卷舌；city centre 就是市中心。"
+        },
+        {
+          "text": "Is there a train into the city?",
+          "ipa": "/ɪz ðeər ə ˈtreɪn ˈɪn.tə ðə ˈsɪt.i/",
+          "meaning": "有进城的火车吗？",
+          "note": "there a 之间有英音连读 /r/；into 在辅音前常弱读成 /ˈɪn.tə/。"
+        },
+        {
+          "text": "Which platform does the train leave from?",
+          "ipa": "/wɪtʃ ˈplæt.fɔːm dʌz ðə ˈtreɪn ˈliːv frɒm/",
+          "meaning": "这趟火车从哪个站台出发？",
+          "note": "platform /ˈplæt.fɔːm/ 重音在前；介词 from 放到句末，这是英语问句的常见语序。"
+        },
+        {
+          "text": "Could you drop me off here, please?",
+          "ipa": "/kəd juː ˈdrɒp miː ˈɒf hɪə ˈpliːz/",
+          "meaning": "请让我在这里下车好吗？",
+          "note": "drop off 是“让某人下车”；here 英音 /hɪə/。"
+        },
+        {
+          "text": "Could I have a receipt, please?",
+          "ipa": "/kəd aɪ ˈhæv ə rɪˈsiːt ˈpliːz/",
+          "meaning": "请给我一张收据好吗？",
+          "note": "receipt 里的 p 不发音，重音在第二音节 /rɪˈsiːt/。"
+        }
+      ],
+      "example": {
+        "text": "The train into the city leaves from platform two.",
+        "ipa": "/ðə ˈtreɪn ˈɪn.tə ðə ˈsɪt.i ˈliːvz frəm ˈplæt.fɔːm ˈtuː/",
+        "meaning": "进城的火车从二号站台出发。",
+        "note": "leaves 结尾发 /z/；from 在这里弱读 /frəm/。"
+      },
+      "practice": "挑 3 句从机场进城时最常用的句子，大声读三遍；再假装坐上出租车，用英语说出目的地，并问一句车费、要一张收据。",
+      "drill": {
+        "text": "city centre",
+        "ipa": "/ˈsɪt.i ˈsen.tə/",
+        "meaning": "市中心",
+        "note": "两个词都重读前一个音节；centre 用英式拼写。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第三十课：出了机场——出口、出租车和去酒店",
+      "minutes": 8,
+      "body": "把「去酒店。」「出口在哪里？」「去这里。」按自己的性别各读五遍；再把 ทางออก 和 สถานีรถไฟ 分别接上 อยู่ที่ไหน，大声问一遍出口和火车站在哪里。",
+      "aside": "昨天学了入境时说“来旅游、住几天”。今天接着学出关以后：找出口，再坐出租车或火车去酒店。礼貌词仍按说话人自己的性别：男生用 ครับ（高声）；女生陈述用 ค่ะ（降声），提问用 คะ（高声）。第十二课学过的方向说法今天不重复，只借用“停在这里”的场景。",
+      "items": [
+        {
+          "script": "ทางออก",
+          "meaning": "出口。",
+          "syllables": [
+            {
+              "roman": "thaang",
+              "tone": "mid"
+            },
+            {
+              "roman": "ɔ̀ɔk",
+              "tone": "low"
+            }
+          ],
+          "note": "中-低；ทาง 是“路”，ออก 是“出去”，合起来就是出口。"
+        },
+        {
+          "script": "แท็กซี่",
+          "meaning": "出租车。",
+          "syllables": [
+            {
+              "roman": "thɛ́k",
+              "tone": "high"
+            },
+            {
+              "roman": "sîi",
+              "tone": "falling"
+            }
+          ],
+          "note": "高-降；外来词，前面送气 th，后面是长元音 ii 的降声。"
+        },
+        {
+          "script": "รถไฟ",
+          "meaning": "火车。",
+          "syllables": [
+            {
+              "roman": "rót",
+              "tone": "high"
+            },
+            {
+              "roman": "fai",
+              "tone": "mid"
+            }
+          ],
+          "note": "高-中；รถ 是“车”，ไฟ 是“火”，火车就是“火车”。机场进城常会看到机场铁路。"
+        },
+        {
+          "script": "สถานี",
+          "meaning": "车站。",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "thǎa",
+              "tone": "rising"
+            },
+            {
+              "roman": "nii",
+              "tone": "mid"
+            }
+          ],
+          "note": "低-升-中；สถานีรถไฟ 就是火车站。"
+        },
+        {
+          "script": "เมือง",
+          "meaning": "城市；城里。",
+          "syllables": [
+            {
+              "roman": "mʉʉang",
+              "tone": "mid"
+            }
+          ],
+          "note": "中声；进城可以说 เข้าเมือง，今天先记住这个词本身。"
+        },
+        {
+          "script": "ที่นี่",
+          "meaning": "这里。",
+          "syllables": [
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            }
+          ],
+          "note": "降-降；和第 12 课 จอดตรงนี้（停在这里）里的 นี้ 不同，ที่นี่ 是“这里”这个地点。"
+        },
+        {
+          "script": "ใกล้",
+          "meaning": "近；靠近。",
+          "syllables": [
+            {
+              "roman": "klâi",
+              "tone": "falling"
+            }
+          ],
+          "note": "降声。和它相对的 ไกล（klai，中声）是“远”，只差一个声调。"
+        },
+        {
+          "script": "ไปโรงแรมครับ",
+          "meaning": "去酒店。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "roong",
+              "tone": "mid"
+            },
+            {
+              "roman": "rɛɛm",
+              "tone": "mid"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "中-中-中-高；对司机说目的地，主语可以省略。"
+        },
+        {
+          "script": "ไปโรงแรมค่ะ",
+          "meaning": "去酒店。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "roong",
+              "tone": "mid"
+            },
+            {
+              "roman": "rɛɛm",
+              "tone": "mid"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "中-中-中-降；陈述句句末女生用 ค่ะ。"
+        },
+        {
+          "script": "ทางออกอยู่ที่ไหนครับ",
+          "meaning": "出口在哪里？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "thaang",
+              "tone": "mid"
+            },
+            {
+              "roman": "ɔ̀ɔk",
+              "tone": "low"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "中-低-低-降-升-高；อยู่ที่ไหน 是第 20 课学过的“在哪里”。"
+        },
+        {
+          "script": "ทางออกอยู่ที่ไหนคะ",
+          "meaning": "出口在哪里？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "thaang",
+              "tone": "mid"
+            },
+            {
+              "roman": "ɔ̀ɔk",
+              "tone": "low"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "note": "中-低-低-降-升-高；提问句句末女生用 คะ（高声），不是 ค่ะ。"
+        },
+        {
+          "script": "ไปที่นี่ครับ",
+          "meaning": "去这里。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "中-降-降-高；把地址或地图指给司机看时，可以说这一句。"
+        },
+        {
+          "script": "ไปที่นี่ค่ะ",
+          "meaning": "去这里。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "中-降-降-降；可以边指手机上的地址边说。"
+        },
+        {
+          "script": "สถานีรถไฟอยู่ที่ไหนครับ",
+          "meaning": "火车站在哪里？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "thǎa",
+              "tone": "rising"
+            },
+            {
+              "roman": "nii",
+              "tone": "mid"
+            },
+            {
+              "roman": "rót",
+              "tone": "high"
+            },
+            {
+              "roman": "fai",
+              "tone": "mid"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            }
+          ],
+          "note": "这句已经有 8 个音节，所以没有再加句末的 ครับ；前面的声调是低-升-中-高-中-低-降-升。男生实际开口时，仍可在句末补 ครับ。"
+        },
+        {
+          "script": "สถานีรถไฟอยู่ที่ไหนคะ",
+          "meaning": "火车站在哪里？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "sà",
+              "tone": "low"
+            },
+            {
+              "roman": "thǎa",
+              "tone": "rising"
+            },
+            {
+              "roman": "nii",
+              "tone": "mid"
+            },
+            {
+              "roman": "rót",
+              "tone": "high"
+            },
+            {
+              "roman": "fai",
+              "tone": "mid"
+            },
+            {
+              "roman": "yùu",
+              "tone": "low"
+            },
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nǎi",
+              "tone": "rising"
+            }
+          ],
+          "note": "同样因为音节上限，没有写入句末的 คะ。女生提问时，实际开口仍在句末加高声的 คะ。"
+        }
+      ],
+      "practice": "把「去酒店。」「出口在哪里？」「去这里。」按自己的性别各读五遍；再把 ทางออก 和 สถานีรถไฟ 分别接上 อยู่ที่ไหน，大声问一遍出口和火车站在哪里。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "把昨天带走的一件事，落成今天的一个小动作",
+      "minutes": 6,
+      "body": "> 「复盘写下的那一行，只有在今天被做了一次，才算真的被带走。」\n\n昨天是周日，我们做过一次温和的年终复盘：不打分，只挑三件值得带走的事。今天是周一，也是这一周真正开始的时候。最容易发生的事，是那张清单还在备忘录里，人已经被新的一周推着走了。\n\n不必把三件都立刻做成计划。只挑其中**一件**，把它缩小成今天就能完成的一个动作。比如：\n\n- 带走的是“坚持游泳”，今天的动作可以只是下楼游两个来回。\n- 带走的是“少熬一次夜”，今天的动作可以是睡前把手机放到够不到的地方。\n- 带走的是“把事情收尾”，今天的动作可以是下班前写下明天的第一件事。\n\n动作越小，越不容易被周一的忙乱挤掉。做完以后，在那一行旁边打一个小小的勾就够了。\n\n## 今日小行动（5 分钟）\n\n打开昨天的复盘，或者凭记忆想一件你决定带走的事，然后写下并做完这一句：\n\n**我今天要做的一个小动作是：______。做完的时间是：______。**"
+    }
+  ]
+}
