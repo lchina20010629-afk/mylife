@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-29",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-29T03:09:29.956Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "盈亏平衡点：一天要卖多少杯，才开始真正赚钱",
+      "minutes": 8,
+      "body": "## 核心概念\n\n前几天我们算过一单生意的收益，也看过销量变大后成本如何下降。今天把这些放在一起，回答一个很实际的问题：**要卖出多少，才能把成本全部收回来？** 这个临界点叫作**盈亏平衡点（Break-even Point）**。\n\n先把成本分成两类：\n- **固定成本**：在一定范围内，不随销量变化的支出，比如每月租金、设备租赁费。\n- **可变成本**：每多卖一份就会增加的支出，比如原料、包装，以及按销售额收取的平台佣金。\n\n售价减去每份的可变成本，剩下的钱叫作**单位边际贡献**。它先用来填补固定成本，填满之后才变成利润。\n\n> **盈亏平衡销量＝固定成本÷（售价－单位可变成本）**\n\n结果有小数时，要向上取整，因为少卖一份还不够回本。\n\n## 马来西亚生活里的例子\n\n假设吉隆坡夜市有一个饮料摊，以下数字仅作演示。摊主一天的固定成本是 RM120，一杯饮料卖 RM8，每杯的原料和杯子花 RM4。每卖一杯，就有 RM4 可以用来抵固定成本，所以每天卖 **120÷4＝30 杯**，刚好不赚不亏。卖到第 40 杯，多出来的 10 杯带来 RM40 利润。\n\n如果摊主把价格降到 RM6，每杯只剩 RM2 的边际贡献，盈亏平衡点就变成 **120÷2＝60 杯**。售价只降了 25%，要卖出的杯数却翻了一倍。可见打折之前，不能只看客人会不会变多，还要看每杯能用来抵扣固定成本的钱少了多少。\n\n同样的算法也能反过来用：想增加一台咖啡机，就先算每天新增多少租金或折旧，再看要多卖几杯才能抵掉。固定成本和可变成本并不会永远不变；如果生意大到需要再请一个人，固定成本会上一个台阶，盈亏平衡点也要重新计算。\n\n## 今日小练习（2 分钟）\n\n假设一家小店每月固定成本 RM6,000，一件商品卖 RM50，每件可变成本 RM30。\n\n1. 每月要卖多少件才能盈亏平衡？\n2. 如果每月想赚 RM2,000，要卖多少件？\n3. 如果促销价降到 RM40，其他不变，盈亏平衡点变成多少？\n\n**参考答案：** 每件原边际贡献 RM20，所以 6,000÷20＝300 件。想赚 RM2,000，要卖（6,000＋2,000）÷20＝400 件。降价后每件只贡献 RM10，需要卖 6,000÷10＝600 件。"
+    },
+    {
+      "kind": "english",
+      "title": "聊聊新年安排：What will you do on New Year's Eve?",
+      "minutes": 8,
+      "body": "假设你在和朋友聊新年，用英语问对方新年前夜有什么安排，再说出两件你自己明年想做的事，最后送上一句祝福。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，次重音用 ˌ。距离新年还有几天，今天学几句问安排、说打算和送祝福的话。不重读的 will 读 /wəl/，to 读 /tə/。",
+      "phrases": [
+        {
+          "text": "Happy New Year!",
+          "ipa": "/ˈhæp.i ˌnjuː ˈjɪə/",
+          "meaning": "新年快乐！",
+          "note": "happy 重音在前；new 的英音开头有 /j/ 音，读 /njuː/。"
+        },
+        {
+          "text": "What will you do on New Year's Eve?",
+          "ipa": "/ˈwɒt wəl juː ˈduː ɒn ˌnjuː ˌjɪəz ˈiːv/",
+          "meaning": "新年前夜你要做什么？",
+          "note": "New Year's Eve 是 12 月 31 日，主要重音在 Eve；will 在句中弱读为 /wəl/。"
+        },
+        {
+          "text": "I want to rest at home this year.",
+          "ipa": "/aɪ ˈwɒnt tə ˈrest ət ˈhəʊm ðɪs ˈjɪə/",
+          "meaning": "今年我想在家休息。",
+          "note": "to 和 at 在这里都弱读；home 的元音是英音 /əʊ/。"
+        },
+        {
+          "text": "I want to learn something new next year.",
+          "ipa": "/aɪ ˈwɒnt tə ˈlɜːn ˈsʌm.θɪŋ ˈnjuː ˌnekst ˈjɪə/",
+          "meaning": "明年我想学点新东西。",
+          "note": "something new 中，new 放在 something 后面；learn 的英音不卷舌。"
+        },
+        {
+          "text": "I wish you health and happiness.",
+          "ipa": "/aɪ ˈwɪʃ juː ˈhelθ ənd ˈhæp.i.nəs/",
+          "meaning": "祝你健康、幸福。",
+          "note": "health 词尾的 /θ/ 要把舌尖轻轻放在上下齿之间。"
+        },
+        {
+          "text": "All the best for next year.",
+          "ipa": "/ˌɔːl ðə ˈbest fə ˌnekst ˈjɪə/",
+          "meaning": "祝你明年一切顺利。",
+          "note": "适合用在年底与同事或朋友告别时。"
+        }
+      ],
+      "example": {
+        "text": "I hope to exercise more next year.",
+        "ipa": "/aɪ ˈhəʊp tə ˈek.sə.saɪz ˈmɔː ˌnekst ˈjɪə/",
+        "meaning": "我希望明年多运动。",
+        "note": "I hope to 后面接动词原形，用来表达新年打算。"
+      },
+      "drill": {
+        "text": "Same to you!",
+        "ipa": "/ˈseɪm tə ˈjuː/",
+        "meaning": "也祝你一样！",
+        "note": "别人向你送上祝福时，可以这样简短回应。"
+      },
+      "practice": "假设你在和朋友聊新年，用英语问对方新年前夜有什么安排，再说出两件你自己明年想做的事，最后送上一句祝福。"
+    },
+    {
+      "kind": "thai",
+      "title": "第三十一课：出门逛市场——我想去，这里很漂亮",
+      "minutes": 8,
+      "body": "按自己的性别各读三遍「我想去市场」「可以让我看看吗？」「这里很漂亮」，不看读音，再试着只看泰文读一遍。",
+      "aside": "昨天学了从机场去酒店。今天接着学放下行李后出门逛市场，只记四个新词：อยาก（想做）、ตลาด（市场）、ดู（看）、สวย（漂亮）。礼貌词按说话人自己的性别：男生用 ครับ；女生陈述用 ค่ะ，提问用 คะ。",
+      "items": [
+        {
+          "script": "อยาก",
+          "meaning": "想要；想做。",
+          "syllables": [
+            {
+              "roman": "yàak",
+              "tone": "low"
+            }
+          ],
+          "note": "低声；后面直接接动词，表示想做某件事。"
+        },
+        {
+          "script": "ตลาด",
+          "meaning": "市场。",
+          "syllables": [
+            {
+              "roman": "tà",
+              "tone": "low"
+            },
+            {
+              "roman": "làat",
+              "tone": "low"
+            }
+          ],
+          "note": "低-低；第一个音节短，第二个音节是长元音。"
+        },
+        {
+          "script": "ดู",
+          "meaning": "看。",
+          "syllables": [
+            {
+              "roman": "duu",
+              "tone": "mid"
+            }
+          ],
+          "note": "中声；长元音，语调保持平稳。"
+        },
+        {
+          "script": "สวย",
+          "meaning": "漂亮的；美丽的。",
+          "syllables": [
+            {
+              "roman": "sǔai",
+              "tone": "rising"
+            }
+          ],
+          "note": "升声；泰语形容词通常放在所修饰的词后面。"
+        },
+        {
+          "script": "อยากไปตลาดครับ",
+          "meaning": "（我）想去市场。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "yàak",
+              "tone": "low"
+            },
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "tà",
+              "tone": "low"
+            },
+            {
+              "roman": "làat",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "อยาก + ไป + 地点，就是想去某个地方。"
+        },
+        {
+          "script": "อยากไปตลาดค่ะ",
+          "meaning": "（我）想去市场。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "yàak",
+              "tone": "low"
+            },
+            {
+              "roman": "pai",
+              "tone": "mid"
+            },
+            {
+              "roman": "tà",
+              "tone": "low"
+            },
+            {
+              "roman": "làat",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "女生陈述句句末用降声的 ค่ะ。"
+        },
+        {
+          "script": "ขอดูได้ไหมครับ",
+          "meaning": "可以让我看看吗？男生问的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "khɔ̌ɔ",
+              "tone": "rising"
+            },
+            {
+              "roman": "duu",
+              "tone": "mid"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "ขอดู 是请求看一看，ได้ไหม 是之前学过的“可以吗？”。"
+        },
+        {
+          "script": "ขอดูได้ไหมคะ",
+          "meaning": "可以让我看看吗？女生问的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "khɔ̌ɔ",
+              "tone": "rising"
+            },
+            {
+              "roman": "duu",
+              "tone": "mid"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "note": "女生提问句句末用高声的 คะ。"
+        },
+        {
+          "script": "ที่นี่สวยมากครับ",
+          "meaning": "这里很漂亮。男生说的完整一句。",
+          "speaker": "male",
+          "syllables": [
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sǔai",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "note": "复用昨天的 ที่นี่（这里）和之前学过的 มาก（很）。"
+        },
+        {
+          "script": "ที่นี่สวยมากค่ะ",
+          "meaning": "这里很漂亮。女生说的完整一句。",
+          "speaker": "female",
+          "syllables": [
+            {
+              "roman": "thîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "nîi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sǔai",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "note": "มาก 放在形容词 สวย 后面，表示程度。"
+        }
+      ],
+      "practice": "按自己的性别各读三遍「我想去市场」「可以让我看看吗？」「这里很漂亮」，不看读音，再试着只看泰文读一遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "少和别人比一比，看看自己这个月走过的路",
+      "minutes": 6,
+      "body": "> 「今天的自己，最合适的参照，是过去的自己。」\n\n年末的时候，刷到别人的总结，常常会觉得大家都完成了很多事。但别人展示的通常只是挑出来的几个片段，看不到其中的停顿、反复和代价。拿自己完整的一天，去和别人挑选过的一刻相比，很容易觉得自己不够好。\n\n前两天我们做过年终复盘，也把想带走的事变成了一个小动作。今天换一个更短的时间范围，只看这个月：有哪些事，现在的你比月初做得更自然了一点？可能是能多读懂几个泰语音节，可能是游泳时更不吃力，也可能只是忙碌时少发了一次脾气。\n\n进步不一定要很大，也不一定要被别人看见。承认这些细小的变化，可以让心里安稳一些，也帮助我们继续往前走。\n\n## 今日小行动（5 分钟）\n\n今晚留五分钟，写下这个月里自己比月初进步的三件具体小事，每件只写一句话。如果今天又忍不住拿自己和别人比较，就停下来读一遍这三句话。"
+    }
+  ]
+}
