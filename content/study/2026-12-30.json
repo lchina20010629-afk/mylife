@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-30",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-30T03:11:10.058Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "安全边际：生意还能承受多大的销量下滑",
+      "minutes": 8,
+      "body": "## 核心概念\n\n昨天我们算了**盈亏平衡点**：卖到多少，才刚好不亏钱。今天接着往前走一步：**如果实际销量比预计少，这家店还能撑多久不亏损？** 衡量这段缓冲空间的指标叫作**安全边际（Margin of Safety）**。\n\n> **安全边际＝实际或预计销量－盈亏平衡销量**\n>\n> **安全边际率＝安全边际÷实际或预计销量×100%**\n\n安全边际率越高，销量下滑时，商家越不容易亏损。如果这个数是负数，说明销量还没达到盈亏平衡点，目前是亏损的。这里说的是日常经营中的安全边际；投资领域也会使用同一个名称，但通常指资产价格低于估算价值所留下的缓冲。\n\n## 马来西亚生活里的例子\n\n继续看昨天吉隆坡夜市的饮料摊，以下数字都是演示用的。摊主每天卖 30 杯刚好盈亏平衡，平时每天能卖 40 杯，每杯的边际贡献是 RM4。\n\n- 安全边际：**40－30＝10 杯**。\n- 安全边际率：**10÷40＝25%**。\n- 平时每天利润：**10×4＝RM40**。\n\n吉隆坡有时下午会下大雨，晚上逛夜市的人可能减少。假设雨天销量下降 20%，摊主卖出 32 杯，利润还有 **2×4＝RM8**。如果下降 30%，就只卖出 28 杯，亏损 **2×4＝RM8**。也就是说，在售价和成本不变时，销量比平时减少超过 25%，这个摊位就会开始亏钱。\n\n想提高安全边际，可以吸引稳定的回头客、降低原材料成本，或者控制固定开支。比如摊主把每天的固定成本从 RM120 降到 RM100，盈亏平衡点就降到 25 杯；每天仍卖 40 杯的话，安全边际率会升到 **15÷40＝37.5%**。不过，节省成本不能以明显降低品质为代价，否则客人变少，反而会缩小缓冲空间。\n\n## 今日小练习（2 分钟）\n\n假设一家泰餐小店每天卖 80 份饭才能盈亏平衡，现在平均每天卖 100 份，每份饭的边际贡献是 RM15。售价和成本保持不变。\n\n1. 这家店的安全边际和安全边际率分别是多少？\n2. 某天下雨，销量下降 15%，当天利润是多少？\n3. 如果销量下降 25%，当天是赚还是亏，金额是多少？\n\n**参考答案：** 安全边际是 100－80＝20 份，安全边际率是 20÷100＝20%。销量下降 15% 后卖出 85 份，利润为（85－80）×15＝RM75。销量下降 25% 后卖出 75 份，亏损（80－75）×15＝RM75。"
+    },
+    {
+      "kind": "english",
+      "title": "远程协作审阅文档：Could you review this document today?",
+      "minutes": 8,
+      "body": "假设你要把一份文档发给远程同事审阅，请用今天的表达先请对方审阅，再请对方留言，并说明不用着急，最后大声读三遍。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，次重音用 ˌ。今天学一组远程工作时发送消息、请同事审阅文档的表达。英音中，ignore 后面接辅音开头的单词时，词尾的 r 通常不发音。",
+      "phrases": [
+        {
+          "text": "Could you review this document today?",
+          "ipa": "/kʊd juː rɪˈvjuː ðɪs ˈdɒk.jə.mənt təˈdeɪ/",
+          "meaning": "你今天能审阅一下这份文档吗？",
+          "note": "review 的重音在第二个音节；名词 document 的最后一个音节读弱元音 /mənt/。"
+        },
+        {
+          "text": "Feel free to leave a comment.",
+          "ipa": "/fiːl ˈfriː tə ˌliːv ə ˈkɒm.ent/",
+          "meaning": "欢迎随时留下评论。",
+          "note": "Feel free to 后面接动词原形，表示友好地邀请对方做某事；to 和 a 在这里弱读。"
+        },
+        {
+          "text": "Please ignore my previous message.",
+          "ipa": "/pliːz ɪɡˈnɔː maɪ ˌpriː.vi.əs ˈmes.ɪdʒ/",
+          "meaning": "请忽略我上一条消息。",
+          "note": "发错内容或内容已经更新时可以使用；previous 的重音在第一个音节。"
+        },
+        {
+          "text": "There's no rush.",
+          "ipa": "/ðeəz nəʊ ˈrʌʃ/",
+          "meaning": "不用着急。",
+          "note": "There's 是 There is 的缩写，读 /ðeəz/；适合在对方不需要立刻回复时补充说明。"
+        },
+        {
+          "text": "I have sent you my feedback.",
+          "ipa": "/aɪ həv ˈsent juː maɪ ˈfiːd.bæk/",
+          "meaning": "我已经把我的反馈发给你了。",
+          "note": "feedback 在这里不可数，前面不加 a；重音在第一个音节。"
+        },
+        {
+          "text": "I'll send you a message tomorrow.",
+          "ipa": "/aɪl ˌsend juː ə ˈmes.ɪdʒ təˈmɒr.əʊ/",
+          "meaning": "我明天会给你发消息。",
+          "note": "I'll 是 I will 的缩写，用来表示接下来的打算；tomorrow 的重音在第二个音节。"
+        }
+      ],
+      "example": {
+        "text": "Could you leave a comment on this document?",
+        "ipa": "/kʊd juː ˌliːv ə ˈkɒm.ent ɒn ðɪs ˈdɒk.jə.mənt/",
+        "meaning": "你能在这份文档上留一条评论吗？",
+        "note": "leave a comment on… 表示针对某份文档或某个内容留下评论。"
+      },
+      "drill": {
+        "text": "Please send me your feedback tomorrow.",
+        "ipa": "/pliːz ˈsend miː jə ˈfiːd.bæk təˈmɒr.əʊ/",
+        "meaning": "请明天把你的反馈发给我。",
+        "note": "句中不重读的 your 可以弱读为 /jə/。"
+      },
+      "practice": "假设你要把一份文档发给远程同事审阅，请用今天的表达先请对方审阅，再请对方留言，并说明不用着急，最后大声读三遍。"
+    },
+    {
+      "kind": "thai",
+      "title": "第三十二课：在市场尝水果——可以尝一尝吗？",
+      "minutes": 8,
+      "body": "想象自己站在市场的水果摊前，按自己的性别加上礼貌词，依次说出「可以尝一尝吗？」「水果酸吗？」「我想买水果」，每句读三遍。",
+      "aside": "昨天学了逛市场和请求看一看。今天继续在市场上买水果，学四个新词：ผลไม้（水果）、ชิม（尝）、เปรี้ยว（酸）、ซื้อ（买）。礼貌词按说话人自己的性别：男生用 ครับ；女生陈述用 ค่ะ，提问用 คะ。",
+      "items": [
+        {
+          "script": "ผลไม้",
+          "meaning": "水果。",
+          "syllables": [
+            {
+              "roman": "phǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "lá",
+              "tone": "high"
+            },
+            {
+              "roman": "máai",
+              "tone": "high"
+            }
+          ],
+          "note": "升-高-高；后面两个音节都是高声，最后一个音节是长元音。"
+        },
+        {
+          "script": "ชิม",
+          "meaning": "尝；试吃。",
+          "syllables": [
+            {
+              "roman": "chim",
+              "tone": "mid"
+            }
+          ],
+          "note": "中声；短元音，语调保持平稳。"
+        },
+        {
+          "script": "เปรี้ยว",
+          "meaning": "酸的。",
+          "syllables": [
+            {
+              "roman": "prîao",
+              "tone": "falling"
+            }
+          ],
+          "note": "降声；从较高的音开始向下落。"
+        },
+        {
+          "script": "ซื้อ",
+          "meaning": "买。",
+          "syllables": [
+            {
+              "roman": "sʉ́ʉ",
+              "tone": "high"
+            }
+          ],
+          "note": "高声；元音 ʉ 是长音，嘴唇展平，不要撮圆。"
+        },
+        {
+          "script": "ขอชิมได้ไหมครับ",
+          "meaning": "可以尝一尝吗？男生问的完整一句。",
+          "syllables": [
+            {
+              "roman": "khɔ̌ɔ",
+              "tone": "rising"
+            },
+            {
+              "roman": "chim",
+              "tone": "mid"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "speaker": "male",
+          "note": "把昨天 ขอดูได้ไหม（可以让我看看吗？）里的 ดู 换成 ชิม。"
+        },
+        {
+          "script": "ขอชิมได้ไหมคะ",
+          "meaning": "可以尝一尝吗？女生问的完整一句。",
+          "syllables": [
+            {
+              "roman": "khɔ̌ɔ",
+              "tone": "rising"
+            },
+            {
+              "roman": "chim",
+              "tone": "mid"
+            },
+            {
+              "roman": "dâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "speaker": "female",
+          "note": "女生提问句句末用高声的 คะ。"
+        },
+        {
+          "script": "ผลไม้เปรี้ยวไหมครับ",
+          "meaning": "水果酸吗？男生问的完整一句。",
+          "syllables": [
+            {
+              "roman": "phǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "lá",
+              "tone": "high"
+            },
+            {
+              "roman": "máai",
+              "tone": "high"
+            },
+            {
+              "roman": "prîao",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "speaker": "male",
+          "note": "泰语可以把形容词直接放在名词后面作谓语，再加 ไหม 提问。"
+        },
+        {
+          "script": "ผลไม้เปรี้ยวไหมคะ",
+          "meaning": "水果酸吗？女生问的完整一句。",
+          "syllables": [
+            {
+              "roman": "phǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "lá",
+              "tone": "high"
+            },
+            {
+              "roman": "máai",
+              "tone": "high"
+            },
+            {
+              "roman": "prîao",
+              "tone": "falling"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "speaker": "female",
+          "note": "เปรี้ยว 是降声，ไหม 是升声，注意区分。"
+        },
+        {
+          "script": "ผมอยากซื้อผลไม้ครับ",
+          "meaning": "我想买水果。男生说的完整一句。",
+          "syllables": [
+            {
+              "roman": "phǒm",
+              "tone": "rising"
+            },
+            {
+              "roman": "yàak",
+              "tone": "low"
+            },
+            {
+              "roman": "sʉ́ʉ",
+              "tone": "high"
+            },
+            {
+              "roman": "phǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "lá",
+              "tone": "high"
+            },
+            {
+              "roman": "máai",
+              "tone": "high"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "speaker": "male",
+          "note": "复用昨天的 อยาก（想要）；อยาก 后面直接接动词 ซื้อ。"
+        },
+        {
+          "script": "อยากซื้อผลไม้ค่ะ",
+          "meaning": "我想买水果。女生说的完整一句。",
+          "syllables": [
+            {
+              "roman": "yàak",
+              "tone": "low"
+            },
+            {
+              "roman": "sʉ́ʉ",
+              "tone": "high"
+            },
+            {
+              "roman": "phǒn",
+              "tone": "rising"
+            },
+            {
+              "roman": "lá",
+              "tone": "high"
+            },
+            {
+              "roman": "máai",
+              "tone": "high"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "speaker": "female",
+          "note": "上下文清楚时，泰语可以省略主语「我」；女生陈述句句末用降声的 ค่ะ。"
+        }
+      ]
+    },
+    {
+      "kind": "cultivation",
+      "title": "先听完，再回应：给别人一分钟完整的注意",
+      "minutes": 6,
+      "body": "> 「听别人说话时，不必急着准备答案。」\n\n聊天时，我们有时会一边听，一边在心里组织反驳或建议。对方还没说完，注意力已经转到自己接下来要说什么。远程沟通也是如此：看到同事发来的消息，很容易还没读完就开始回复。\n\n今天练习**先完整听完**。等对方表达结束，再停顿一下，用自己的话确认一次理解，例如：「你的意思是，这件事希望明天之前完成，对吗？」如果对方只是想分享感受，也可以先问：「你想听听我的建议，还是只想让我陪你聊聊？」这样既能减少误会，也能让对话慢下来。\n\n## 今日小行动（5 分钟）\n\n今天选一次对话或一条工作消息，先放下手里的其他事情，完整听完或读完，不急着打断或回复。回应之前，用一句话确认自己理解的意思。晚上回想这次交流，看看这样回应有没有让沟通变得更顺畅。"
+    }
+  ]
+}
