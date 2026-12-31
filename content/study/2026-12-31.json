@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-31",
+  "totalMinutes": 30,
+  "updatedAt": "2026-12-31T03:04:06.449Z",
+  "sections": [
+    {
+      "kind": "business",
+      "title": "库存周转率：进回来的货要多久才能卖出去",
+      "minutes": 8,
+      "body": "## 核心概念\n\n前两天学了盈亏平衡点和安全边际，关注的是需要卖出多少才能覆盖成本，以及销量下滑时还有多少余地。今天接着看另一个问题：**进回来的货，要多久才能卖出去？**\n\n**库存周转率（Inventory Turnover）**用来衡量一段时间内库存周转的速度。常用公式是：\n\n- **平均库存** =（期初库存 + 期末库存）÷ 2\n- **库存周转率** = 当期销售成本 ÷ 当期平均库存\n- **库存周转天数** = 当期天数 ÷ 库存周转率\n\n计算时，销售成本和库存都按**成本价**计算，不要把按售价计算的营业额和按成本计算的库存混在一起。\n\n## 生活例子：夜市水果摊\n\n假设马来西亚一个夜市水果摊，本月 30 天的销售成本是 RM6,000。月初库存按成本算是 RM1,200，月末是 RM800。\n\n- 平均库存：（1,200 + 800）÷ 2 = **RM1,000**\n- 月库存周转率：6,000 ÷ 1,000 = **6 次**\n- 库存周转天数：30 ÷ 6 = **5 天**\n\n另一家水果摊每月销售成本同样是 RM6,000，但平均库存是 RM3,000。它每月只周转 2 次，平均周转天数为 15 天。同样规模的销售，第二家有更多钱压在货上，水果放久了也更容易变质。\n\n不过，周转率不是越高越好。如果为了减少库存而进货太少，下午就卖光了，剩下的顾客只能去别家。鲜果通常比日用品周转得快，所以比较时应优先看同行业，或同一家店不同月份的情况。老板可以小批量、多频次地补进易腐水果，同时给耐储存的商品留出较充足的库存。\n\n## 小练习\n\n一家杂货店 30 天内的销售成本为 RM9,000，月初库存为 RM2,400，月末库存为 RM3,600（库存均按成本计算）。请算出它的平均库存、当月库存周转率和库存周转天数。如果提高周转率后经常缺货，还能说明经营一定变好了吗？\n\n**参考答案：**平均库存为（2,400 + 3,600）÷ 2 = RM3,000；库存周转率为 9,000 ÷ 3,000 = 每月 3 次；库存周转天数为 30 ÷ 3 = 10 天。经常缺货会流失订单，因此还要结合缺货次数、利润和损耗一起判断。"
+    },
+    {
+      "kind": "english",
+      "title": "回应审阅意见：I'd prefer to keep this version.",
+      "minutes": 8,
+      "body": "同事审阅了你的文档并提出一条建议。先用英语告诉同事，这条建议很有帮助，再请同事解释其中一部分，最后说明你会在午饭后修改文档，明天发送新版本。",
+      "aside": "音标是剑桥词典的英国音。ˈ 标在重读音节前面，ˌ 标在次重读音节前面。",
+      "phrases": [
+        {
+          "text": "Your suggestion is very helpful.",
+          "ipa": "/jə səˈdʒes.tʃən ɪz ˌver.i ˈhelp.fəl/",
+          "meaning": "你的建议很有帮助。",
+          "note": "接续昨天的文档审阅话题，先具体肯定同事的建议。suggestion 的重音在第二个音节。"
+        },
+        {
+          "text": "I agree with your suggestion.",
+          "ipa": "/aɪ əˈɡriː wɪð jə səˈdʒes.tʃən/",
+          "meaning": "我同意你的建议。",
+          "note": "agree with 后面可以接人，也可以接建议或观点。"
+        },
+        {
+          "text": "Could you explain this part?",
+          "ipa": "/kəd juː ɪkˈspleɪn ðɪs ˈpɑːt/",
+          "meaning": "你能解释一下这一部分吗？",
+          "note": "指出具体的部分，方便对方知道你哪里没看懂。"
+        },
+        {
+          "text": "I'd prefer to keep this version.",
+          "ipa": "/aɪd prɪˈfɜː tə ˌkiːp ðɪs ˈvɜː.ʃən/",
+          "meaning": "我更倾向于保留这个版本。",
+          "note": "I'd prefer to + 动词原形，用来委婉表达不同意见。prefer 的重音在第二个音节。"
+        },
+        {
+          "text": "I need a little more time.",
+          "ipa": "/aɪ ˈniːd ə ˌlɪt.əl ˈmɔː ˈtaɪm/",
+          "meaning": "我还需要一点时间。",
+          "note": "a little more time 表示再需要一些时间，适合时间不够时提出请求。"
+        },
+        {
+          "text": "I'll revise the document after lunch.",
+          "ipa": "/aɪl rɪˈvaɪz ðə ˈdɒk.jə.mənt ˌɑːf.tə ˈlʌntʃ/",
+          "meaning": "我会在午饭后修改这份文档。",
+          "note": "revise 指修改、修订；I'll 用来说明自己接下来要做的事。"
+        }
+      ],
+      "example": {
+        "text": "I'll revise the document and send you a new version tomorrow.",
+        "ipa": "/aɪl rɪˈvaɪz ðə ˈdɒk.jə.mənt ənd ˌsend juː ə ˌnjuː ˈvɜː.ʃən təˈmɒr.əʊ/",
+        "meaning": "我会修改这份文档，明天给你发新版本。",
+        "note": "用 and 把修改和发送两个动作连起来，并给出明确的交付时间。"
+      },
+      "practice": "同事审阅了你的文档并提出一条建议。先用英语告诉同事，这条建议很有帮助，再请同事解释其中一部分，最后说明你会在午饭后修改文档，明天发送新版本。",
+      "drill": {
+        "text": "Let me think about it first.",
+        "ipa": "/let miː ˌθɪŋk əˈbaʊt ɪt ˈfɜːst/",
+        "meaning": "让我先考虑一下。"
+      }
+    },
+    {
+      "kind": "thai",
+      "title": "第三十三课：挑选芒果——芒果熟了吗？",
+      "minutes": 8,
+      "body": "站在水果摊前，按自己的性别加上礼貌词，先问「芒果熟了吗？」，再说「芒果还没熟。」，最后说「芒果很甜。」，每句读三遍。",
+      "aside": "昨天学了在市场问能不能尝水果。今天用三个新词继续挑水果：มะม่วง（芒果）、สุก（熟的）、ยัง（仍然；还）。发音参考维基词典。礼貌词按说话人自己的性别：男生用 ครับ；女生陈述用 ค่ะ，提问用 คะ。",
+      "items": [
+        {
+          "script": "มะม่วง",
+          "meaning": "芒果。",
+          "syllables": [
+            {
+              "roman": "má",
+              "tone": "high"
+            },
+            {
+              "roman": "mûuang",
+              "tone": "falling"
+            }
+          ],
+          "note": "高声、降声；先读高声，再往下降。"
+        },
+        {
+          "script": "สุก",
+          "meaning": "熟的；成熟的。",
+          "syllables": [
+            {
+              "roman": "sùk",
+              "tone": "low"
+            }
+          ],
+          "note": "低声；说水果时指成熟，说食物时也可以指煮熟。末尾的 k 只堵住气流，不必用力爆破。"
+        },
+        {
+          "script": "ยัง",
+          "meaning": "仍然；还。",
+          "syllables": [
+            {
+              "roman": "yang",
+              "tone": "mid"
+            }
+          ],
+          "note": "中声，语调保持平稳。"
+        },
+        {
+          "script": "ยังไม่สุก",
+          "meaning": "还没熟。",
+          "syllables": [
+            {
+              "roman": "yang",
+              "tone": "mid"
+            },
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sùk",
+              "tone": "low"
+            }
+          ],
+          "note": "ยังไม่ 放在形容词前面，表示「还没……」。ไม่ 是之前学过的「不」。"
+        },
+        {
+          "script": "มะม่วงสุกไหมครับ",
+          "meaning": "芒果熟了吗？男生问的完整一句。",
+          "syllables": [
+            {
+              "roman": "má",
+              "tone": "high"
+            },
+            {
+              "roman": "mûuang",
+              "tone": "falling"
+            },
+            {
+              "roman": "sùk",
+              "tone": "low"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "speaker": "male",
+          "note": "把昨天问酸不酸时用的 ไหม 放在 สุก 后面，就变成问熟没熟。"
+        },
+        {
+          "script": "มะม่วงสุกไหมคะ",
+          "meaning": "芒果熟了吗？女生问的完整一句。",
+          "syllables": [
+            {
+              "roman": "má",
+              "tone": "high"
+            },
+            {
+              "roman": "mûuang",
+              "tone": "falling"
+            },
+            {
+              "roman": "sùk",
+              "tone": "low"
+            },
+            {
+              "roman": "mǎi",
+              "tone": "rising"
+            },
+            {
+              "roman": "khá",
+              "tone": "high"
+            }
+          ],
+          "speaker": "female",
+          "note": "女生提问，句末用高声的 คะ。"
+        },
+        {
+          "script": "มะม่วงยังไม่สุกครับ",
+          "meaning": "芒果还没熟。男生说的完整一句。",
+          "syllables": [
+            {
+              "roman": "má",
+              "tone": "high"
+            },
+            {
+              "roman": "mûuang",
+              "tone": "falling"
+            },
+            {
+              "roman": "yang",
+              "tone": "mid"
+            },
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sùk",
+              "tone": "low"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "speaker": "male",
+          "note": "顺序是：芒果 + 还没熟。描述事物的词放在被描述的名词后面。"
+        },
+        {
+          "script": "มะม่วงยังไม่สุกค่ะ",
+          "meaning": "芒果还没熟。女生说的完整一句。",
+          "syllables": [
+            {
+              "roman": "má",
+              "tone": "high"
+            },
+            {
+              "roman": "mûuang",
+              "tone": "falling"
+            },
+            {
+              "roman": "yang",
+              "tone": "mid"
+            },
+            {
+              "roman": "mâi",
+              "tone": "falling"
+            },
+            {
+              "roman": "sùk",
+              "tone": "low"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "speaker": "female",
+          "note": "女生陈述，句末用降声的 ค่ะ。"
+        },
+        {
+          "script": "มะม่วงหวานมากครับ",
+          "meaning": "芒果很甜。男生说的完整一句。",
+          "syllables": [
+            {
+              "roman": "má",
+              "tone": "high"
+            },
+            {
+              "roman": "mûuang",
+              "tone": "falling"
+            },
+            {
+              "roman": "wǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khráp",
+              "tone": "high"
+            }
+          ],
+          "speaker": "male",
+          "note": "复习之前学过的 หวาน（甜）和 มาก（很）。"
+        },
+        {
+          "script": "มะม่วงหวานมากค่ะ",
+          "meaning": "芒果很甜。女生说的完整一句。",
+          "syllables": [
+            {
+              "roman": "má",
+              "tone": "high"
+            },
+            {
+              "roman": "mûuang",
+              "tone": "falling"
+            },
+            {
+              "roman": "wǎan",
+              "tone": "rising"
+            },
+            {
+              "roman": "mâak",
+              "tone": "falling"
+            },
+            {
+              "roman": "khâ",
+              "tone": "falling"
+            }
+          ],
+          "speaker": "female",
+          "note": "形容词 หวาน 放在名词 มะม่วง 后面，มาก 再放在形容词后面。"
+        }
+      ],
+      "practice": "站在水果摊前，按自己的性别加上礼貌词，先问「芒果熟了吗？」，再说「芒果还没熟。」，最后说「芒果很甜。」，每句读三遍。"
+    },
+    {
+      "kind": "cultivation",
+      "title": "把新年愿望写成「如果……就……」",
+      "minutes": 6,
+      "body": "> 「一个小习惯，最好有一个明确的开始时刻。」\n\n今天是一年的最后一天。想到新的一年，人们常会给自己定一些目标，比如「多读书」「少熬夜」「工作更专注」。这些愿望的方向很好，但如果没有说清楚什么时候开始，忙碌起来就很容易被放到一边。\n\n可以试试**执行意图（Implementation Intention）**：把愿望写成「如果出现某个情形，我就做一个具体的小动作」。例如：「如果我午饭后收好餐具，我就读五页书。」前面的情形最好是每天都会发生、很容易认出来的事；后面的动作要小到几分钟就能完成。这样做的时候，不必反复考虑要不要开始。\n\n## 今日小行动（5 分钟）\n\n今天选一个你希望在明年养成的小习惯，只写下一个「如果……就……」的句子，放在明天容易看到的地方。再检查一遍：触发它的情形是否明确，动作能否在五分钟左右完成。如果还不够具体，就把它改小一点。"
+    }
+  ]
+}
